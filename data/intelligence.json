@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:08:48.584919+00:00",
+  "generated_at": "2027-01-01T20:55:47.789732+00:00",
   "profiles": {
     "1d5ef2acfc61b1838c47": {
       "attempted_at": "2026-12-31T22:28:50.078630+00:00",
@@ -6260,10 +6260,10 @@
       }
     },
     "e9cf510b8d8b8de7c6ff": {
-      "attempted_at": "2026-12-30T02:27:48.028545+00:00",
+      "attempted_at": "2027-01-01T20:28:52.016177+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:27:29.983582+00:00",
           "items": [
             {
@@ -6326,13 +6326,15 @@
               "published_at": "Fri, 13 Jan 2023 08:00:00 GMT",
               "publisher": "LawBeat"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:28:36.103563+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T19:17:30.058150+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:27:42.028406+00:00",
+          "attempted_at": "2027-01-01T20:28:46.016032+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6342,10 +6344,10 @@
       }
     },
     "3caea520287767374718": {
-      "attempted_at": "2026-12-30T02:28:07.486623+00:00",
+      "attempted_at": "2027-01-01T20:29:17.363809+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:27:48.309557+00:00",
           "items": [
             {
@@ -6408,13 +6410,15 @@
               "published_at": "Fri, 14 Nov 2025 08:00:00 GMT",
               "publisher": "APAC Media"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:29:00.062847+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-20T02:35:31.947599+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:28:01.486466+00:00",
+          "attempted_at": "2027-01-01T20:29:11.363644+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6424,10 +6428,10 @@
       }
     },
     "7d52ae84f8338cf6ada4": {
-      "attempted_at": "2026-12-30T02:28:26.520621+00:00",
+      "attempted_at": "2027-01-01T20:29:42.045714+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:28:07.692052+00:00",
           "items": [
             {
@@ -6490,13 +6494,15 @@
               "published_at": "Sun, 01 Oct 2023 07:00:00 GMT",
               "publisher": "IANS LIVE"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:29:25.548784+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:15:45.786561+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:28:20.520503+00:00",
+          "attempted_at": "2027-01-01T20:29:36.045557+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6506,18 +6512,20 @@
       }
     },
     "87557a632834ad12c9f0": {
-      "attempted_at": "2026-12-30T02:28:44.302694+00:00",
+      "attempted_at": "2027-01-01T20:30:06.098687+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:28:26.731202+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:29:48.816878+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T19:18:27.085771+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:28:38.302568+00:00",
+          "attempted_at": "2027-01-01T20:30:00.098560+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6527,10 +6535,10 @@
       }
     },
     "877c1238c09b5c94eafc": {
-      "attempted_at": "2026-12-30T02:29:03.095191+00:00",
+      "attempted_at": "2027-01-01T20:30:46.487646+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:28:44.644449+00:00",
           "items": [
             {
@@ -6593,13 +6601,15 @@
               "published_at": "Wed, 24 Dec 2025 08:00:00 GMT",
               "publisher": "TheWire.in"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:30:14.219743+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-28T05:12:55.613022+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:28:57.095048+00:00",
+          "attempted_at": "2027-01-01T20:30:40.487502+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6609,19 +6619,19 @@
       }
     },
     "8953e08841cbbc9a5cbf": {
-      "attempted_at": "2026-12-30T02:29:21.123542+00:00",
+      "attempted_at": "2027-01-01T20:31:19.484884+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:29:03.407510+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:30:53.939293+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-23T23:30:05.307927+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T02:29:15.123399+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:31:13.484736+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -6630,18 +6640,20 @@
       }
     },
     "4fb452bd26e481511de7": {
-      "attempted_at": "2026-12-30T02:29:39.697064+00:00",
+      "attempted_at": "2027-01-01T20:31:49.033878+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:29:21.382911+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:31:28.717595+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:17:04.715127+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:29:33.696926+00:00",
+          "attempted_at": "2027-01-01T20:31:43.033679+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6651,10 +6663,10 @@
       }
     },
     "f629b0bd262a1c3c53fa": {
-      "attempted_at": "2026-12-30T02:29:56.814393+00:00",
+      "attempted_at": "2027-01-01T20:32:16.106560+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:29:39.983775+00:00",
           "items": [
             {
@@ -6717,13 +6729,15 @@
               "published_at": "Wed, 12 Aug 2026 07:00:00 GMT",
               "publisher": "Ommcom News"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:31:54.572947+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:17:27.001848+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:29:50.814272+00:00",
+          "attempted_at": "2027-01-01T20:32:10.106391+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6733,17 +6747,21 @@
       }
     },
     "f7971fb8216240fc6ae7": {
-      "attempted_at": "2026-12-30T02:30:22.426648+00:00",
+      "attempted_at": "2027-01-01T20:32:43.489010+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:29:57.035520+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:32:25.470536+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:30:16.426498+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:32:37.488828+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -6752,10 +6770,10 @@
       }
     },
     "be23b515a5d478e5e1e0": {
-      "attempted_at": "2026-12-30T02:30:49.096690+00:00",
+      "attempted_at": "2027-01-01T20:33:15.460111+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:30:22.939726+00:00",
           "items": [
             {
@@ -6764,11 +6782,13 @@
               "published_at": "Wed, 04 Aug 2021 07:00:00 GMT",
               "publisher": "Oneindia"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:32:49.337637+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "ok",
-          "checked_at": "2026-12-30T02:30:43.096556+00:00",
+          "checked_at": "2027-01-01T20:33:09.459953+00:00",
           "items": []
         },
         "x": {
@@ -6778,18 +6798,20 @@
       }
     },
     "36c88e8dab057efae295": {
-      "attempted_at": "2026-12-30T02:31:13.458167+00:00",
+      "attempted_at": "2027-01-01T20:33:39.951120+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:30:49.323657+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:33:22.123410+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-19T18:58:05.197907+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:31:07.458028+00:00",
+          "attempted_at": "2027-01-01T20:33:33.950884+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6799,10 +6821,10 @@
       }
     },
     "6ac10fb790fca3ba9d98": {
-      "attempted_at": "2026-12-30T02:31:38.215177+00:00",
+      "attempted_at": "2027-01-01T20:34:05.979434+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:31:13.729190+00:00",
           "items": [
             {
@@ -6865,13 +6887,15 @@
               "published_at": "Thu, 11 Sep 2025 07:00:00 GMT",
               "publisher": "The Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:33:47.755891+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T19:20:55.348003+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:31:32.215032+00:00",
+          "attempted_at": "2027-01-01T20:33:59.979284+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6881,10 +6905,10 @@
       }
     },
     "7b2aa1db2476e6fb8d29": {
-      "attempted_at": "2026-12-30T02:31:59.515361+00:00",
+      "attempted_at": "2027-01-01T20:34:35.374312+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:31:38.467352+00:00",
           "items": [
             {
@@ -6947,13 +6971,15 @@
               "published_at": "Tue, 26 May 2026 07:00:00 GMT",
               "publisher": "The New Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:34:15.541577+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-15T05:40:21.907844+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:31:53.515207+00:00",
+          "attempted_at": "2027-01-01T20:34:29.374105+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -6963,10 +6989,10 @@
       }
     },
     "f9375a92a920ffca0d78": {
-      "attempted_at": "2026-12-30T02:32:24.149082+00:00",
+      "attempted_at": "2027-01-01T20:35:03.467326+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:31:59.549748+00:00",
           "items": [
             {
@@ -7029,12 +7055,16 @@
               "published_at": "Tue, 26 May 2026 07:00:00 GMT",
               "publisher": "The New Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:34:44.656165+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:32:18.148923+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:34:57.467165+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -7043,10 +7073,10 @@
       }
     },
     "f6efee70641201f69e4c": {
-      "attempted_at": "2026-12-30T02:32:43.390719+00:00",
+      "attempted_at": "2027-01-01T20:35:28.838373+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:32:24.417782+00:00",
           "items": [
             {
@@ -7097,13 +7127,15 @@
               "published_at": "Fri, 24 Aug 2018 07:00:00 GMT",
               "publisher": "The Times of India"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:35:09.097600+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-21T09:55:34.990226+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:32:37.390564+00:00",
+          "attempted_at": "2027-01-01T20:35:22.838213+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7113,10 +7145,10 @@
       }
     },
     "b5cc60c68ec844c92705": {
-      "attempted_at": "2026-12-30T02:33:02.853647+00:00",
+      "attempted_at": "2027-01-01T20:35:56.741295+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T02:32:43.692606+00:00",
           "items": [
             {
@@ -7179,13 +7211,15 @@
               "published_at": "Sat, 20 Jun 2026 07:00:00 GMT",
               "publisher": "The Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:35:38.246208+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T19:22:12.035152+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T02:32:56.853487+00:00",
+          "attempted_at": "2027-01-01T20:35:50.741104+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7195,10 +7229,10 @@
       }
     },
     "0214a454297bbf26b36e": {
-      "attempted_at": "2026-12-30T09:52:03.028728+00:00",
+      "attempted_at": "2027-01-01T20:36:24.674770+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:51:45.524755+00:00",
           "items": [
             {
@@ -7261,13 +7295,15 @@
               "published_at": "Mon, 25 Sep 2023 07:00:00 GMT",
               "publisher": "Firstpost"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:36:04.929727+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:20:08.190799+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:51:57.028609+00:00",
+          "attempted_at": "2027-01-01T20:36:18.674569+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7277,10 +7313,10 @@
       }
     },
     "c07294488da6d1698799": {
-      "attempted_at": "2026-12-30T09:52:20.471554+00:00",
+      "attempted_at": "2027-01-01T20:36:49.264821+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:52:03.337135+00:00",
           "items": [
             {
@@ -7343,13 +7379,15 @@
               "published_at": "Wed, 20 Sep 2023 07:00:00 GMT",
               "publisher": "True Scoop"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:36:32.046633+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:20:28.930031+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:52:14.471395+00:00",
+          "attempted_at": "2027-01-01T20:36:43.264690+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7359,10 +7397,10 @@
       }
     },
     "1bd18258f58cc8670fdb": {
-      "attempted_at": "2026-12-30T09:52:38.148992+00:00",
+      "attempted_at": "2027-01-01T20:37:18.941109+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:52:20.823340+00:00",
           "items": [
             {
@@ -7425,14 +7463,14 @@
               "published_at": "Thu, 27 Jun 2024 07:00:00 GMT",
               "publisher": "The Hindu"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:36:56.940065+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-18T01:08:18.871234+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T09:52:32.148824+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:37:12.940940+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -7441,10 +7479,10 @@
       }
     },
     "376b6b706feae1a3b6cc": {
-      "attempted_at": "2026-12-30T09:52:55.384312+00:00",
+      "attempted_at": "2027-01-01T20:37:43.936024+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:52:38.190269+00:00",
           "items": [
             {
@@ -7507,13 +7545,15 @@
               "published_at": "Thu, 27 Jun 2024 07:00:00 GMT",
               "publisher": "The Hindu"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:37:26.572082+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:21:08.371996+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:52:49.384168+00:00",
+          "attempted_at": "2027-01-01T20:37:37.935838+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7523,10 +7563,10 @@
       }
     },
     "3a283f77d83758be6cf6": {
-      "attempted_at": "2026-12-30T09:53:14.162515+00:00",
+      "attempted_at": "2027-01-01T20:38:12.455991+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:52:55.633126+00:00",
           "items": [
             {
@@ -7577,13 +7617,15 @@
               "published_at": "Wed, 09 Dec 2020 08:00:00 GMT",
               "publisher": "The Economic Times"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:37:51.935879+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-02T00:26:50.689530+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:53:08.162344+00:00",
+          "attempted_at": "2027-01-01T20:38:06.455835+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7593,10 +7635,10 @@
       }
     },
     "a5c693613ff1d8b607ab": {
-      "attempted_at": "2026-12-30T09:53:31.694540+00:00",
+      "attempted_at": "2027-01-01T20:38:38.955178+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:53:14.397304+00:00",
           "items": [
             {
@@ -7653,13 +7695,15 @@
               "published_at": "Sat, 05 May 2018 07:00:00 GMT",
               "publisher": "Sikh24.com"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:38:22.111605+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-15T05:43:15.451136+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:53:25.694404+00:00",
+          "attempted_at": "2027-01-01T20:38:32.955040+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7669,18 +7713,20 @@
       }
     },
     "130aba85f22c566f1792": {
-      "attempted_at": "2026-12-30T09:53:48.933225+00:00",
+      "attempted_at": "2027-01-01T20:39:06.271088+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:53:31.928345+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:38:48.402110+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-09T06:25:46.246436+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:53:42.933052+00:00",
+          "attempted_at": "2027-01-01T20:39:00.270795+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7690,18 +7736,20 @@
       }
     },
     "73541f0317ebfe9fe5af": {
-      "attempted_at": "2026-12-30T09:54:07.343072+00:00",
+      "attempted_at": "2027-01-01T20:39:33.525946+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:53:49.167190+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:39:15.687859+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T19:24:41.403880+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:54:01.342887+00:00",
+          "attempted_at": "2027-01-01T20:39:27.525786+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7711,10 +7759,10 @@
       }
     },
     "85605d193f5a8b3cdf25": {
-      "attempted_at": "2026-12-30T09:54:25.969432+00:00",
+      "attempted_at": "2027-01-01T20:39:56.750390+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:54:07.586117+00:00",
           "items": [
             {
@@ -7741,13 +7789,15 @@
               "published_at": "Tue, 15 Mar 2022 07:00:00 GMT",
               "publisher": "Hindustan Times"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:39:38.959919+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-19T19:02:22.264576+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:54:19.969291+00:00",
+          "attempted_at": "2027-01-01T20:39:50.750251+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7757,10 +7807,10 @@
       }
     },
     "c1bcbba5368a9db307ae": {
-      "attempted_at": "2026-12-30T09:54:43.260139+00:00",
+      "attempted_at": "2027-01-01T20:40:24.846238+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:54:26.225375+00:00",
           "items": [
             {
@@ -7823,13 +7873,15 @@
               "published_at": "Thu, 17 Sep 2026 07:00:00 GMT",
               "publisher": "Deccan Chronicle"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:40:03.729895+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-18T01:10:32.939785+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:54:37.259988+00:00",
+          "attempted_at": "2027-01-01T20:40:18.846047+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -7839,19 +7891,19 @@
       }
     },
     "379aa4950326b756d8aa": {
-      "attempted_at": "2026-12-30T09:55:00.957106+00:00",
+      "attempted_at": "2027-01-01T20:40:51.755588+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:54:43.473395+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:40:30.832192+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-25T23:23:15.342732+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T09:54:54.956957+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:40:45.755428+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -7860,10 +7912,10 @@
       }
     },
     "6dd0ed9619bc7b37f9d9": {
-      "attempted_at": "2026-12-30T09:55:18.293771+00:00",
+      "attempted_at": "2027-01-01T20:41:23.250861+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:55:01.208348+00:00",
           "items": [
             {
@@ -7902,14 +7954,14 @@
               "published_at": "Sun, 25 Mar 2018 07:00:00 GMT",
               "publisher": "The New Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:40:59.029346+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-19T19:03:22.143505+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T09:55:12.293594+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:41:17.250726+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -7918,19 +7970,21 @@
       }
     },
     "36b29731c7b2a75b2d15": {
-      "attempted_at": "2026-12-30T09:55:36.302153+00:00",
+      "attempted_at": "2027-01-01T20:42:00.359678+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:55:18.542041+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:41:29.300439+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-10T13:05:13.018239+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:55:30.302008+00:00",
-          "error": "HTTPError HTTP 429"
+          "attempted_at": "2027-01-01T20:41:54.359492+00:00",
+          "error": "ReadTimeout"
         },
         "x": {
           "state": "not_configured",
@@ -7939,10 +7993,10 @@
       }
     },
     "5d1ff0de54dd24674ae0": {
-      "attempted_at": "2026-12-30T09:55:53.990365+00:00",
+      "attempted_at": "2027-01-01T20:42:30.452872+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:55:36.585100+00:00",
           "items": [
             {
@@ -8005,13 +8059,15 @@
               "published_at": "Tue, 16 Dec 2025 08:00:00 GMT",
               "publisher": "The Times of India"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:42:08.596157+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-21T19:27:52.919993+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:55:47.990207+00:00",
+          "attempted_at": "2027-01-01T20:42:24.452725+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8021,10 +8077,10 @@
       }
     },
     "c4d8b9799989fda910f3": {
-      "attempted_at": "2026-12-30T09:56:11.159085+00:00",
+      "attempted_at": "2027-01-01T20:42:55.602256+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:55:54.282555+00:00",
           "items": [
             {
@@ -8087,13 +8143,15 @@
               "published_at": "Wed, 09 Dec 2026 08:00:00 GMT",
               "publisher": "LawChakra"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:42:37.256913+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:24:28.599164+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:56:05.158933+00:00",
+          "attempted_at": "2027-01-01T20:42:49.602111+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8103,10 +8161,10 @@
       }
     },
     "1ee418c925b0844e7cfd": {
-      "attempted_at": "2026-12-30T09:56:28.290985+00:00",
+      "attempted_at": "2027-01-01T20:43:18.238071+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:56:11.379242+00:00",
           "items": [
             {
@@ -8157,13 +8215,15 @@
               "published_at": "Fri, 13 May 2022 07:00:00 GMT",
               "publisher": "Free Press Journal"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:43:00.824936+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T19:27:06.038921+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:56:22.290818+00:00",
+          "attempted_at": "2027-01-01T20:43:12.237930+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8173,10 +8233,10 @@
       }
     },
     "5fd605d36e21e532e5da": {
-      "attempted_at": "2026-12-30T09:56:44.988056+00:00",
+      "attempted_at": "2027-01-01T20:43:43.218300+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:56:28.531293+00:00",
           "items": [
             {
@@ -8239,14 +8299,14 @@
               "published_at": "Mon, 15 May 2023 07:00:00 GMT",
               "publisher": "The New Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:43:25.057677+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-23T23:39:04.809455+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T09:56:38.987851+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:43:37.218125+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -8255,10 +8315,10 @@
       }
     },
     "6b9b610faa62e64e4a7d": {
-      "attempted_at": "2026-12-30T09:57:19.297120+00:00",
+      "attempted_at": "2027-01-01T20:44:07.331232+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:56:45.208326+00:00",
           "items": [
             {
@@ -8297,12 +8357,16 @@
               "published_at": "Fri, 01 Apr 2011 07:00:00 GMT",
               "publisher": "The Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:43:50.539134+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:57:13.296971+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:44:01.331101+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -8311,18 +8375,20 @@
       }
     },
     "da9355ec4ae4dfe50e99": {
-      "attempted_at": "2026-12-30T09:57:36.920261+00:00",
+      "attempted_at": "2027-01-01T20:44:31.454140+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:57:19.510570+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:44:14.377801+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-06T01:28:54.292882+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:57:30.920127+00:00",
+          "attempted_at": "2027-01-01T20:44:25.453999+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8332,10 +8398,10 @@
       }
     },
     "020e70311607fae6101c": {
-      "attempted_at": "2026-12-30T09:57:54.545639+00:00",
+      "attempted_at": "2027-01-01T20:44:53.975737+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:57:37.250877+00:00",
           "items": [
             {
@@ -8398,13 +8464,15 @@
               "published_at": "Sun, 23 Aug 2026 07:00:00 GMT",
               "publisher": "WION"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:44:37.312491+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-27T23:15:35.951262+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:57:48.545486+00:00",
+          "attempted_at": "2027-01-01T20:44:47.975593+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8414,18 +8482,20 @@
       }
     },
     "4ab7779f0beb492d927c": {
-      "attempted_at": "2026-12-30T09:58:10.350377+00:00",
+      "attempted_at": "2027-01-01T20:45:23.622703+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:57:54.787146+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:45:03.002812+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-23T23:40:23.942147+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:58:04.350230+00:00",
+          "attempted_at": "2027-01-01T20:45:17.622578+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8435,18 +8505,20 @@
       }
     },
     "90db05b437192a217f0e": {
-      "attempted_at": "2026-12-30T09:58:27.168495+00:00",
+      "attempted_at": "2027-01-01T20:45:48.822030+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:58:10.570079+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:45:29.860409+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-21T19:30:05.687619+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:58:21.168325+00:00",
+          "attempted_at": "2027-01-01T20:45:42.821890+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8456,10 +8528,10 @@
       }
     },
     "d207a6e1a51c68fd775c": {
-      "attempted_at": "2026-12-30T09:58:43.262933+00:00",
+      "attempted_at": "2027-01-01T20:46:18.699344+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:58:27.424924+00:00",
           "items": [
             {
@@ -8522,13 +8594,15 @@
               "published_at": "Thu, 01 Oct 2026 07:00:00 GMT",
               "publisher": "Deccan Chronicle"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:45:57.179066+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-21T19:30:31.247912+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:58:37.262794+00:00",
+          "attempted_at": "2027-01-01T20:46:12.699202+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8538,10 +8612,10 @@
       }
     },
     "01d3b4c210e4137f4276": {
-      "attempted_at": "2026-12-30T09:58:59.929845+00:00",
+      "attempted_at": "2027-01-01T20:46:45.906620+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:58:43.516931+00:00",
           "items": [
             {
@@ -8604,13 +8678,15 @@
               "published_at": "Mon, 03 Apr 2023 07:00:00 GMT",
               "publisher": "ETV Bharat"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:46:28.583258+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-23T23:41:27.445815+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:58:53.929699+00:00",
+          "attempted_at": "2027-01-01T20:46:39.906499+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8620,10 +8696,10 @@
       }
     },
     "402766c5f350eef16826": {
-      "attempted_at": "2026-12-30T09:59:16.039043+00:00",
+      "attempted_at": "2027-01-01T20:47:15.549334+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:59:00.198568+00:00",
           "items": [
             {
@@ -8686,13 +8762,15 @@
               "published_at": "Fri, 05 Apr 2024 07:00:00 GMT",
               "publisher": "The Times of India"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:46:55.286424+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-09T21:45:27.537555+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T09:59:10.038863+00:00",
+          "attempted_at": "2027-01-01T20:47:09.549211+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -8702,10 +8780,10 @@
       }
     },
     "b739dccd1afb5d7a0853": {
-      "attempted_at": "2026-12-30T09:59:32.605948+00:00",
+      "attempted_at": "2027-01-01T20:47:43.499205+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:59:16.334628+00:00",
           "items": [
             {
@@ -8768,14 +8846,14 @@
               "published_at": "Mon, 01 Oct 2018 07:00:00 GMT",
               "publisher": "The Times of India"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:47:21.513917+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-23T23:42:06.890667+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T09:59:26.605793+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:47:37.499064+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -8784,10 +8862,10 @@
       }
     },
     "60706975eb3e44fb221c": {
-      "attempted_at": "2026-12-30T09:59:52.741279+00:00",
+      "attempted_at": "2027-01-01T20:48:11.305158+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:59:32.927362+00:00",
           "items": [
             {
@@ -8850,11 +8928,13 @@
               "published_at": "Fri, 18 Apr 2025 07:00:00 GMT",
               "publisher": "The Hindu"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:47:51.015154+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "ok",
-          "checked_at": "2026-12-30T09:59:46.741157+00:00",
+          "checked_at": "2027-01-01T20:48:05.305025+00:00",
           "items": []
         },
         "x": {
@@ -8864,10 +8944,10 @@
       }
     },
     "ad16683a83c0e086ab9f": {
-      "attempted_at": "2026-12-30T10:00:12.026681+00:00",
+      "attempted_at": "2027-01-01T20:48:35.187716+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T09:59:52.779497+00:00",
           "items": [
             {
@@ -8930,12 +9010,16 @@
               "published_at": "Fri, 18 Apr 2025 07:00:00 GMT",
               "publisher": "The Hindu"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:48:18.010813+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:00:06.026541+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:48:29.187576+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -8944,10 +9028,10 @@
       }
     },
     "e986026f26fb57bdf35f": {
-      "attempted_at": "2026-12-30T10:00:35.950567+00:00",
+      "attempted_at": "2027-01-01T20:49:15.857803+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:00:12.276562+00:00",
           "items": [
             {
@@ -9004,14 +9088,14 @@
               "published_at": "Sun, 20 Nov 2022 08:00:00 GMT",
               "publisher": "The Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:48:43.780020+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-25T23:28:33.698245+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T10:00:29.950424+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:49:09.857680+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -9020,10 +9104,10 @@
       }
     },
     "f2c092f5b1618858a11d": {
-      "attempted_at": "2026-12-30T10:01:02.889202+00:00",
+      "attempted_at": "2027-01-01T20:49:40.623427+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:00:36.212125+00:00",
           "items": [
             {
@@ -9086,13 +9170,15 @@
               "published_at": "Thu, 01 Oct 2026 07:00:00 GMT",
               "publisher": "The Tribune"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:49:22.668599+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-21T19:33:12.077196+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:00:56.889062+00:00",
+          "attempted_at": "2027-01-01T20:49:34.623277+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9102,18 +9188,20 @@
       }
     },
     "a388e75f1a3593a3eb9d": {
-      "attempted_at": "2026-12-30T10:01:25.424419+00:00",
+      "attempted_at": "2027-01-01T20:50:04.781985+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:01:03.119963+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:49:46.996950+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-23T23:43:55.987755+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:01:19.424265+00:00",
+          "attempted_at": "2027-01-01T20:49:58.781823+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9123,10 +9211,10 @@
       }
     },
     "9d55a7c9c248a4d568af": {
-      "attempted_at": "2026-12-30T10:01:48.061482+00:00",
+      "attempted_at": "2027-01-01T20:50:33.110227+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:01:25.652876+00:00",
           "items": [
             {
@@ -9189,13 +9277,15 @@
               "published_at": "Thu, 07 Nov 2019 08:00:00 GMT",
               "publisher": "The Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:50:14.244128+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-25T23:29:26.195232+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:01:42.061301+00:00",
+          "attempted_at": "2027-01-01T20:50:27.110031+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9205,19 +9295,19 @@
       }
     },
     "a39c1f2f975cfa270ea0": {
-      "attempted_at": "2026-12-30T10:02:09.280482+00:00",
+      "attempted_at": "2027-01-01T20:51:00.766032+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:01:48.296659+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:50:38.453701+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-11-25T20:16:43.161325+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T10:02:03.280312+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:50:54.765865+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -9226,10 +9316,10 @@
       }
     },
     "cf0da58dea280930c731": {
-      "attempted_at": "2026-12-30T10:02:31.271997+00:00",
+      "attempted_at": "2027-01-01T20:51:24.385926+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:02:09.709139+00:00",
           "items": [
             {
@@ -9292,13 +9382,15 @@
               "published_at": "Thu, 01 Sep 2022 07:00:00 GMT",
               "publisher": "PTC News"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:51:05.947655+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-20T02:52:10.823177+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:02:25.271830+00:00",
+          "attempted_at": "2027-01-01T20:51:18.385746+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9308,10 +9400,10 @@
       }
     },
     "b5b5f2d3ea399ada8313": {
-      "attempted_at": "2026-12-30T10:02:50.544713+00:00",
+      "attempted_at": "2027-01-01T20:51:51.476831+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:02:31.581946+00:00",
           "items": [
             {
@@ -9374,13 +9466,15 @@
               "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
               "publisher": "Outlook India"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:51:33.855822+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-09T21:48:34.030989+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:02:44.544530+00:00",
+          "attempted_at": "2027-01-01T20:51:45.476521+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9390,10 +9484,10 @@
       }
     },
     "3ca857646587014db376": {
-      "attempted_at": "2026-12-30T10:03:09.356810+00:00",
+      "attempted_at": "2027-01-01T20:52:18.493002+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:02:50.781649+00:00",
           "items": [
             {
@@ -9420,13 +9514,15 @@
               "published_at": "Fri, 08 Apr 2022 07:00:00 GMT",
               "publisher": "ThePrint"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:52:00.015316+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-26T03:22:03.314927+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:03:03.356670+00:00",
+          "attempted_at": "2027-01-01T20:52:12.492858+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9436,10 +9532,10 @@
       }
     },
     "f0d248650377c6ebf001": {
-      "attempted_at": "2026-12-30T10:03:27.731011+00:00",
+      "attempted_at": "2027-01-01T20:52:42.974162+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:03:09.659135+00:00",
           "items": [
             {
@@ -9472,13 +9568,15 @@
               "published_at": "Wed, 27 Sep 2017 07:00:00 GMT",
               "publisher": "The Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:52:25.458179+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-04T03:14:35.379376+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:03:21.730841+00:00",
+          "attempted_at": "2027-01-01T20:52:36.974024+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9488,10 +9586,10 @@
       }
     },
     "dc70e0da0ae3243586c8": {
-      "attempted_at": "2026-12-30T10:03:45.345837+00:00",
+      "attempted_at": "2027-01-01T20:53:09.960347+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:03:28.045355+00:00",
           "items": [
             {
@@ -9554,14 +9652,14 @@
               "published_at": "Sat, 05 Nov 2022 07:00:00 GMT",
               "publisher": "The News Minute"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:52:50.944445+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-26T03:22:40.975679+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T10:03:39.345710+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:53:03.960220+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -9570,10 +9668,10 @@
       }
     },
     "66a2406bd1c4d4acff68": {
-      "attempted_at": "2026-12-30T10:04:04.012379+00:00",
+      "attempted_at": "2027-01-01T20:53:35.323399+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:03:45.598271+00:00",
           "items": [
             {
@@ -9630,13 +9728,15 @@
               "published_at": "Thu, 30 Jul 2026 07:00:00 GMT",
               "publisher": "OpIndia"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:53:18.173854+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-13T02:09:23.887193+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:03:58.012183+00:00",
+          "attempted_at": "2027-01-01T20:53:29.323239+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9646,10 +9746,10 @@
       }
     },
     "4b886e1d1c57b13e9a30": {
-      "attempted_at": "2026-12-30T10:04:22.693633+00:00",
+      "attempted_at": "2027-01-01T20:53:57.237832+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:04:04.266204+00:00",
           "items": [
             {
@@ -9712,13 +9812,15 @@
               "published_at": "Thu, 06 Aug 2026 07:00:00 GMT",
               "publisher": "The 420.in"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:53:40.625419+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-15T05:53:54.507280+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:04:16.693470+00:00",
+          "attempted_at": "2027-01-01T20:53:51.237685+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9728,10 +9830,10 @@
       }
     },
     "b631372779d94f8de715": {
-      "attempted_at": "2026-12-30T10:04:42.684187+00:00",
+      "attempted_at": "2027-01-01T20:54:27.497661+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:04:22.966217+00:00",
           "items": [
             {
@@ -9794,14 +9896,14 @@
               "published_at": "Sun, 15 Jun 2025 07:00:00 GMT",
               "publisher": "The Times of India"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:54:05.390524+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-15T05:54:13.098861+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T10:04:36.684032+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:54:21.497499+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -9810,10 +9912,10 @@
       }
     },
     "8f815d398b91f010ac2a": {
-      "attempted_at": "2026-12-30T10:05:14.885515+00:00",
+      "attempted_at": "2027-01-01T20:54:51.413206+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:04:42.940994+00:00",
           "items": [
             {
@@ -9876,12 +9978,16 @@
               "published_at": "Sat, 05 Dec 2026 08:00:00 GMT",
               "publisher": "The New Indian Express"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:54:34.716480+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:05:08.885374+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-01T20:54:45.412982+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -9890,10 +9996,10 @@
       }
     },
     "6b457db8b8b6f462d080": {
-      "attempted_at": "2026-12-30T10:05:34.447918+00:00",
+      "attempted_at": "2027-01-01T20:55:14.504783+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:05:15.122769+00:00",
           "items": [
             {
@@ -9920,13 +10026,15 @@
               "published_at": "Wed, 01 Apr 2020 07:00:00 GMT",
               "publisher": "India Today NE"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:54:57.825303+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-19T22:38:37.127504+00:00",
           "items": [],
-          "attempted_at": "2026-12-30T10:05:28.447741+00:00",
+          "attempted_at": "2027-01-01T20:55:08.504636+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -9936,10 +10044,10 @@
       }
     },
     "19f3690672e5e3454116": {
-      "attempted_at": "2026-12-30T10:05:52.989191+00:00",
+      "attempted_at": "2027-01-01T20:55:47.789659+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-30T10:05:34.684639+00:00",
           "items": [
             {
@@ -9984,14 +10092,14 @@
               "published_at": "Sat, 04 Sep 2021 07:00:00 GMT",
               "publisher": "India TV News"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-01T20:55:22.204632+00:00",
+          "error": "HTTPError HTTP 503"
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-23T23:48:02.175229+00:00",
-          "items": [],
-          "attempted_at": "2026-12-30T10:05:46.989014+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-01T20:55:41.789497+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
