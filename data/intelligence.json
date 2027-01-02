@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:08:58.684532+00:00",
+  "generated_at": "2027-01-02T21:27:54.821474+00:00",
   "profiles": {
     "1d5ef2acfc61b1838c47": {
       "attempted_at": "2026-12-31T22:28:50.078630+00:00",
@@ -18027,11 +18027,11 @@
       }
     },
     "90e14d6128816bcf2436": {
-      "attempted_at": "2026-12-31T07:32:49.639877+00:00",
+      "attempted_at": "2027-01-02T21:08:38.624144+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:32:28.542948+00:00",
+          "checked_at": "2027-01-02T21:08:21.184934+00:00",
           "items": [
             {
               "title": "Arunachal massacre: NIA releases photos of insurgents, announces cash rewards - The New Indian Express",
@@ -18060,9 +18060,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T07:32:43.639729+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:08:32.624002+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -18071,11 +18073,11 @@
       }
     },
     "24830dc3243163d8ae86": {
-      "attempted_at": "2026-12-31T07:33:09.491736+00:00",
+      "attempted_at": "2027-01-02T21:08:57.065414+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:32:49.861356+00:00",
+          "checked_at": "2027-01-02T21:08:38.872409+00:00",
           "items": [
             {
               "title": "Jharkhand: Maoist commander Ravindra Ganjhu with bounty of Rs 20 lakh arrested after 16 years - Organiser",
@@ -18143,7 +18145,7 @@
           "state": "failed",
           "checked_at": "2026-12-11T21:34:13.814201+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:33:03.491569+00:00",
+          "attempted_at": "2027-01-02T21:08:51.065256+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18153,11 +18155,11 @@
       }
     },
     "cf629c8506697752b460": {
-      "attempted_at": "2026-12-31T07:33:28.168087+00:00",
+      "attempted_at": "2027-01-02T21:09:18.709272+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:33:09.714061+00:00",
+          "checked_at": "2027-01-02T21:08:57.343583+00:00",
           "items": [
             {
               "title": "India unlikely to allow return of 4 Kerala women who joined Islamic State - The Hindu",
@@ -18174,11 +18176,9 @@
           ]
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-18T23:07:09.316058+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T07:33:22.167917+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:09:12.709141+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -18187,18 +18187,18 @@
       }
     },
     "398fe40a44b88ae526c4": {
-      "attempted_at": "2026-12-31T07:33:47.647706+00:00",
+      "attempted_at": "2027-01-02T21:09:37.094612+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:33:28.380490+00:00",
+          "checked_at": "2027-01-02T21:09:18.943907+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-24T18:15:12.471211+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:33:41.647544+00:00",
+          "attempted_at": "2027-01-02T21:09:31.094491+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18208,18 +18208,18 @@
       }
     },
     "de32c68ade0a11986d22": {
-      "attempted_at": "2026-12-31T07:34:11.326225+00:00",
+      "attempted_at": "2027-01-02T21:09:55.211386+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:33:47.911914+00:00",
+          "checked_at": "2027-01-02T21:09:37.336048+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-22T17:27:24.912822+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:34:05.326081+00:00",
+          "attempted_at": "2027-01-02T21:09:49.211201+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18229,17 +18229,26 @@
       }
     },
     "5901409f0e8472813d7b": {
-      "attempted_at": "2026-12-31T07:34:37.058292+00:00",
+      "attempted_at": "2027-01-02T21:10:13.596776+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:34:11.542668+00:00",
-          "items": []
+          "checked_at": "2027-01-02T21:09:55.479667+00:00",
+          "items": [
+            {
+              "title": "Leaders of Naga armed groups in India's 'most wanted' list - Eastern Mirror",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFhyR01UZzJvSWtEU0h6eFJzTHJ6X092ZG9QS0xyR2hWNjZld0pTbXJrRWRMeXdfR3ZMSXJ4UnlmSHlOb0xDRUxBcEJhLTM2bzJyUnpLbEJ5Z3RabmVxN29oUmJXcGx5cDNBNlQwakV0clZXSFZhVThNWVVGM1QxWnE1ai1fVGJjbGFySXNTUDZzZjNtMTV4UQ?oc=5",
+              "published_at": "Mon, 22 Oct 2018 07:00:00 GMT",
+              "publisher": "Eastern Mirror"
+            }
+          ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T07:34:31.058154+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:10:07.596611+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -18248,11 +18257,11 @@
       }
     },
     "d30b7879f114eb72dc55": {
-      "attempted_at": "2026-12-31T07:34:56.534281+00:00",
+      "attempted_at": "2027-01-02T21:10:40.418003+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:34:37.331867+00:00",
+          "checked_at": "2027-01-02T21:10:13.926597+00:00",
           "items": [
             {
               "title": "Who is Rohit Godara, suspected of plotting firing outside Salman Khan’s house? - The Indian Express",
@@ -18273,6 +18282,12 @@
               "publisher": "Livemint"
             },
             {
+              "title": "Who are Rohit Godara, Goldy Brar, gangsters behind firing at Disha Patani’s house? - The Federal",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1FGS3FsY0RXanozY2lNazBmNlZkdVNBN2ZwVnFxVHFGVW9YaFk5LTZTNFJ6bmVLY25mdDVIWEhsUklqb21fRl9oTXZYaXN6U1BOM3hWeHZsUGw2YXFfNVVhMnBWdjcxbkRNTHZvY2VWOUdKN3BzZkx5VmlLcWN4M2d1TXZ6YXBSdDNMQ1pyN0F5MmpOVUhROERVUkhzdw?oc=5",
+              "published_at": "Thu, 18 Sep 2025 07:00:00 GMT",
+              "publisher": "The Federal"
+            },
+            {
               "title": "3 operatives of Goldy Brar, Rohit Godara held in Punjab's Zirakpur - Business Standard",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0FUbzBBNEU2VS1wcnoydmxMelVuWl9ZYmJaTWVFcjE3aGllQkE3SFFTRC0wWmRTUjJ5RUNVUzV6ZHFseTNTLTh0RDFGTjY2dE85Y084UEdWYm5aSG5oZTJ6MjZKWmZzTzRFdzNFR1hPdEEtM0dzVDM0ZWloV0oxb0JzTVNVQ1duWmVoWGV6VG5Jc3Vjck9NVUdyclBIS2JBckx0TnNPczViS3lQbG5ldDZqeWpoRHNFd0RSbTctSTBON3JyU0hsbE930gHPAUFVX3lxTFA3WWo1eTlmWHdyX0hwbHpSNG9rWG9OcVhjZlJJeG5Na21zbG14QlNGS2FzMlVtTXcwVDlGT2M4bC00SnNTeXotRnhXOU1xTmZHeEtGQUVsYVNDUEF3UkoyMTV1aldIMnNJWGJ2eDdIWmRxWWhBLVp4UXl1Q1hIS053dDIzTTl1RG80NkYyTlhDbUNmYUFhY005cl85VnV0LWQ3Z2tmTGNpalpxbjh0bW1xaVZxeUFhanBlYjZGcjhlRmkycy1hV2FCbVl5WUtZTQ?oc=5",
               "published_at": "Sat, 16 Mar 2024 07:00:00 GMT",
@@ -18291,9 +18306,9 @@
               "publisher": "The Times of India"
             },
             {
-              "title": "Who is Rohit Godara? Gangster Bishnoi's close aide accused of planning firing outside Salman Khan's house - Deccan Herald",
-              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcmtIdVNRMk5YWHlvcDRocXpGTGhjcGk2VTZVS05rQWFoRjlKeTBDcHJ1M3NLTXJsVDFRUFJsd0FGaE9zY01DdDJzSmc3eEFEeEp3ZEJtMHozZXhwMEszcWFQNWtiZlVvb0NiQ1gySVFYY2wzbEdQOWFVM2tEUjN2RmFfWHpUV1puT3pxaWFHb3NUdjBIa3VfcFFrMGNVckNGOGRZeHVoTS1mWnVXRmFJLUMydENLUmYycjNUTjFpZ0FlZ05MdDRfMVZCZnhWYVhOLVFQeE85RjNXekY0MG5NTVluQUFPYmpYQTdGZG1n?oc=5",
-              "published_at": "Mon, 15 Apr 2024 07:00:00 GMT",
+              "title": "Who is Rohit Godara, the man behind Rajput Karni Sena chief Sukhdev Singh Gogamedi's murder? - Deccan Herald",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWk9GVDZBWE4zbDE1SVVLYjF1em01MUpwemI0WTdYMm5mRVVVMUlTYVczSUd6WjdqQllTOW51N19Gc1NUclBhcjFRTnNua19XMV9jeTgxcFh3bG1qWWVBeFVSYXVLOU9saXIzanJ6Z3BoY3FUTHo4dU5YSHRwZFljSDhQem9mM1g1dlZsTlpCc3JrRjFYVjF6N0RKUEt0SF9QUXpsWG04blMyTVRkN0VNVzlkNF9BWnEtdUJPcDFYSVNqLVUtVXAyX3RqaW8?oc=5",
+              "published_at": "Wed, 06 Dec 2023 08:00:00 GMT",
               "publisher": "Deccan Herald"
             },
             {
@@ -18307,21 +18322,13 @@
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNemVEZllCUmdRcGtrUlp0NzBQbk1OTktvbE4tenQxVE8tUHhqSExPVXhWRk42U05iY1RnbUlqbXhfRmFGOUpaQ3ZTR0lLdHgzSW5IcVBYWS13NF9pdnROQUlkMDIwQnZWb3NWM3lseUF4TnhsMzhVUXBJZFlvSmxVMUg5NVM2SXZOVi1pZkdzT1FQR25STkE2WXM1cmN4dmtUa0ljaVVuaHRuN3dpcDEtTVJqYkowbVJCelJFOWhqT1B1WDZ3NHlIdFkyWDFYbFd1enlFRVpOUlA1YlQwSkdQdVFCOULSAeoBQVVfeXFMT3JsS1VCUlFjSGlNOTQ5VWpaZmFfeGpwTC1fWXJsYWlXVmhLaTFJc2pGSWk0VE5EVkFJdDZ0ZlN3UVpVZDVLcE5oNE9SMzE5c1Q5NmxDQ3cxZGEyZ3BTZGRVUE92Q1VxUjRNX2VGeW9DM0FnblMySlRMbnk1eERlczJNOFJsZFRDTnJ1SlJtYklWZnN3SlBGeEEzZDVrR2ZaTnlvcWQ4cHJoYnlXUGpkTDZlWVF3NkhYajFzSWV2QmdLVjFUekVpYURveTVWUzVSTjNFVWhzYXZaYmQ1Tk81NDREUjJPeFkzVldn?oc=5",
               "published_at": "Mon, 20 Oct 2025 07:00:00 GMT",
               "publisher": "Moneycontrol.com"
-            },
-            {
-              "title": "Punjabi Singer Shot By Rohit Godara Gang In Canada, Then A Warning To Rivals - NDTV",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY0FxS3IyRzJKRy02b2hmOVduVmdSQW93Q0pTYmExenM0SGhkVUUxdmZ4bkJYc0VhcWh3WWt1MV9PTzN4YU5RUE5La1g0SzdOR2dCMlBJbU1heHJJUTNrWWQ3WWJxbXZXSVBVT2g2amJtdmtUTXBod2k4Rkg4VWJTOUllVnp5eHAyT2ZJVmtwM1pDREo0M2ctOEtuaXRua3V1QlNYRlFDYzR1dEk3cFgwSkY1X0RJWEJYSFluSE1tb0diVlpnSmfSAc4BQVVfeXFMT2diZzdxX2FpWTg2dmYzMVp3UjhRQVU4dWpqVHFBbWNHX1YybWh2aXgxUlV6eW8zNEFXX25WWVU1M25pOXJTd2pzcHUzMTFGVXh3YnVfOF91UklxVlR6aG5Jby1iS21ldm93aHpjcWpGNHlMR1JCdThKRmVQU3FGcGo3MlJaNGIzOHpEVmp2ZVpUTEtvVWQ3Q1J0cnh0dks5VkZjR1ZTS2RwcTJTXzR0TGNsLUFTYUV0WGNSM0hUOGlNcUU5RXhFaTUzd1hVYUE?oc=5",
-              "published_at": "Wed, 22 Oct 2025 07:00:00 GMT",
-              "publisher": "NDTV"
             }
           ]
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-24T23:15:02.659134+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T07:34:50.534145+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:10:34.417863+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -18330,11 +18337,11 @@
       }
     },
     "6770391fca83302b0135": {
-      "attempted_at": "2026-12-31T07:35:16.170911+00:00",
+      "attempted_at": "2027-01-02T21:11:01.948295+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:34:56.941947+00:00",
+          "checked_at": "2027-01-02T21:10:40.669010+00:00",
           "items": [
             {
               "title": "[Sunjwan Terrorist Attack Case] NIA files charge sheet against 12 accused men in Jammu - LawBeat",
@@ -18361,12 +18368,6 @@
               "publisher": "HW News English"
             },
             {
-              "title": "NIA files chargesheet in Pulwama attack: Jaish-e-Mohammed chief Masood Azhar, his two brothers among 19 named - WION",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWlUMWhoQ2x4c0dCcVRCaWswWjBjS0U1UUR4RWV2X2dvTjJEQnBQNGZuX0FocHdkN1FSbWo1SkQ5RFFxaFQwNWdoYTQ0N2dfdFBuZVhzTGFGZW9nVVhNSXFxRnloX091NnBkUEwtRlplVVpKTnJxTWNOWmo1SU9VRUNmVW5Wd291c3JCRk9TdUozU1RiWmNNdWtxRWxxTWNCTnRCM0VubVRqc3gwUGNjempUUXU4VDJjYWdkVklCd0JJc1M1ejlFX0FQVllfVzFXVGgzNXA3Wjc4NktibmpaOTczOA?oc=5",
-              "published_at": "Tue, 25 Aug 2020 07:00:00 GMT",
-              "publisher": "WION"
-            },
-            {
               "title": "Four Top Jaish Commanders Behind Pulwama Attack Continue To Operate From Pakistan - Republic World",
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQODJFLVV0NnNHNm9McDRvd0VSTktDSmRkVnIwR2J2UWpMQ1ZlWmlMbG9rQ0Z6aTJXY1dXQ1pWTVVrMDRkYTJwMlVZUmxvenJKZVkwblZPWXkwVzZsMllXdmZVcjlFWW5KMGFUOGFXS2oxeERJbk13eGp6RWZabEhqX2dsand2bS1fWVVkX05Ocmgxd2VEY1hTYnpDSHU1TEdmWm9UNUh6VEM3WlNNVnJndEhmNTJDMUhEVTdYVFdhdC1aS2ZOSDRucHdKTlIyME1l0gHWAUFVX3lxTE5EWmc0d3pKQTQwN25vMm9mb3h5dm8xbUFscUxBbk96NmdfaEZXb2lRMWY4VFhBeXdSdVZzQXpFQWhMMDdVMXZsUjdObmFhV3l5bzFQLVRnenNsRzNmZ1U0UkVpTFMwX1IxWTJjU09kRUdoU21wODJ4cXVpekZWRGxibzdCLTltR01yWHlVUjRXcTNmbTlvblRMR1NaQk4wakNROVdoY3BoNUJQbWFRbFZLMldxWHdNLTlScWxjQ3VFdXpncDVpaGNwOUVvWl85bDVOTFZhb0E?oc=5",
               "published_at": "Thu, 21 May 2026 07:00:00 GMT",
@@ -18378,7 +18379,7 @@
           "state": "failed",
           "checked_at": "2026-11-23T20:39:13.026097+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:35:10.170776+00:00",
+          "attempted_at": "2027-01-02T21:10:55.948119+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18388,17 +18389,29 @@
       }
     },
     "ef071fe5c4aa0ba46619": {
-      "attempted_at": "2026-12-31T07:35:35.846092+00:00",
+      "attempted_at": "2027-01-02T21:11:24.397348+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:35:16.389154+00:00",
+          "checked_at": "2027-01-02T21:11:02.220275+00:00",
           "items": [
             {
               "title": "Pansare case: Police on the trail of Rudra Patil - The Times of India",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFpRZkpUUGwyR0NZbmEzMHZ6MWgzUTVuVDVFcHBjWU1qVUw1elJNblFndWVzZUJ2bGE2NHNhM05JUHpTZHhKUGZvY2kxYXlkdGhpNzV1VS1aZE5SdTV2cUZOTUhaV3ZaOEc5UzdKYS16ZHllSkdTN1NTell3MC1JR3ljaGNZWTRya2hQMm5mWDBha2RjVDRWUmhRWi1NbXE5d0J2M09tZF9wcUM3MVFrTXd0el8?oc=5",
               "published_at": "Thu, 03 Dec 2015 08:00:00 GMT",
               "publisher": "The Times of India"
+            },
+            {
+              "title": "11 of Hindu outfit chargesheeted - The Hindu",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlFWYm9fV0tVUXU3YWpVUkNtNVpzQnpZdDBXT21vLTcwTXhvOVFLZlRYeGpoN0RZSGJtWm04akE2Y3o4aHlyYkl1dHVuQm43R2RXMmpCdmRTRDZpT2tFVUhNTHFBZnlweWJxeGdOdWtRa3A3YnQ4M01ZTVVpN2tCWk96aHE3bXl2cTVmUEw2XzF1czJkbHfSAZwBQVVfeXFMT2pSZkxfamZyQzRpYmxOb3hhRHM3aGc2ZkVHZDZlell1VENkclc0czFrLWZpcmwwZk5FdjV0VUxuM0ZMR3l6T2lRZEg4RVBPZVF1QUppS1dpYVhJeWJTY1Z0WUIxd1V1WFA4ZFRocmJwdlZTa3BsdEViQ1ZpQmdIM1kwcmlfVnE2ZXRIUWR5VjRNNUdoYmtsTExZX0FT?oc=5",
+              "published_at": "Tue, 18 May 2010 07:00:00 GMT",
+              "publisher": "The Hindu"
+            },
+            {
+              "title": "Goa blast: 11 Hindu right wing activists charged - The New Indian Express",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0MtTDg5YzV4UWtXbjlmaWVJVWVneXItck9Oanp4Z3pyYnE4cGNfUUtqcFp5T3VXYmJ6a05EMmp4TDY0OEd1MnFhTFZ3RG9pSDNBYUtSWGdidjFUcVZHaDJrNFBsRDFCUlVvVWJuOFo2eGZRTTN2emwxYV9LZkNVZ1BjQktiMjNMekFsU1JydUJNeVpjbGU4T0JMTml3MWFJQTRGYTY2RHI3YkU5TWhR0gG8AUFVX3lxTFA1aDFybkFPZ01ZMjZlVHpjWU5SMmk4cjlhZGRnMVV6VUxUNGJnN3NxYmVaMHN5YnMyRWxjVEh3Y2JCU1dZaUFlOXRfRnplZ3dnak9UbEE2a2xzVGRwR09MdThCc2ZwTnNRLTZYWEdhSF9rM1BvVzFXWWszbkNWcFdxOTdleTFOLWhiRXNXT3ozN3N3RlBpWkxCVmZSZDEwU3hhWllJV0lWZjlKeEVoS1hGb2Y0Z1pkQWhVc3BM?oc=5",
+              "published_at": "Wed, 16 May 2012 07:00:00 GMT",
+              "publisher": "The New Indian Express"
             },
             {
               "title": "Goa blast: NIA chargesheets 11 Sanatan members - Rediff.com",
@@ -18417,6 +18430,12 @@
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObHEtR241cTlVY3RBdXgzZnRLQ2UtQzFGRUlSbHJTUDVQWU9RNUR1OF83Rk16b3FscFdTTjdFai1NZnY5NVhrVV9BTGlmTDlyRTBadjdxdnNuaEloZVNqOHNtRE5BeEE4U0dUUzBiSHc4TnNUMGU0LVNWbm1ESGFnWnFoNlR3Z2xzMnVHRWpGTXdRLVFCbkZQV2pFV0xhRElJeVFnQTBELVFuVS1VbzBiSdIBtgFBVV95cUxQMTE5YXBqZXl2SE03bnkyZzdMOHFmUEVFRmdnTkVQdnJFT0tZOF93ZFd6cVZCRUV2UEYwM3pub01mZUdtbS1zalgyaGVxRjEwQXlaTmJIZnRyV0NWbUJrR3U1UEJFMThSaEVxdmJScXZ6ZTlldHl3YkdDbTFaSzh5UGZoNWtzLWRqdmhvTEl0YmhZQU9BejR2R2k0S2hlTVhkaGhINVhpMXZvSldmcDRkUldHMjNVUQ?oc=5",
               "published_at": "Sat, 16 Sep 2017 07:00:00 GMT",
               "publisher": "The Asian Age"
+            },
+            {
+              "title": "Margao verdict: Will the witch hunt begin for IM now? - The Milli Gazette",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWV93bHZOSXRXd2VlTmNxR3JpVko4NHRWYi12S1BiVVdmcm1PR1pWeDJhTmk4eGYxU2w4eTN2TGI3UTBqQzc3dkxXN1ZQNkNlelRqR1lTczVxQ0pmSGVVUlRWby1fc1BmTGkwRGxZV1NUallBNEZDLTF4ZkJ6RlV3NlBSVlpzX3ZtNUNsYk5kTVV1MHRTbWQzVDBZOUZEMHZ5OVY1WA?oc=5",
+              "published_at": "Sat, 01 Mar 2014 08:00:00 GMT",
+              "publisher": "The Milli Gazette"
             },
             {
               "title": "Is Margao blast linked to Kalburgi's killing? - Deccan Chronicle",
@@ -18442,7 +18461,7 @@
           "state": "failed",
           "checked_at": "2026-12-24T23:15:44.768823+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:35:29.845934+00:00",
+          "attempted_at": "2027-01-02T21:11:18.397202+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18452,11 +18471,11 @@
       }
     },
     "e76391419db8e573e594": {
-      "attempted_at": "2026-12-31T07:35:54.590347+00:00",
+      "attempted_at": "2027-01-02T21:11:40.893688+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:35:36.147756+00:00",
+          "checked_at": "2027-01-02T21:11:24.699831+00:00",
           "items": [
             {
               "title": "Properties of 19 Khalistani fugitives likely to be confiscated, says NIA - The New Indian Express",
@@ -18471,12 +18490,6 @@
               "publisher": "Firstpost"
             },
             {
-              "title": "Big Crackdown On Khalistani Terrorists, 19 Fugitives' Assets To Be Seized - NDTV",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTFFUckgyaDNLTE1ER0ZWajVqek4tQUMyRU8wTGFPR1hTN1cwYks2RkdZMDdyUzRRVU03eFQ5QUQzV3lVLXlXellVOVhTR1ZXTjZYV0tTdEdXd1lZdEFNcXdhc0RrZ0RYMGVLVEVoblFNUklPMWQ0WmJGVXRGM0RPRlVZR2dlelpVOU9tX1Y5bGJCdV9sd3JNRWVFeWF0U0ZMX180V016TlRnM3hpOXNLbU13VDJVcUNlTUNobUNCRdIBxwFBVV95cUxPRnpfQW5XeGw4SzJPbkwtUjM3cEtNTFpHMzVXYlRiY0Z0VHYzUU1BSmozbGJwaGpXX0NzQmRMMHJ0NlRKUE5kTExwTWtCOGRvWUEzX1FTdERNU2lDcnB5bDIzellEckZHWTJQeHFSZEJCX3hnMzU0ODhoV1I0QmlkZFpKOVNVVmxpWUI4TFp0MXpVdEU1bm1MZTFPX2JqSzh3YUJjdXlHNzBKTmZmZmRfUU1pQWkxRkxlalR1aGtadU5ncEI3Q2U0?oc=5",
-              "published_at": "Sun, 24 Sep 2023 07:00:00 GMT",
-              "publisher": "NDTV"
-            },
-            {
               "title": "Big crackdown on foreign-based Khalistani terrorists spreading anti-India hate - India Today",
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkdzazMxQjlpQW5rTW4wQnVqSmxuemxBNzdicklzcHY0eWw4czdxaGJaRndQdGVOUGNmOTNxczlHWkRQMlFfVTl0dDJFVDNsWlNMUlZUeF9HR1hCQzRVNVk0dTRyUWNfUmdjSE5waU1Lc3hZeDJqZXBpVHVFNmFYc0RhNHRmeDY5UnhQaEtLUm9zVFNlTWxBQ0I3RzhGRkQ0R0dKMlRPN09icXpvNkMydFc3dTI1SVd1U1ZQWkFGM3I4RkxrNU92SmhtNG5kVUF20gHWAUFVX3lxTE9ZYzhVZ2VhcGlFeDZ1aFlmVGc0WmlQM0pNejZYUWdidUhMTm5pOFRLcmVGd3NHMktJVnl1b2Fra0E0Wm05Yk9fd2tHdXdsQTVEUWFxTkVoMHNCQ0NFN1V2MTJJSTViVDV1bnNRcm1EVnZaX20xTjVuV2FSbHZFN184VXRESzR3SlRMdS1UUDZTWXQ3YjZXWTJDU0Q4NE1yT21RUTVZSmVJYWxqeGdXZXQzYlB5azdobmxwbk1DTjdRdVZSNHdaYVd4bjJsOEQ1Y1hRYmg5UEE?oc=5",
               "published_at": "Sun, 24 Sep 2023 07:00:00 GMT",
@@ -18489,10 +18502,10 @@
               "publisher": "The Week"
             },
             {
-              "title": "NIA files charge sheet against 16 foreign-based ‘Khalistanis’ - The Hindu",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZG9nX1dnNUZVZWdFVHVJOEQxYjhSTDR2R0dET0RzamVUcWJQVTRYRmZYRHY0R29SbExGVXdSanRjbXBpUVlWU2Q4VUMxT3BLekc3RDk5allVV1h5bmhrVjVsQnRLeGJwaXRzNklYaXA1ZGI2WkR1WWJWaldLR0dWSHYwaTAzQXAtTk5HWFF2VnlfU2ZadFZPcXRGX2lyaGxCV2FZWE00Wnlwc1BKSmZuSmRYM1ZkNERr0gG_AUFVX3lxTFBkbGEtOFZOenFzQi05dUlMTlZETXVKV09udy1fYzZCOHNnX2F6Nm1XcWptWTM5UVY4SEJUN1g5YkNybU1wT0kzd0JvYWR1djBGekVlUXhvbnZwQ2VfSmlaMnRWQmFyaXdkOWtwZHFrNlVtZXNUTHMyZU81emlWQ2w0c2JYelgtNlBsR3ZrakFqSEZ3aVRXeVU5cWlTd0hQY0FOeWVFOFAxcVVlcXJ4SjBHdl9acFBmSlR3Z3VpbFow?oc=5",
+              "title": "NIA Charge-sheets 16 Khalistanis in Referendum 2020 Case - Kashmir Observer",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0dPODh4QlhFa3ZLeHVrOXVJNkxPYWRMRTB3NUN3WVJ1VFRTV0V6NE1NZklWX1BYQ01pNHI5SG5GMHRaYjd3RnJVeHpPcnhGczJ0M01DUmVVRWhsSUVmVWw0dWNDdGZwbUdkazhyX1c4UktVZlZobnZuQmYxanIzeGQ3ajRGbHluMTkxdlRoUm9qTXI3Q3hMekktT2M?oc=5",
               "published_at": "Wed, 09 Dec 2020 08:00:00 GMT",
-              "publisher": "The Hindu"
+              "publisher": "Kashmir Observer"
             },
             {
               "title": "NIA chargesheets 16 foreign-based Sikhs in SFJ case - The Weekend Leader",
@@ -18518,7 +18531,7 @@
           "state": "failed",
           "checked_at": "2026-12-26T20:32:01.879457+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:35:48.590194+00:00",
+          "attempted_at": "2027-01-02T21:11:34.893512+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18528,20 +18541,18 @@
       }
     },
     "f4905d4143610fef8aef": {
-      "attempted_at": "2026-12-31T07:36:13.453302+00:00",
+      "attempted_at": "2027-01-02T21:11:57.789986+00:00",
       "sources": {
         "news": {
-          "state": "failed",
-          "checked_at": "2026-12-28T23:10:31.638191+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T07:35:54.858971+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:11:41.138079+00:00",
+          "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-28T23:10:47.400897+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:36:07.453149+00:00",
+          "attempted_at": "2027-01-02T21:11:51.789816+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18551,18 +18562,18 @@
       }
     },
     "3a187599408998d66278": {
-      "attempted_at": "2026-12-31T07:36:32.801127+00:00",
+      "attempted_at": "2027-01-02T21:12:15.046500+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:36:13.686991+00:00",
+          "checked_at": "2027-01-02T21:11:58.070772+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-26T20:32:40.813954+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:36:26.800989+00:00",
+          "attempted_at": "2027-01-02T21:12:09.046364+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18572,11 +18583,11 @@
       }
     },
     "2cb48216c5814ba57f33": {
-      "attempted_at": "2026-12-31T07:36:51.629266+00:00",
+      "attempted_at": "2027-01-02T21:12:33.838170+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:36:33.005698+00:00",
+          "checked_at": "2027-01-02T21:12:15.300182+00:00",
           "items": [
             {
               "title": "NIA declares cash rewards on 10 terrorist wanted in attack on convoy of Assam Rifles - BW Police World",
@@ -18590,7 +18601,7 @@
           "state": "failed",
           "checked_at": "2026-12-28T23:11:27.336878+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:36:45.629129+00:00",
+          "attempted_at": "2027-01-02T21:12:27.838039+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18600,18 +18611,18 @@
       }
     },
     "761ed15fdac079b60618": {
-      "attempted_at": "2026-12-31T07:37:09.209931+00:00",
+      "attempted_at": "2027-01-02T21:12:51.959370+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:36:51.835501+00:00",
+          "checked_at": "2027-01-02T21:12:34.105374+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-26T20:33:21.456075+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:37:03.209794+00:00",
+          "attempted_at": "2027-01-02T21:12:45.959213+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18621,18 +18632,18 @@
       }
     },
     "f215abed003197fb3093": {
-      "attempted_at": "2026-12-31T07:37:26.701666+00:00",
+      "attempted_at": "2027-01-02T21:13:10.425322+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:37:09.453197+00:00",
+          "checked_at": "2027-01-02T21:12:52.234904+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-18T23:11:17.603752+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:37:20.701510+00:00",
+          "attempted_at": "2027-01-02T21:13:04.425148+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18642,11 +18653,11 @@
       }
     },
     "a6a2813a94a6a3c2867e": {
-      "attempted_at": "2026-12-31T07:37:44.823676+00:00",
+      "attempted_at": "2027-01-02T21:13:28.511370+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T07:37:26.913557+00:00",
+          "checked_at": "2027-01-02T21:13:10.710840+00:00",
           "items": [
             {
               "title": "NIA declares cash rewards on 10 terrorist wanted in attack on convoy of Assam Rifles - BW Police World",
@@ -18660,7 +18671,7 @@
           "state": "failed",
           "checked_at": "2026-12-24T23:18:08.402375+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T07:37:38.823534+00:00",
+          "attempted_at": "2027-01-02T21:13:22.511210+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18670,18 +18681,18 @@
       }
     },
     "8a840b650ee25d4b5cb4": {
-      "attempted_at": "2026-12-31T15:43:52.394263+00:00",
+      "attempted_at": "2027-01-02T21:13:45.951403+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:43:34.372004+00:00",
+          "checked_at": "2027-01-02T21:13:28.759996+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-26T20:34:23.195264+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:43:46.394139+00:00",
+          "attempted_at": "2027-01-02T21:13:39.951248+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18691,11 +18702,11 @@
       }
     },
     "2fe3d23861882e4e2843": {
-      "attempted_at": "2026-12-31T15:44:10.949902+00:00",
+      "attempted_at": "2027-01-02T21:14:04.102947+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:43:52.673510+00:00",
+          "checked_at": "2027-01-02T21:13:46.197052+00:00",
           "items": [
             {
               "title": "NIA declares cash rewards on 10 terrorist wanted in attack on convoy of Assam Rifles - BW Police World",
@@ -18706,9 +18717,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:44:04.949753+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:13:58.102822+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -18717,11 +18730,11 @@
       }
     },
     "feac3083972a66bbdfe0": {
-      "attempted_at": "2026-12-31T15:44:29.154597+00:00",
+      "attempted_at": "2027-01-02T21:14:23.229991+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:44:11.241546+00:00",
+          "checked_at": "2027-01-02T21:14:04.404693+00:00",
           "items": [
             {
               "title": "NIA clears ‘Hizbul militant’ Liaquat Shah of terror charges - The Hindu",
@@ -18740,12 +18753,6 @@
               "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWxaN1hPTXlJR0RUVjY3Yl9DbHdDeldXTWlQWlM2c3pJeGVvaUZ4ODB1b3dUajZoX01PTmJQeEpQbGt1OHRIS0J5VVZqWUVNOF9BbE5YblhKRHFRbkd6dklyYWl5X2lfYWhxRC1WY1pXZ3FnTEFXX2FhTzV2TEhFbHhOVnhkSmlwRjBtS2hvN3V3d0U3UXE1UW44OWdaaHBidGp3QmZISDFOTjNha2tXWW1zWmZEUDV0LUU0QUxwOGXSAccBQVVfeXFMTXpsSzhiS0luRnI1Y0NIVVp1ZFpvNk1rNlJIRXZEVDJIbXVZZjBvWDhhaXdqbVk1eVN6TDdKSnZWblhCS05TTWJWQnY1OGV3Y3Bzb3FnZkVsdUxPOFpDU3dGYlJxUzVfTXZBcVIySGdQNkJ1UkQ0TldNM2dUdjlnRFZZREExekpfTVhmRGwtYm5vOU84TzlPeVdlR25QM0kyTG84NmF1ZEN4ZjRvSURlWE0wV3hfMERXSlF4MkhHSE16TktMUGU4aw?oc=5",
               "published_at": "Wed, 28 Jan 2015 08:00:00 GMT",
               "publisher": "The Hindu"
-            },
-            {
-              "title": "NIA wants information on this informer - Oneindia",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXh1TE9YQ0otQjRYUUowZnpkWW1fM1dLLWFpbzBDLTJDY25MTHN1emRWby0zVGtPRC1sSWNCbHdaVURxblR3VWFfeDlENHRMeTMybk0wUE5ReFZXcVhVRTQ3aVhESmVKaVlCeGpsNDRnOXNwejRIbjhUa2w1bW1tQWxfa3p5QkwwNHM5MTNsTQ?oc=5",
-              "published_at": "Sat, 19 Sep 2015 07:00:00 GMT",
-              "publisher": "Oneindia"
             }
           ]
         },
@@ -18753,7 +18760,7 @@
           "state": "failed",
           "checked_at": "2026-12-18T23:12:48.224667+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:44:23.154458+00:00",
+          "attempted_at": "2027-01-02T21:14:17.229858+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18763,37 +18770,18 @@
       }
     },
     "c069b0355324f49e12b2": {
-      "attempted_at": "2026-12-31T15:44:48.722864+00:00",
+      "attempted_at": "2027-01-02T21:14:40.162859+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:44:29.471038+00:00",
-          "items": []
-        },
-        "gdelt": {
-          "state": "ok",
-          "checked_at": "2026-12-31T15:44:42.722714+00:00",
-          "items": []
-        },
-        "x": {
-          "state": "not_configured",
-          "error": "Set X_BEARER_TOKEN to enable automatic X searches"
-        }
-      }
-    },
-    "ef51dd23a91be09027e0": {
-      "attempted_at": "2026-12-31T15:45:09.847221+00:00",
-      "sources": {
-        "news": {
-          "state": "ok",
-          "checked_at": "2026-12-31T15:44:49.021128+00:00",
+          "checked_at": "2027-01-02T21:14:23.543945+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
-          "checked_at": "2026-12-26T20:35:41.788754+00:00",
+          "checked_at": "2026-12-31T15:44:42.722714+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:45:03.847103+00:00",
+          "attempted_at": "2027-01-02T21:14:34.162740+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18802,12 +18790,31 @@
         }
       }
     },
-    "c2839fd235c46230ca8c": {
-      "attempted_at": "2026-12-31T15:45:29.850858+00:00",
+    "ef51dd23a91be09027e0": {
+      "attempted_at": "2027-01-02T21:15:02.019386+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:45:10.144572+00:00",
+          "checked_at": "2027-01-02T21:14:40.444018+00:00",
+          "items": []
+        },
+        "gdelt": {
+          "state": "ok",
+          "checked_at": "2027-01-02T21:14:56.019267+00:00",
+          "items": []
+        },
+        "x": {
+          "state": "not_configured",
+          "error": "Set X_BEARER_TOKEN to enable automatic X searches"
+        }
+      }
+    },
+    "c2839fd235c46230ca8c": {
+      "attempted_at": "2027-01-02T21:15:22.582011+00:00",
+      "sources": {
+        "news": {
+          "state": "ok",
+          "checked_at": "2027-01-02T21:15:02.301207+00:00",
           "items": [
             {
               "title": "Interpol help sought to trace Keralites in Syria - The New Indian Express",
@@ -18833,7 +18840,7 @@
           "state": "failed",
           "checked_at": "2026-12-18T23:13:45.172753+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:45:23.850722+00:00",
+          "attempted_at": "2027-01-02T21:15:16.581860+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18843,11 +18850,11 @@
       }
     },
     "eac0015dd099fa658cfb": {
-      "attempted_at": "2026-12-31T15:45:49.477628+00:00",
+      "attempted_at": "2027-01-02T21:15:42.585674+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:45:30.195321+00:00",
+          "checked_at": "2027-01-02T21:15:22.887071+00:00",
           "items": [
             {
               "title": "Karnataka: Suhas Shetty murder accused Mohammed Muzamil and four others booked for assaulting jail warden - Organiser",
@@ -18874,6 +18881,18 @@
               "publisher": "Swarajya"
             },
             {
+              "title": "Karnataka: NIA files chargesheet against 11 accused in Suhas Shetty murder case - Deccan Herald",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnQ2ZDFfRHhPTUFhMUk5eU83T24zeXVhbkM0MF9LdjZEQVIzS3BxV2psVk02M0xUY2ZqenlZOXZSNTBrYkgyeHZFNy05RXpLWl96eDVoaEU4eVdhVzBfTFZiZEk2TUFNRlh0dk1kRWNMY05kcGRFWHZoZlYwNktodnB1ZE5kQTdpWEllRTVUWkJ2SGpqY2FUanVnU3VRcHk0NmFqeUlKZ014elFZYUZ1dkllZC1BT0o2UTJMWV9zdFZVQ3lHSFNtMjZtY01KSU12ZHJxZVpQY1c?oc=5",
+              "published_at": "Thu, 30 Oct 2025 07:00:00 GMT",
+              "publisher": "Deccan Herald"
+            },
+            {
+              "title": "NIA chargesheets 11 accused in brutal killing of Hindutva worker in Karnataka - The Siasat Daily",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1EwZjg0bzV4eGtpbTUwd1FwTVBWNXBKUkkxT00ycWU4WG5FcWpyNUd4bUJUQVRkT0sxX3NLNV9MN0h3aTNYcXZ3bm5QelFONnI1c1RSRXM3SDc2YkNQZFV3Z01NMnpIUmszY2tjQXN5NHdMdVI3OThnLXY5dGxhTnhhTXV6WnFpMWc1a1hiNXNtRldEX0RtdUMtbDlUcE5XYjBCd2tTMVlMWU9SZ0HSAbMBQVVfeXFMTlhiazZPcWx1alNEV2diUmpTS0VLTTRHaHNvQmVMcGxaM29ZZHdxcnVBVWFoMnAyRTRYSnd5WUxZTGV5RTRIU19DbEhaNmpjUWMyd1F2T2xNV1lsR0xTTS1hdWg3NURlYXpROHBWU1dPZlBnWFlIUlJkbWIzSjVQY0tQbEFjTF9rUHVzYmphU1BjbEIxa3VCTGxrVDM4UnFjQy10bUdydm5qVDRZajdHRXNvWWs?oc=5",
+              "published_at": "Thu, 30 Oct 2025 07:00:00 GMT",
+              "publisher": "The Siasat Daily"
+            },
+            {
               "title": "NIA chargesheets 11 accused in rowdy sheeter Suhas Shetty murder case - The South First",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWhqRS1zNFZrQndHaVVjMEFzMG9LOGZLdVdLTVU3ME5DUGkyaUVoeTN1THVvT01rSXFjUlNEcVJhNVFpTXB3blpXVFpMcWRyc001b0Z5dEV1UUNSRDFOMzZwWUVYMm1Zb204c0FxRjc1VzRqLTZ1dHlES1UzY3JUQnZSVzVkWUVFNEtzdkJZU29Jc2RiZk14cHdmRkdaVnV5VEVUMy14WnVrZw?oc=5",
               "published_at": "Thu, 30 Oct 2025 07:00:00 GMT",
@@ -18896,18 +18915,6 @@
               "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnBYVnZsbTYtUENiLVdUWjZWeEQxNHdiOFlRNDV4aWVwSUNGWTROMEh2T2gtZ0JHOHBadWhTVWNWVFRsUDNrVkxYTDRqbkxPUFVwVXdqSDZVTnhLS2VxRDcxWXFCN3IxQkRuNEY0RjMzRkFIWU54X1dxYXRtbGV5UjE3MUZObHo3UDNuQmxWVlBqSjdfdXRRNmJ0ZTFhLXhWQWdrZlRmeUpFeWJBSk9tWndrakc4bnE5cktRdVhOVGtCWDRtSDVVUw?oc=5",
               "published_at": "Sat, 28 Jun 2025 07:00:00 GMT",
               "publisher": "OpIndia"
-            },
-            {
-              "title": "Karnataka: Suhas Shetty murder sparks outrage as BJP demands NIA probe into alleged Jihadi conspiracy and PFI links - Organiser",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbk5rVVN6ZEkyWDlkQ0lITGtoZjNiT0FOVkd3bEczTnZkMmdJaTlmUEZrNUs2akRTQTdMaGU2S0QzSzUtYUNMaTF4YVc2RGJfSHh1R2VNOWE1d295M3BTaGt6VmJab2RhMlJTLTUxQTdoNEZ0bnNxdXFNZ3VQZUlHM0hIbjh5bmVWcjMxUU8xVmRqNTdsd2JhamR2R1JnZDJZVkhQN3hsdkVBc0NyTm4xLWlDcF9COTZCYU9oaHltRlQxeFhWdmlZMVk5eTcyTFQwQ3p3ODR3b2RERkpJVmxIT3c0S0ZQVkxtNWM0dG1ETlcxX1Az0gH6AUFVX3lxTE81VUc0Z2ZWcThrYVJzSmJ4YXMtYkJweXp3NnQ2TFpFOVZPX3RPRUdMZXNiRDhXZFdGMGRtU1dXVTA5dzRlWW1RaHI2cGk5ZTFrOGhmZ2ZybDRYUlVWOURSNmszX29IM2pCZnNyZ2FhOGJfdlVRMFEycVlUVjBQckJLUThKSllSNzMyVWgza1pWY0RDSmtsU25XSERueVQ0anBOZWM0cThlZlhCNlBNdGczalpWcm5OaDk0eFJfX0ljR0NaazFHN25hSGdyLXpnUnpjRHdXcnFwbFpxRWxzUWppQTQ4ZDdpdUVObGxfQzlsRVRUZXV3Z3o5SFE?oc=5",
-              "published_at": "Fri, 09 May 2025 07:00:00 GMT",
-              "publisher": "Organiser"
-            },
-            {
-              "title": "Killing was planned, NIA chargesheets 11 in Suhas Shetty murder case - The New Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUY4bm1DMnllZ2ZEemRnbVdZbk1NRHdIaTBUVXcxSFZRVnZYa3AySWlVemxiZHJXME9ldkYzWWFzN0dCbXFTckNXSlFBdlNJSC1CLVBCVlRlWlM4allBOEJDYW9vZEl1VkU3eHo3VVQ4YVlIcV90ZzA2ZWNkSFp5UDRIUVJITjE3OE1UMkptWGNnQmRYSzIzd1V4Q3pVX0dYbHFCd1JKWlUtT19rWEpSa1c2c3ItZ2pabEx6MlF3c2ZPdXFrWEx2aNIB1gFBVV95cUxQUk1XMEVnMHRzMFZNSmdPZEZRQmxhN0YyOFp0dUN5T0ZVaFFOQmtSWF9DWHRoYlpRODUyV1FxYlhWU3Q5RmE4S2hpdGZRbUxRWmYtVDlIZ3NJY2hRenNlTGxvYTRWblk1UGUtRWxUVU9Hc1dxNVdVV2E2MmlnVHVqX1hvVGEyd0lUUkFXY1VmRmhraEdSTlFfMFVKdVdBQlRLNVdhR1ZqRjJqelpIVE5OMHg0QnhLb3dWWXpKQ1FOcTAtclJIUFRtMkR1MWR4WTVidEFDUEFn?oc=5",
-              "published_at": "Fri, 31 Oct 2025 07:00:00 GMT",
-              "publisher": "The New Indian Express"
             }
           ]
         },
@@ -18915,7 +18922,7 @@
           "state": "failed",
           "checked_at": "2026-12-24T23:20:28.715618+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:45:43.477490+00:00",
+          "attempted_at": "2027-01-02T21:15:36.585504+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18925,18 +18932,18 @@
       }
     },
     "7b105952c7d6167c3df9": {
-      "attempted_at": "2026-12-31T15:46:10.144417+00:00",
+      "attempted_at": "2027-01-02T21:16:01.429254+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:45:49.753432+00:00",
+          "checked_at": "2027-01-02T21:15:42.871488+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-28T23:14:57.574310+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:46:04.144296+00:00",
+          "attempted_at": "2027-01-02T21:15:55.429097+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -18946,11 +18953,11 @@
       }
     },
     "025cd899b4da23f00044": {
-      "attempted_at": "2026-12-31T15:46:36.869711+00:00",
+      "attempted_at": "2027-01-02T21:16:21.525586+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:46:10.443029+00:00",
+          "checked_at": "2027-01-02T21:16:01.701657+00:00",
           "items": [
             {
               "title": "NIA seeks ‘proclaimed offender’ status for 3 Kalyan youths in ISIS case - The Indian Express",
@@ -18983,10 +18990,16 @@
               "publisher": "The Indian Express"
             },
             {
-              "title": "3 ISIS Sympathisers Arrested by NIA After Being Deported from UAE - The New Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTBPc0FENGxRNGF5LTh6bENlMjVpS1lQQVlqUGYydGN4eUlrWUx4R19FRTc4TF9MU01NOHpzVzVoTDVHclFzQ3JZclcwOHFZemJlOFlGYmRJd082WEJpYnZsRDZaSjV0QTRjcUdSTzdhLTlpcDhmMnVPcEpYaFl1c0tiaHB4NGhpODB5TjBXMVZMZnJqYzNMZ1daNzh5LXpKd085TzYtemsxdjdpdTc2MXNvWDRJV0xhRUl1eDRNYXYtVUtpUG5N0gHUAUFVX3lxTFAzNEhXc0NvcmFvQ3F6eE9JdmpVMU1QeWJULXFPemw2Z1BvdXI3S19aSXRqRUFCSk1JVGUtc3UySmVqWm1UMVlkWGM1ejRfTWw5Yk1qYVlzejJZYXRzZ0haUDlhczZMZWNKR1ZxRXNDUUFFU2tOOUprbjhXTlhaak5TNlo0Vlp2cmhYXy02cmZta1k5MldLZ0d3aVlvOWhSZXFfNV8zYmg2bm0wN2JSWXlyNW9QTm5nT0ctLVowdHJadDg1OTRnTXB2c0wwdUNhUXRGZnJV?oc=5",
+              "title": "Three Indian Sympathisers of ISIS Deported From UAE - The New Indian Express",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU1SczJuX2NQN3pqQW5wQVdRS0NzTXl4T2xzY0M2SnN4NC0ySEROalV5MjRkdnpBTG1ucG1wcUNPcjFHWk9zZjJQd3hYWWZNWnZ2eVhmdnlVdDlOLVBWOTZrN04tOExOVDNneUhCeTMzRkhVc0ZxbXJBSjUtVEdRRlBVa0hKdTBWMm9OblNTdzRySkdkWTBOVWdPc01oQnZsMDlCQkR2LV80eUNxWkJhZWMzQznSAcIBQVVfeXFMUFE5TEM1WFk2dzl4RlNOcEQzVXp6X1diS2lwbmVwZW94TnY2Qk03QVB6R1R3b0EzdmdsX0NyUVcxUjBicEpBekozeVFpR0ZRa25Ddy1VNjktSkxIUHV1QUtxbEhaMERMOU9jRnVlMk9UVWh6WXoyS3NjWUZIU3lUQ1d3bFNkaDNfR1N2czVSVUdad3B5aHZMZFVpRUFqbTNERFhNVXVOQU15cktTTlRONHM5dmV3V0xaU05JVDhKNzhqSWc?oc=5",
               "published_at": "Sat, 30 Jan 2016 08:00:00 GMT",
               "publisher": "The New Indian Express"
+            },
+            {
+              "title": "Happy with jihad, I won't come back to India, Kalyan youth with ISIS says - The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV29lOFVNUUVUc3NuSzhKcXM4endRVndQQkM2NHp5NjhKb1kwQmhOZEtNNTBBcF9zRy10ZW0yc0wxbEN0NEo3RnVRQm9LUDBUUGkxVWZEWExCNHZVeUt4Ri10MXRfY3BOZGo4NDJNTTJEQ0RVZF9UdzZ4RlBFM2F6ZjJXWXk1WXhjQVFpT0p1UXlvbHhPN3BhWE5udmJBQV9GV1VJVEE0bEJQbmp2TUlhTnYxaWhqZV9KdjljRUJqOEg5XzNXZkJXZFJFejhDZFNxaS1n?oc=5",
+              "published_at": "Sat, 10 Oct 2015 07:00:00 GMT",
+              "publisher": "The Times of India"
             },
             {
               "title": "Kalyan fallout: Parents now cautious, extra vigilant about children’s whereabouts - The Indian Express",
@@ -18995,29 +19008,19 @@
               "publisher": "The Indian Express"
             },
             {
-              "title": "Three Indian Sympathisers of ISIS Deported From UAE - The New Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU1SczJuX2NQN3pqQW5wQVdRS0NzTXl4T2xzY0M2SnN4NC0ySEROalV5MjRkdnpBTG1ucG1wcUNPcjFHWk9zZjJQd3hYWWZNWnZ2eVhmdnlVdDlOLVBWOTZrN04tOExOVDNneUhCeTMzRkhVc0ZxbXJBSjUtVEdRRlBVa0hKdTBWMm9OblNTdzRySkdkWTBOVWdPc01oQnZsMDlCQkR2LV80eUNxWkJhZWMzQznSAcIBQVVfeXFMUFE5TEM1WFk2dzl4RlNOcEQzVXp6X1diS2lwbmVwZW94TnY2Qk03QVB6R1R3b0EzdmdsX0NyUVcxUjBicEpBekozeVFpR0ZRa25Ddy1VNjktSkxIUHV1QUtxbEhaMERMOU9jRnVlMk9UVWh6WXoyS3NjWUZIU3lUQ1d3bFNkaDNfR1N2czVSVUdad3B5aHZMZFVpRUFqbTNERFhNVXVOQU15cktTTlRONHM5dmV3V0xaU05JVDhKNzhqSWc?oc=5",
-              "published_at": "Sat, 30 Jan 2016 08:00:00 GMT",
-              "publisher": "The New Indian Express"
-            },
-            {
               "title": "Areeb met three friends from Kalyan a month after family was told he is dead - The Indian Express",
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTZ4QnIwVXg5SGVXWTdhQ2RVNm5sWnd0NHlzRDVmZFJzeVNQRVd1dVFBVFZsZnlTNm82aFJLZmZ2Mm1TLUFTN25CYk12bXk4MVJOZUoySm9haEphaGdnejZpOUFqMDluUTBHeC0xNEVWZ0tLVDlvWHEzM25EV3l2cFExQWxzSTNmaEFhc3FXb1VLVl9fVGJiMWQyNHVaOFpGRGRpQmM1bENCWi1jcXRwVHlDTlc0ZjRzZXhZYnFmSC1pY2_SAcoBQVVfeXFMUFVDLTFlYmxDOU9TdF9mcXRMQ25sazZ5am5LYk1ha0pwQkJwTGoyMnFoZnprMjR6b2w2NUxEalQ1WE1ya0FUQ2x3emFlWmROdlNPT3hNczZaRGpzYk01SDZVT2UySTIxQUxXTUxhc1Exd0xjYkVxOXVKeHU0UWxaWGJ2TG1IdUxwMGNoLWk0VFNqcjZHRXkwUUUyb3NucWM4SHpEdlZLWEtVUzg5RjZMOU44MzVVcENPdUtnb3FmYlNqS19sbEloRUZlZw?oc=5",
               "published_at": "Tue, 02 Dec 2014 08:00:00 GMT",
-              "publisher": "The Indian Express"
-            },
-            {
-              "title": "Islamic State use of people as sex slaves made me return: Areeb to NIA - The Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHVGdFlIRlc2bU45VjlXanFXYkNHVWM1QnozLVhCQmdGcFZabVp2ckJNLXdKN2pJazFOaUpwT2pfTHBoYTRFNzJadVEtN0VqOFZDRXVfMEgwRGlVU19Ob3Z4TnQ1RTIyQmJhVjJYSUZ3MVVZZ2E1RENudnJPeUtQQndwN2FvMGpKZ1JTa0JSakpMSkdBTnEtLUh5b1hLY1VVUjV4MmJRdW1lTEZ4NElkTVVR0gG4AUFVX3lxTE1sbGFPOFh6RWNDbjFMbjAzYk1MeWJucWs2Ul9jRGMtRm5TTi1xYXVUbkhHbmg5ZGZrc3JyMWlNN2FqU1ZtYmlKczl1ZGMycHBkbkJqU1I5ZzRPTDJjRVV6TTJocFZ3MHE1QW1iN3ZmdHYwcDFBQUp4WE9NR0UxWDFKWENFeWtRT056c2JBYXFDRVBQSEMtbnJGM1FvUWVBamZmSXd0cC0tNjBfOTNtdFR5SV9MRllwQUQ?oc=5",
-              "published_at": "Thu, 21 May 2015 07:00:00 GMT",
               "publisher": "The Indian Express"
             }
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:46:30.869597+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:16:15.525467+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -19026,17 +19029,19 @@
       }
     },
     "30b64644b37525b8e3de": {
-      "attempted_at": "2026-12-31T15:47:03.104841+00:00",
+      "attempted_at": "2027-01-02T21:16:39.034445+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:46:37.144531+00:00",
+          "checked_at": "2027-01-02T21:16:21.777729+00:00",
           "items": []
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:46:57.104680+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:16:33.034274+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -19045,10 +19050,10 @@
       }
     },
     "286cf18b732b1c7cde9e": {
-      "attempted_at": "2026-12-31T15:47:21.465161+00:00",
+      "attempted_at": "2027-01-02T21:16:57.294036+00:00",
       "sources": {
         "news": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:47:03.454919+00:00",
           "items": [
             {
@@ -19111,13 +19116,15 @@
               "published_at": "Sat, 11 Apr 2026 07:00:00 GMT",
               "publisher": "The Tribune"
             }
-          ]
+          ],
+          "attempted_at": "2027-01-02T21:16:39.394367+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-26T20:37:33.313667+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:47:15.465008+00:00",
+          "attempted_at": "2027-01-02T21:16:51.293869+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19127,11 +19134,11 @@
       }
     },
     "38e1cfd79f019a3cb31e": {
-      "attempted_at": "2026-12-31T15:47:44.980857+00:00",
+      "attempted_at": "2027-01-02T21:17:17.063543+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:47:21.765898+00:00",
+          "checked_at": "2027-01-02T21:16:57.519171+00:00",
           "items": [
             {
               "title": "NIA special court issues summons to 4 HNLC leaders - Nagaland Tribune",
@@ -19140,16 +19147,10 @@
               "publisher": "Nagaland Tribune"
             },
             {
-              "title": "[Star Cement Factory Explosion] NIA Files Charge Sheet Against 4 HNLC Terrorists in Meghalaya - LawBeat",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVURJZzVQZ2N6eXJWdm52U1BQVHhGTzZfUnR2NDVHRkNXLU1mTVZKLVdTWlZPQkNnNjNXM2NQTVpvNHA4NVJBVkNjZUFXYUJxYktxdnpScWRaRlotS21CRTBhd0gwR1Yza01qZVVmVFRGVUpjZ1oyNXRBX05WTUVPZFpfNDQtZjZGWXdLbURDNHBESWFBdUNneGdzeEltdDBtbDk5dnZmU1BhdnQxcnZn0gG0AUFVX3lxTFAzam95VHdvUXZiT3hKOXRWRkZhSk5qVm5BTTJvSzNDeVFuRWVNOGhCWGxvTGh4U3lIV0hSRFhXMk0xQWFkc2g0V1lIbjJmX0hQU2RGMEs0VWJfSlNOZVEzTEtnQ0hGcGJleV9jejZKSVQ4VlotWERzV0VPTjdQNWJ6eGhWbzE0a1JOZjZzRHpUbjMxYUNLX09xMFlaUE43REg0U2NKM2s4ckJtdXpwUTgyWmYwUA?oc=5",
+              "title": "Three Banladeshis among four HNLC terrorists chargesheeted in Meghalaya bomb blast case - ThePrint",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU25VM1ZHcEkwSzBrdWlIdEF6ODZ1UmwyMUc3c0Y4a204VHB4d3dWOWlZX0tHM2NxOEZYS015THJFMjVLb3hPOHpjeDZidXlDdWJCNVh5YzlPWVRyMFg3NHBSUDYySGtuX09iRVdtZjNka0dzVzRoQkFGa2dCYlFZVFdzVlc4akZSSDdveURwdF9wQzdTQTlwbzZiQkZldm1pbUk0V2FxMW9NblEweTZMYXN1bGpZZnlzdXlaQXFvRdIBxAFBVV95cUxQZDBKbXV6cDdGYUxIdTFnYlVpeGlFeGhyWTZOYWY5MnZIYzctcDBTV0lpa2x3cGlKVXlMYWtlR0lmanVJQ3hqSVFlbXBIOXJJTWV6aV83a1BJQTNQVHJPYzFSRHNOdXVMUVJuV0Mzd213S1FsYzZDYks2ZXZKelFSVk9HZ1dUeTVtaXhSZlVwZ1VTR0g3Q3FaQXlaMUoyNk1wZXZpUVkyRTJ1LVc3c2ZSNm1BSmg1REhoYVFWeC0tQWRWMnR3?oc=5",
               "published_at": "Wed, 07 Sep 2022 07:00:00 GMT",
-              "publisher": "LawBeat"
-            },
-            {
-              "title": "NIA names 4 HNLC cadres in charge sheet - The Shillong Times",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUppMnpyWUhMU2FsU2g3Wm5KbGFIOVdNWk1jandtVW1WRkpndkRhM09yLWhmdUh6cjlFc0QxazZUbGNOZFYyYXhHbXBkNDBJb0NDNkd3VjVhMXpMOGFpVEZJeWRubHJVcnYtTzQtVklaSkZDN0tuTGJ3Q1FudjdaWDNQbk9PRDQ?oc=5",
-              "published_at": "Wed, 07 Sep 2022 07:00:00 GMT",
-              "publisher": "The Shillong Times"
+              "publisher": "ThePrint"
             },
             {
               "title": "NIA files charge sheet against 4 HNLC leaders - Hub News",
@@ -19170,16 +19171,16 @@
               "publisher": "Meghalaya Monitor"
             },
             {
+              "title": "Meghalaya: HNLC withdraws from peace talks with Centre, state govt - MillenniumPost",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzFYdk9zYUNjMk5hZlVGNVpfZ2tPaGtzMV9LYmhySGU1MW5CSEtQVlZGSmQwM0dCM0VGMGNNd3VOTmlBTUFOU1NhZXp4SHo3bk9SZEoxN3VsQW5QMno1YXhoVmRVd3ppSjJveUo4a2twaHlGZlRNZnpyWk5IX1l1ZlNYMWZFMEhSSnNrT1BrT2RFczFWUC1weU50eFc5QzRuR29saU1PLXRzd0Vs0gGyAUFVX3lxTE8wRUVlUVc4bVBsUVY3eGRsZHVYWm40Z1A1SmlLcThHOF8zUkdwMUFtckxCVm9KVlI1anNVZTdGMkJncnpMRHhJYmtaMlNhcTFObHhBcWt3SmRyU0YyX01sbnREUHN6T29BaEc1cC1jdGhwOEN6MmdQNDRqZy1kUjNvYlA0OUJDMU9FaHNQUXY1WlFHcjFZYkktZ3g2bGRLd1UxZ1RjX3hGTkFBMFFkM2RyS3c?oc=5",
+              "published_at": "Wed, 03 Jan 2024 08:00:00 GMT",
+              "publisher": "MillenniumPost"
+            },
+            {
               "title": "HNLC announces decision to withdraw from peace talks after govt fails to address core demands - Syllad",
               "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVZudThYcEF1eGNYNEhnRFdVVVhxaWg5RDY4dFJtQ2ZyVl84MDdPNjVmWXdzcFdlUzhhTEMyMkhwdnVvWi00OWwtaEZ3dlNUQ2FQREZSbndUMzNPd0xMQW95eWxRdXY5Y0RBZU5ETHd3VjJiSV80Um12Y3ZRYkhVWHViMnVtVWVpNVhDa2piVWlYdm1WdW9rNmlZT1VjQ3k2Nk10VmtnMWxqNWUzOFZwY25MeXNlejdu?oc=5",
               "published_at": "Wed, 03 Jan 2024 08:00:00 GMT",
               "publisher": "Syllad"
-            },
-            {
-              "title": "NIA chargesheet against HNLC leader Bobby Marwein, three others - Meghalaya Monitor",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1dOam1kYkl1aWtxbk9oOUtNdHd3MUsyV2NkV3FSVXVuQ3hkR0ZhWkN0WmxlR18tSV82d0VwWXlSNl9NUkNibm1aOGo2WHZCbk5YTmxCQjh5Q2lxYjdSTTU0WDlxczg5QTVaRldsRWF5TDNIbFhGS3FseVlBSVB0ekMwazlsSWItMzd5Q3lpQ2V3UGc2N0Vr?oc=5",
-              "published_at": "Tue, 06 Sep 2022 07:00:00 GMT",
-              "publisher": "Meghalaya Monitor"
             },
             {
               "title": "Meghalaya: NIA charge-sheets four leaders of HNLC in connection with Star Cement staff quarters blast in 2020 - India Today NE",
@@ -19196,9 +19197,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:47:38.980684+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:17:11.063411+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -19207,11 +19210,11 @@
       }
     },
     "e0351f38628a55bfc29a": {
-      "attempted_at": "2026-12-31T15:48:03.977581+00:00",
+      "attempted_at": "2027-01-02T21:17:36.775123+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:47:45.384249+00:00",
+          "checked_at": "2027-01-02T21:17:17.354033+00:00",
           "items": [
             {
               "title": "NIA conducts searches across Kashmir in terror conspiracy - Daily Excelsior",
@@ -19232,16 +19235,22 @@
               "publisher": "Greater Kashmir"
             },
             {
+              "title": "South Tripura municipal elections conclude peacefully; Belonia records 86.06% turnout, Sabroom 86.03% - ANI News",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONEpHWGdiWmM3YU9MUGJfX0xpUHBDZmpnQzhtSE5KY05rSUtoZVcyMWZXTWlrQTZkaU1wVUZEX2NnNDJEbFRWN3JpYTl0TGt0VWZaMWlZSzBydFFrOUszMXBNYkNqbm94Z0JjbUlrWi1ibjlmd1NGai1kZ1RSWjRxLVhxMFRBcFRSV001OURaRHhWTU0ycmFtQzV2VWpnX3VBWjM2bm56Sld5azZmd2JyS0lXdXlPMWM1MDNBdl9KbHplMGhjT3ZiM0pvX0FVcHZYaEFBTXRBRkxvMzJNaHlCSEQ5cVBBNmp3NWxuZDhVdmFBZw?oc=5",
+              "published_at": "Sat, 28 Nov 2026 08:00:00 GMT",
+              "publisher": "ANI News"
+            },
+            {
               "title": "NIA Raids 10 Locations In J-&K In LeT-Linked Cross Border Terror Case - Daily Excelsior",
               "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0tjUW9yUHBkMFFQS2NrcVBuZmk0RllKbndURDF6ZjE0X19xTUFlTFp1YU1IRVlVaU5GUUszV2VRYkdXcHlkVUJBQ294d2JvRlJrTnR1dFRaZEhOcmtSRms4MGhLenI1bVk5bnRwaW1TZDJ1NzFUXzgwYkxFWVpObF9HME9leHBJazMwVlhRRjBWREJBb1N2LWRKcFlwN2Q1eFHSAaYBQVVfeXFMUHBYckdwcUozODNJRFNiaWtDWUptVXgyWU9wLUZuOE04UmFOMnp4SjhJeU1BRUt5V0pPX1Bfd0I5UUk3U0lZSUtlMlZLNjNNMXVicnJWVXI4V2YtOXVXZmNpRGtXdThHeG1ULVdHaVpRZURabUFaY1dXaS1ITTlnUC04cmhEeXh3UVNPRmVxSzB1WXQ0ci1yQnRhRlFIbGZPWHd6Zkg2Zw?oc=5",
               "published_at": "Sat, 12 Sep 2026 07:00:00 GMT",
               "publisher": "Daily Excelsior"
             },
             {
-              "title": "J&K parties back Engineer Rashid over bail to visit ailing father - The Times of India",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRzB3dmR6WFlGeHdEY3NRR1dlU2NXekp0MUxHTDV5Z29aWUM4WFF2WjZ1QlZLaGh5QnNRQUhHMm9wZEw0aXJ1RjB6ekZDc1lpOUlBSUpXWDUyd00xNy1fdGE4dXN2WmVaQ0JXV0NJQVVMLW05eVExV1lfNlIzQjNxeW1nOEF1bDFYT0U5V2F6WVVYall2TEFqSnhzUDJBZ2pVVmtpRzlHcUpTZ0lWX3dKQkJGTkFDVmZScV9xR0dPLWI4SUxsYzRwbE5yWTPSAdIBQVVfeXFMT2JFZzVXdFR4eWpjVElMd2FtWDYyLWFuWV9WUWJydXBKYTdtTUdWSUZsd2kyN3VrZ2dvQWs1VlZsZkRBWldNbEZlTlpYb1ZFbnUzMHFNd29JUDZ2VE1ZeWwwUS1KZHNKYUdsbUJRVDlYNUhEX0Zwck1kUGFoY2dUYnZVSWk1dWhMUEpZU2MtNHFtZjBEUHdtZEJ6U2FFdFVnRndTOWcwQUFZS0tadzI3RlFzaHZ3SFQxNTZlRDQxYlNWbjlqU1JWNGhLcW91Nk1XdVZn?oc=5",
-              "published_at": "Sun, 26 Apr 2026 07:00:00 GMT",
-              "publisher": "The Times of India"
+              "title": "Kashmir’s ‘Iran Donation’ Alarm: Intelligence Agencies Uncover Major Funding Scam Mirroring Barkati Racket - News18",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZC14NnVZSEh1c1NUVThKdDV3RW5SaElCSWRzdVg5Z1FtbFdwNmRzX0YtVFJfVHFteU1Od1N5UmpFNE1ydV9pOFJ1YXhXVGdmVGY3WC1YbUYxX1pueUN0YXAwNXRReXhnUW9CVTl3Sm1pOFI3elB5TGtlS1gzTUtLVHV0MEhMZVBKdkJsbjN5MFdVWUFidlNwUjI1RGktaExIX2MwMnF4bVh3Yk50dnBkbW5tSzhIQnR4aWNOdm9heUpGYk9wNGY5M3BucUtSSHl4eGNXX29LZVVhTlRvcEs1RU1VT3FpTEgzLXfSAe8BQVVfeXFMTzRXcmdJdmRFV2N4YlM1RGI4Z1hYeFdFV0xuXy1QS2V5bm1kS2Rya3djdFNCOTlyM1FSMERQNmp5MlM4OXNQcjRvejRRbmx2MFdxa092bkZOOEJWQVNkYk1qd2d2aW1KeG9TWlh5SlJnMzJXYUVCaEtaemxaNUZrTnNnem4zWnVWX2s2RTU2VnhmTHlxN09WdzJQTGE5QVQ1bjNULU54TDEwSElTOUZBX3lZY0RYbERPUDJSUVJrU1Q4cW93TFRiYU5zb1pQYm1SM1FHNDdLbDBJdzRqWFVFS3ZyTW8zUFlkWWJtR2VGbE0?oc=5",
+              "published_at": "Thu, 26 Mar 2026 07:00:00 GMT",
+              "publisher": "News18"
             },
             {
               "title": "PDP-PC Row Reflects the Crisis of Regional Politics in Kashmir - Frontline Magazine",
@@ -19266,12 +19275,6 @@
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHJTWDlEelg5OWlpWVg5Wi1BMVVGNXBMRmZTdUJLYlk1dGdsN0FwbDRHcEJmNjJQQm85SnlZa3JxZ3owZFpPYlg5WlVwVFM4NTFrNURRTXZMR0t2NEhIVWlIejBmU0tDclh1X1BuaGl4SnQ3MXhIRGdvQlRRZlNieXF0cDdLRW81SE9YOTZyMDlzMXAtdy1CNnNGZTbSAaABQVVfeXFMTl9KZzRYblcwUDJBUWhORm5UdFZZX0FvMEhoOFdRTFpYa1hla3hvX0RGQ3ZON1FOTXlwcmVtcm5HNUJMQVp1SzVDRlJrdFFscHByRzFJUmxZTE5OUXpWQ3VKLWF5eGFhUTByQ2lEcUR2a2l1aHliSVlwNF9Kc2dQNWZMQVBKSjlKZWo2WWMtSWxtYXRFeXZMblhhYWtJM2lTbA?oc=5",
               "published_at": "Sat, 12 Sep 2026 07:00:00 GMT",
               "publisher": "Daily Excelsior"
-            },
-            {
-              "title": "Kashmir News: Engineer Rashid, jailed under UAPA, electrifies phase 5 Lok Sabha contest in Baramulla today - Livemint",
-              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUWRvZGpzWWl4NTFObm5IV1FxaUVLS3dhanZJbURCM1lHZmgtRzFsQVB5RmQzcDhXYk5kUlM2ZENyTUtsMTZMX2xXNUVKSkM0VVluVlVkSXFOajRvLWJ2emUwcGctUTdncHk2RGxtME1BU2pETGZpNlUza0ZUYjN2VGZJSW1BVVZUdUc3Q1Z2R0lDZjVhRUM2TlZremRoRm5LNUd2SHl4bmp1Z09lTzZXdElrOWc1OWRJUkNRU2FBRU5PNFBrVDZ2aC0xMktUaU1IbG15TlVkVEFXU2Jpdmw2dloyRTJyVS03alN6V1I1Y0YtSlNiZ2paVHFteEdBV0VSTkNRN1dn0gGLAkFVX3lxTE9haVRwMTl0ZmRObFRaSC1fY3Z1MWM5YmlSSlc0dkRqbFVUNHFWV3MtNGZ0TTZmREYwU0xnbGtJcTJLMENoR0JpRExKMEhZRjJBaXRGTEdWMm1uMFRTel9CeDJHOV9FaTdnc3FldnpnYUhLRmRiaWtqZnZoVlMxRDFSM2ZOQXBBZVdycWpoZlpGMFVCNElxVm1kMWNfWThBa0JyNlFmNV9qajdFbXlIX2p2U29fZ0xaLUQxaUZhbTFsd0Y1VS04bG5zYnhvajUyXzNidWtzemU4cFRkckFicmpNSVVibkRKem1MVVU5bjJhNmNFS2pCUUtJRjlyZTN1Nmo4YncyTlg3Z1dJVQ?oc=5",
-              "published_at": "Wed, 04 Sep 2024 07:00:00 GMT",
-              "publisher": "Livemint"
             }
           ]
         },
@@ -19279,7 +19282,7 @@
           "state": "failed",
           "checked_at": "2026-12-28T23:16:37.511823+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:47:57.977454+00:00",
+          "attempted_at": "2027-01-02T21:17:30.774963+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19289,17 +19292,23 @@
       }
     },
     "818a4f113287bfe03f98": {
-      "attempted_at": "2026-12-31T15:48:22.904087+00:00",
+      "attempted_at": "2027-01-02T21:17:55.130966+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:48:04.264245+00:00",
+          "checked_at": "2027-01-02T21:17:37.035619+00:00",
           "items": [
             {
               "title": "'Publish in Pakistan newspapers': 26/11 accused Hafiz Saeed, Lakhvi, five others declared absconders by NIA court - The New Indian Express",
               "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeExxVjJYc3JWTW42eV9xdy1DNHdyUU9nQmo1Y0JIVmJzTXFGUFhqQjEyRmEtYkx2VGFkUGUyTV9OcGxERTVybFYzNkM3NGpZdEprUVExY2RULXo0VC1zekZyTVVGU21SQkVaZVVseUlxWHlidlRQbzNzT2dNTXpsMXkxV2czVTFDRkpkem9ScExzVHprb2RnaDZDVnQxdVpnWVdZVnctbU82N2hJSERJakpSQmkwNzhUSUJ0ZGxpdlI4cjVQVGJjQUFrUGY2OWhVa2l5akdielAwOEJwa1cxT2ZOWTJRRmM5WTVUVTY2SdIB_AFBVV95cUxPRnYtQ2l3V1ZjTzFILTlFajRFay1XWF9iYWlJZHQyUzdnRXI2alZ1b2lvZmttTHNib1cxZkRFV21kb09GN3FlWHAzcDBZV2syOThaenVGZDhrVmdTTjlqaUxPS2R0SmhlWHRWc213VE9nQ2tlNkNwNWljMHJUbHZhQlctR3JTbjdHT3M1eGtRVEtucmlxbHNwNGhkWkI2c2QtR1BnU0NKak12UDBudEplcGdTbmVWazdTdzdPYkNjY1FfdWV3UmdrUGhrWm9icEZVZjU5QlpQR3otendlVTRnWm5xT2hna3VZUnh1dFFUQ2hQelhIako2bVV6VDc?oc=5",
               "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
               "publisher": "The New Indian Express"
+            },
+            {
+              "title": "26/11 attacks: LeT founder Hafiz Saeed, commander Zaki-ur-Rehman among 7 terrorists declared 'absconders' by NIA court - The Week",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGhtXzk4MGtRRG5jdUJXa05YNFl1V3JjZ1ZydEdjbDZSbVJfeUJhcmliVTNadVdudzFSQmxHREl0R3JXNEU4TDF2RUlvZHJ5ZzJPLUd3TDN3Ql9Ra2RGMFB5aG11UHl1elBLck5WajU2TkVBblo4ZHJjMGEtM3dWcTBDWldjaHlYRXRBS2xIa1l4TkhrSDBZdHB30gGfAUFVX3lxTE9PejkzY3FjdkNUMk1HVElLOU5VT1YxYUlpYVRsRHlnXzFoRGctdHNwXy1vUVFGT2JWNWwzcnY4NXpXeW0wUG95d2FOekhsUWFvVWNKeTUxUzZFSDFrY3RneGRFcXgtMlZwUjdVb2d3ckM3b21rRUw0M3ZYZUs4bVktUDZUa0swTXkxVFFpTTQwb0txMEp6YlpVaGNRdEE1QQ?oc=5",
+              "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+              "publisher": "The Week"
             },
             {
               "title": "26/11 Mumbai terror attacks:Hafiz Saeed, Zaki-ur-Rehman Lakhvi five others declared proclaimed offenders... - Moneycontrol.com",
@@ -19332,12 +19341,6 @@
               "publisher": "The News Mill"
             },
             {
-              "title": "26/11 attacks case: NIA court declares Hafiz Saeed, Lakhvi, 5 others absconders - The Hitavada",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3ZNUzhBN0txeUtRSU8xQjRfTXZNSUdzNU0wZk4wX3QzNlVsOUpJTjBLY0w3cVRURl9SZ0kxMjhMeWNLNTJOV2VTZnhqaHN4VGRoX2hMOGkxeUdkRTZaWDdMZkFzWExYQ0cwb1hUR1hZN0ZpbmxlbEY4eUlfNFVlYVpjQkt6VjBmSzFwU2Mya3FNU3FZakE2d1hOa1pjN3hjNmxxWU9OaUFNVjEzbnFBNnhCMHdjOUFscDYyLXh2WU9yQQ?oc=5",
-              "published_at": "Wed, 09 Dec 2026 08:00:00 GMT",
-              "publisher": "The Hitavada"
-            },
-            {
               "title": "NIA court declares Hafiz Saeed, Lakhvi among seven absconders in 26/11 case - kimskashmir.com",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0NlWTBkaUVMYno0bVMxUWRzQlFMZVVmdzBLZFRhbjRDc2Y1S3lES0dnSEE0c2czSC1wNzQ5Yk1qRjJXV3N6aXRSVVZlOS1wTHhMdVRkRmU3bDdERFo4WnhGOThpRDhtazNnczVxNUhNdWFzdk9GSExaMU9ZTWt3Qm9GOFdHU2tQenRjdnh6TTJUWHhZRy0zWUJjeUFwek1Z?oc=5",
               "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
@@ -19361,7 +19364,7 @@
           "state": "failed",
           "checked_at": "2026-12-26T20:38:32.327850+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:48:16.903967+00:00",
+          "attempted_at": "2027-01-02T21:17:49.130821+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19371,11 +19374,11 @@
       }
     },
     "ecc7f607d9f4f617ae05": {
-      "attempted_at": "2026-12-31T15:48:43.942632+00:00",
+      "attempted_at": "2027-01-02T21:18:16.063016+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:48:23.217669+00:00",
+          "checked_at": "2027-01-02T21:17:55.394884+00:00",
           "items": [
             {
               "title": "Pahalgam attack mastermind's Karnataka and Kerala links revealed - The New Indian Express",
@@ -19426,17 +19429,19 @@
               "publisher": "IBTimes India"
             },
             {
-              "title": "Arms-dropping case in Kathua: NIA files chargesheet against six persons [details] - IBTimes India",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdFdMbXhtWHdLaFpOTUpacDk4LUxWOWltenZjdVgzWTJJdVBnTWpJc1RGd2wzOHdEOHRaOTB5U3MtQWZmMVBoa2NMRTVuRHhmMU9ZbzFlMEtxLW1mVFUwT1RBS0QxS2dQVVNEd1dTOXNHVWswTHl4ZXVFYXRsSkkzSmV2Y08tS1pscy1rdGR6ZnJNeVhEdVEyUmkzMkVJTFhGeUkxN1BMbzdfdVpj?oc=5",
-              "published_at": "Sat, 14 Jan 2023 08:00:00 GMT",
-              "publisher": "IBTimes India"
+              "title": "Studied in Kerala! Shocking details about Pahalgam attack mastermind Sajjad Gul - INDIA - GENERAL - Kerala Kaumudi",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MTzFnY3hrR0ZZcWtUUFVpRjBGSzYxV004MkpNc3M5VmV4NDFBd0hra1FWMlJjeDhQRXEwN3ppUGFxRnFTaFpiYVIzemRCUC00WjB2YjFQajgtaV84LVhaSlN4WHpPTW05UVN0cmF2SS11QzJjTEE?oc=5",
+              "published_at": "Wed, 07 May 2025 07:00:00 GMT",
+              "publisher": "Kerala Kaumudi"
             }
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:48:37.942493+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:18:10.062889+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -19445,11 +19450,11 @@
       }
     },
     "646029690dbac34862fe": {
-      "attempted_at": "2026-12-31T15:49:02.438427+00:00",
+      "attempted_at": "2027-01-02T21:18:35.788221+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:48:44.225781+00:00",
+          "checked_at": "2027-01-02T21:18:16.369738+00:00",
           "items": [
             {
               "title": "Bangladesh’s most wanted terror duo launches Indian unit | Kolkata - Hindustan Times",
@@ -19475,7 +19480,7 @@
           "state": "failed",
           "checked_at": "2026-12-20T14:02:34.374198+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:48:56.438303+00:00",
+          "attempted_at": "2027-01-02T21:18:29.788047+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19485,11 +19490,11 @@
       }
     },
     "ca682bd1bae61cf1c532": {
-      "attempted_at": "2026-12-31T15:49:23.369196+00:00",
+      "attempted_at": "2027-01-02T21:18:53.457826+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:49:02.808524+00:00",
+          "checked_at": "2027-01-02T21:18:36.127064+00:00",
           "items": [
             {
               "title": "Salman-Bina Kak to Bipasha-Rocky S, Nia Sharma-Krystle D'Souza: Bollywood stars who share sibling love beyond blood relations - ANI News",
@@ -19498,10 +19503,16 @@
               "publisher": "ANI News"
             },
             {
-              "title": "Santy Sharma to Nia Sharma: Bigg Boss 20 approached contestants - The Siasat Daily",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGl2VURpYlhOMnNqNkQ3dzhac2ZMUEtFSXRITW1CVUZmQ0V4MzdMV00yZm1wbFMyS0V2YVRPeGluX29fTkM0bm1EeFo0NEJEcVZ4VFduQWR4bG9yWEE5dXVfYU5nZWJuOHpfajFuU3d2d25fVjdwMFc4Rm0tZXlIbEFnNVVYbUJXazRmcGd6WTh2WkdpTTNnZm530gGfAUFVX3lxTFBYanZraWVlcTRQdGVmX2Rhemo4UEJIZVNQTXVXUWFyRE0yXzRScXg5bmg5bmtkVVBxZWFTcUZIdGxaN0dIRXlDTEpZVU1pUkJBYS1YNVRldURRMXVmcFlyeXdMczhTTm8wNHowLUFISTg5c1hfdlVrRXp1V2thTEVZOUdRQ2sxMUVhd184b052NWRpRXpwOTJvTEt0WGZZNA?oc=5",
-              "published_at": "Tue, 21 Jul 2026 07:00:00 GMT",
-              "publisher": "The Siasat Daily"
+              "title": "Salman Khan house firing case: Anmol Bishnoi seeks to surrender before court for ‘fair trial’ - DT Next",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQnhvYmlCRkh6TUwySkE2dDFQTFBnRmR2U1BGM2NBam1MR3NxcGZzTVU5RVRRSkI3TmQ1ZURlV2t5cGNhbUoxV2ZsU2V6cWJNeGkzdjg4RGR4dHZJb3lvdW5YSXFILTVydEJPMUdzNVFQeFZEMGd4UjZtUWFuYnhYYWE0Z1NIOFN2Sjg2S0c3al9mdVRNZkhTc2tyUTdDNlU5SUlNWncxWndSUHNHWFFIWTdEUGVFZUtjYjZPVFV4Sms0c25TNGFheElNcHdfZ9IB2wFBVV95cUxPRzRuOHZNX3VIcjRQdTBsQWdKVEw1ZS1pbzQxUFhFbjRMeEt4QmVGWGwwVkJjbG0yUjBNT1F2T2d1ZjkwaTBRSDZqWlN3SmJKUk9RRUtoR0ZjdmRpbXlKR3J5WVR4LUwtUFpld25rQUZfUTBNdXZBTi1vV3ItdmpwTlJqZDZpSGl0aHlaMjVib1VsWWRudEhGUG81YVlPQm9mTUpZbTR2OWtOSHM3R1VoZDVONmpMeWk2ZFhOVEZ4dlU1NHVKWU9iR00xQ2d3bTgwc0dpaDJxcFpCRzA?oc=5",
+              "published_at": "Fri, 03 Jul 2026 07:00:00 GMT",
+              "publisher": "DT Next"
+            },
+            {
+              "title": "Bollywood Roundup: Nia Sharma, Hina Khan, Salman Khan, and more… - INDIA New England News",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2xDYVp6UjJJdm11NEgyUTlTaGFXeVhQWE1MclEzaElzZzdnem5MXzlOaDM1OTRETWhfR1BzWl9kalFMQ25mckw5ZktUbFRHUkMyb0dBVzBVVUd5WnNVa0ZnUHRpQXB6SmMtcUptQ2J0VzNTbm8zZ0phUzR0dnU2TS1LeUZLQlVBUTd0MUhIVF9YZw?oc=5",
+              "published_at": "Fri, 06 Mar 2026 08:00:00 GMT",
+              "publisher": "INDIA New England News"
             },
             {
               "title": "NIA secures extradition of LeT operative Salman Khan from Rwanda in Bengaluru prisons terror conspiracy case - DD News",
@@ -19510,28 +19521,22 @@
               "publisher": "DD News"
             },
             {
-              "title": "NIA brings back from Rwanda Lashkar-e-Taiba terrorist Salman Khan tied to Bengaluru jail case - The Times of India",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGJsSGVsOTVTU0FyT2ExWmZtZVljdXc4dWxrekNJR0RYYkRZRlJ2azVEeTZsaW5QUU5GT1hzTDJSaU1PNXBkakMwQUZDcGZFeG5ZWExDcEJVazdZNlBoN25MMFhCN0VHS3VSTlVWOTlCLTl4R05lcHpod3Fjei15Vi1ITEdlaWlZaGJwMW92U2xTRm92X1AtWlQ0SzR1UVJjWDNwVVdBOVVtaXh3VEtVaFVuR3o4bmhVaW5RbjJFTmU0QdIBxwFBVV95cUxOR0FPXzE2c2NERG91MktaNTFldVppV292LTBxVXBndDlSWFhKYURxSy1SSFRxZS15c0NhbGFQM0lUcjZaY1N1bGlaRGVkUjE1dzVKN21PbE1BblBpSXd6STlneUwzNlliUXp0UWZ2TVFwMjBUS2l4cEZzUXFPNFNMR1VPNHBXM0o0RU5aVnZSdnVsaS0tWGpDdUhMMnJSRlE2TTlZa196aGJLLXZFX2d2VlVQbWJJSk1MZUMxMjNjQ0RqejNTemow?oc=5",
-              "published_at": "Fri, 29 Nov 2024 08:00:00 GMT",
+              "title": "Salman Khan house firing: NIA interrogates two accused shooters to find possible 'international connectio - The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdkpmaDBsa3lLOHl0ZzVaSlQ5MmJnTzVPemJlRERmaVFPSllPN294LUVXc0tpclRMcjJuTHQyNlZTSzYyN3lsSzJzRDQyRXpEVHZ4cFVxUEsyV2VybnowSTZaZktJeDIycjg2YjY0NFUtTmk4dDN0M25YMW1OQnBwTlBjaExOa0tSSFJGaDZYQUpPWTdJZHJ3N3NnUHlJbHdPSC1Ea1lOWnpTYTN1c3JJVEJQN0xscXU5aVpJWXlrUk9HbmpiYk1uWERxQXRpcVU5elNLczNrMGhaYUxJRmllQm5uWTBJek9lZGZWVHlRYkxyQkR1eWpxcFd6YTRBb2c4YjFyQW5rUVd3a3A0Wk1hNlVCMkE5Z0p4M2x1Wm9tT2o2dnN5b3lZR05WVTZzM3hJZUZjT3d2RHV3LWlmVjNz0gHEAkFVX3lxTE5WODU1Vm5kVjVSZ1cyVnpHak8teGVHbVg1RzJGTTBXWTE5ZkxHWUFwelVkcWJzT2NNZVd6MHNEU0JncDdCakZqeUxtS1hqVktYNGc2b3dPVmFtWF9URVhlODhKZ19iRGd0TDdYZXpSZnhadGxUWlFUVUNUMjdrYmJrX1I5SUJXNW55d3Ezdmpua3pBRjI5MUp4SnFGbW1tM2ZfSlZoVjVSOTlPRXNhNWRzTEVsS2JzTFBGMlAwNm9UWllabE5BdHlqMDBpUFF0RWZEeDNtOHFINDZfd3hrVS1kQWk2WEFzRjFKTXNLZ0Mwd0U4N09pNnRKWXRUMEdsTnFQanVjbU01a0o2b1ZuTjlTUG9hNnlzbllrRDZRZE01NTNnbXNsSHAwZUVqazVGVXFKRFhib1VWd253a3YtMXI2RWppNQ?oc=5",
+              "published_at": "Fri, 26 Apr 2024 07:00:00 GMT",
               "publisher": "The Times of India"
+            },
+            {
+              "title": "Santy Sharma to Nia Sharma: Bigg Boss 20 approached contestants - The Siasat Daily",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGl2VURpYlhOMnNqNkQ3dzhac2ZMUEtFSXRITW1CVUZmQ0V4MzdMV00yZm1wbFMyS0V2YVRPeGluX29fTkM0bm1EeFo0NEJEcVZ4VFduQWR4bG9yWEE5dXVfYU5nZWJuOHpfajFuU3d2d25fVjdwMFc4Rm0tZXlIbEFnNVVYbUJXazRmcGd6WTh2WkdpTTNnZm530gGfAUFVX3lxTFBYanZraWVlcTRQdGVmX2Rhemo4UEJIZVNQTXVXUWFyRE0yXzRScXg5bmg5bmtkVVBxZWFTcUZIdGxaN0dIRXlDTEpZVU1pUkJBYS1YNVRldURRMXVmcFlyeXdMczhTTm8wNHowLUFISTg5c1hfdlVrRXp1V2thTEVZOUdRQ2sxMUVhd184b052NWRpRXpwOTJvTEt0WGZZNA?oc=5",
+              "published_at": "Tue, 21 Jul 2026 07:00:00 GMT",
+              "publisher": "The Siasat Daily"
             },
             {
               "title": "Lawrence Bishnoi Latest News: What Did He Tell NIA About Salman Khan, Dawood Ibrahim, & Khalistan? - The Indian Express",
               "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM010cTgtZFB0aXNnbk5zSXBxZ3lxcU1sZFV5aDFPUzBVTDAzallJYW1GRDJnSVdNd3ZrNXNvTUtqR2VFbWZfZUJlanUybm9oUm5lakh1NHdBOUVIRGo2OUNiZGJLM2NtSGwydTdyUHlqWW56bHFvcGF4SVV5dHAzcGIyZkVYb0NMb05VSWVNUV8zZlZQcGVqelJEVzE4ZTBCaENzUkZkRS1kQUNTV0hSZzd2UFNYR2tlcHlZMFotRUZlTG1PT0p3MjdCbnFaWTk5ODBr0gHaAUFVX3lxTE03N2hDbU1BRElSME1hR0xEOC1kNDU3SDNSUV9ONVNucDN0Wkxwb045d09lUHRWdW9GNVFWUHhYVkFoaEdWTHdnV3JESXluYlUxQ2I5VVF4RXN6dnZJOWdqaWdFT3hjbzVxd0xEY2MtQlZJT0xNUmxlTmx3bUU5UUJhbG1sajNYNTRneEVYbkxWUTNUbTBDLVg5YmVqN3FNTFFCdHdxM2VHLW5YOElESjNuQzZJMG5mQzBDREV3NTdZdTZNYTlaYzNtR3dFZ3NmQmRsNUFwMWFIVzhR?oc=5",
               "published_at": "Tue, 27 Jun 2023 07:00:00 GMT",
               "publisher": "The Indian Express"
-            },
-            {
-              "title": "NIA arrests one more in Hizb-Ut-Tahrir terror module case - The New Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeGdCWmtTLUE0M0RXalpldWNpeFBNNTE2X2dMYWFIZVVxN0xJQXd1bWR5VDFidzBHZTFkd3kxM21WMFE4azNZczFFOGRnRkk2elhiRjk1X2dFc3ktTk9HaXF3M3VGZ004Ym15azFaWDY1eHFJQ2VSNmI3S2FhTkdsamV6X1pDTU9wbURhTEplNzNaSjAxTXlTcHQ3eW1MRXdVNFdkNmFIR21uTVI1MlI3MjVIalJoSUFtbGk4N3dHTWtjX3PSAdABQVVfeXFMUFBKajhTMGVyM013TmxGa2pWR1BSMDFRTTN1TFdpeUtyOVZkRXRLcGJ0cmMxX3BkTlVVcHpwRGNHYkRTOVhOdjA0UTF5djhWNEJHbnpFUHZLUXM0THNPUFp2T0xMQjhqWldZUzhFc0J3dFQ4Q0pxTGw2T3pnSU5uS3piMFZJNXVXZ25TVWtsMDFUNldSVzI5OGYzdzlvVzlqaVBrVnI3azF2dEZvS2xaMHVvZkoxTWxjSmRZOE5saXo0ZEhmVzh2MHF0NTdRVnpCUw?oc=5",
-              "published_at": "Wed, 02 Aug 2023 07:00:00 GMT",
-              "publisher": "The New Indian Express"
-            },
-            {
-              "title": "Salman Khan house firing case: Anmol Bishnoi seeks to surrender before court for ‘fair trial’ - DT Next",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQnhvYmlCRkh6TUwySkE2dDFQTFBnRmR2U1BGM2NBam1MR3NxcGZzTVU5RVRRSkI3TmQ1ZURlV2t5cGNhbUoxV2ZsU2V6cWJNeGkzdjg4RGR4dHZJb3lvdW5YSXFILTVydEJPMUdzNVFQeFZEMGd4UjZtUWFuYnhYYWE0Z1NIOFN2Sjg2S0c3al9mdVRNZkhTc2tyUTdDNlU5SUlNWncxWndSUHNHWFFIWTdEUGVFZUtjYjZPVFV4Sms0c25TNGFheElNcHdfZ9IB2wFBVV95cUxPRzRuOHZNX3VIcjRQdTBsQWdKVEw1ZS1pbzQxUFhFbjRMeEt4QmVGWGwwVkJjbG0yUjBNT1F2T2d1ZjkwaTBRSDZqWlN3SmJKUk9RRUtoR0ZjdmRpbXlKR3J5WVR4LUwtUFpld25rQUZfUTBNdXZBTi1vV3ItdmpwTlJqZDZpSGl0aHlaMjVib1VsWWRudEhGUG81YVlPQm9mTUpZbTR2OWtOSHM3R1VoZDVONmpMeWk2ZFhOVEZ4dlU1NHVKWU9iR00xQ2d3bTgwc0dpaDJxcFpCRzA?oc=5",
-              "published_at": "Fri, 03 Jul 2026 07:00:00 GMT",
-              "publisher": "DT Next"
             },
             {
               "title": "Baba Siddique murder, Salman Khan attack: NIA gets 11-day custody of gangster Anmol Bishnoi in high-profile cases - The Week",
@@ -19557,7 +19562,7 @@
           "state": "failed",
           "checked_at": "2026-11-29T20:58:23.249082+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:49:17.369071+00:00",
+          "attempted_at": "2027-01-02T21:18:47.457652+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19567,19 +19572,17 @@
       }
     },
     "e18251f6c2bc1745db46": {
-      "attempted_at": "2026-12-31T15:49:43.347743+00:00",
+      "attempted_at": "2027-01-02T21:19:14.078957+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:49:23.630218+00:00",
+          "checked_at": "2027-01-02T21:18:53.698452+00:00",
           "items": []
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-24T23:23:56.812446+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T15:49:37.347625+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:19:08.078801+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -19588,11 +19591,11 @@
       }
     },
     "6a03eabdad8894b84ab7": {
-      "attempted_at": "2026-12-31T15:50:01.392375+00:00",
+      "attempted_at": "2027-01-02T21:19:33.621338+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:49:43.634584+00:00",
+          "checked_at": "2027-01-02T21:19:14.368473+00:00",
           "items": [
             {
               "title": "NIA launches major probe into Pakistan-linked Shahzad Bhatti terror recruitment network targeting Indian Youth - Organiser",
@@ -19608,7 +19611,7 @@
             },
             {
               "title": "ED searches places in Warangal, Hyderabad in money laundering probe - The Siasat Daily",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVliVk54UTEtTFRBaHdOa3EwcGwxbDFkOU9QWkxQRXZpQzBvbFFVejRwbWNOTVQtYVpLMFJuVjJZVEtUTTJ2YlRZd0pfNE01dVA1UmxEZ0JiUEJOOEwwUHVGRlBnQWVobW1iaVFNWG1VSjhSRENkQ2J0OGd6VDdNZ3pjREV5R1FqaGZIcnVZODMyZ1huUC1nMXlZM0VWaTjSAaQBQVVfeXFMT3htemZpRG1PSUNGOW5uTDdUcDdBV195LWVOT2pISmdQWHJkOTRCem56ZzZuYUhfMzVoMjczLXJOVFpaUEJrZkIwa1M0YzBKV1dRYnoycVMwRUxIS3NsWjZyNjlaYmV4ZzNMUWFlNmdINkhxQmJFNFBZMkhOUTJBSVB0bUVaYXctSExjWmZ6VkhPYThmSTZjOFJmVk1WMnZaek9leWs?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVliVk54UTEtTFRBaHdOa3EwcGwxbDFkOU9QWkxQRXZpQzBvbFFVejRwbWNOTVQtYVpLMFJuVjJZVEtUTTJ2YlRZd0pfNE01dVA1UmxEZ0JiUEJOOEwwUHVGRlBnQWVobW1iaVFNWG1VSjhSRENkQ2J0OGd6VDdNZ3pjREV5R1FqaGZIcnVZODMyZ1huUC1nMXlZM0VWaTg?oc=5",
               "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
               "publisher": "The Siasat Daily"
             },
@@ -19623,6 +19626,12 @@
               "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcUkyQ0liMTJyZk9EaVVub0hyUDJUYVh6UFhlcEpoek5VSk1SNWFzNkxzcHBJMkZvN1dtcTQ2WDh4aVNzaTVZZkZOVzlvQ1ozbVFhRVlhSG5tcHRLSnJRZ0pMNndoeEhkMndBNkU4RElOb0NLWmViaklNNWpBakxnbXFKMUxjbHhfbU1TUnY1cDI0N29VNEo3Nzl4MFJ3bXY4alIyWmM2UW1wdDDSAbABQVVfeXFMT1d5elVDSnR3aEdWWHRBN0hVN0ZhQWloUWJIUzhwMUNFZHVRTnFnMU80Z2V2RjVZUXRGQVVxM3hEZ09fQldYeFBsVTB0cmxZa1R5SWdBVy1uZm9idHhHOGFqYVIyYURlVlNLVTJpMUV1TkUzR0xJenBqTERqbldrdVZPMkk4Yl9BQUJ5aFdBSWtfNTZHVDRGc3E2eVNMeFdqR01mSmtNNC1XNHJQWkV4aHE?oc=5",
               "published_at": "Tue, 26 Oct 2021 07:00:00 GMT",
               "publisher": "BOOM Fact Check"
+            },
+            {
+              "title": "India arrests wanted gold smuggler after extradition from UAE - Khaleej Times",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmlGZVNNV2lIcmhsbnk0WWxjYVZYRnFWUnpTWEZEVUxZY1h3V0QyTVBpZGFhbGJjbTRna3AweTFaVzFVLTNuVEczamgwUWdLcGl0d2hqTUNsak5mTjBsYkRMUmJFMm5sTXVFVlBRSFk5VEV0RVlnMUx3STI3aFFXcFFfUkVDSWUtVGFCX3RVLUloa3F6ckg4a0VBQ3R1UTlPVlRNbHJlaVJpN0FpOVJfUm5oVWw1a3RNZVNBd044TzhGQdIBygFBVV95cUxOZy16LVhzZ2RYMW9lc1pOU2t5TGZGMW5MWkF1RTNGNXZhRF9hcUh1YjVVREFjc0tuR3o1Y2diaVVnU2p0XzRxVmJTbDlBTjdiQUlBYVc2QmhQR21YandEbi1MMW5VeFZCcnpaY3hKMXM3U0lOcFNWbHprVTRuMWh4Q3pkanlrSU5sMFFtVkhVM0NuVXVCc3FMUk9GVXVqQV9GVnhUQUJyQ1BLbXhkWU1WU0pNRTBoMTRZT0RnS0tzMWFfR1JPN3ZZaXd3?oc=5",
+              "published_at": "Thu, 12 Sep 2024 07:00:00 GMT",
+              "publisher": "Khaleej Times"
             },
             {
               "title": "NIA chargesheets 18 over Jaipur airport seizure of 18.5 kg smuggled gold - The New Indian Express",
@@ -19647,21 +19656,13 @@
               "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWlreGxOMmcxWUhwa3gzRkxWRHlwcmxYdmVVVU1Za2dkWW13UmlNZFlQYklGVkdSWnEzMWJncUtZQTVtVFo4N2JoZ09ibm9nSl9HUzNwVHhRQUpIZFNsUVBncHh4cVhmSkRhamJSZ290VF9pbkNCRnVTU0VzVjR2MUk2aS16amxWeEtieXZvM0RpWVp5YWxmYTRXSzdHX1NkeTVoYVFZWGlZQWFmamt4eDBqOGtpTDFaTG9sNmxtSlRhdXFJT3kzZTkzMG1QdjREd2ZlVEFUUFnSAd4BQVVfeXFMTlBVWVNIME9jRFZXUGVyNlA5anBiY0llOGR0dTBYdnBNWGhTS296Q3pJNUZEc0pldHVPT2FlY04wS2NRc3h3YmNwb0tIVjIzNVAyMTNOcElDYUtlSVBXZFQ4TU9OZW5iYUJBaEJnY1lsYWVTdnJSWDVQUDJHOXRIanhmOHhEN2ZzTmxVc2tTZjZHSzRnNE0yTG5FeWhNX0ZYUkVmb0tUS2Q1QnVDU2t3T1N0ZjUxU1hWUjY0LWJ6bFhFUGN1Q1VYNmlaQmx2NzhsakRLOVp2MHBHalBDdTBB?oc=5",
               "published_at": "Tue, 11 Oct 2022 07:00:00 GMT",
               "publisher": "The Times of India"
-            },
-            {
-              "title": "Zakir Naik case: ED attaches assets worth Rs 16.40 crore under PMLA - The Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9faE5UekMyMjFNTkROZnlxR19vRlRLdUNOeWtmb25DWGpRRnB4aVJCWC1yc0FzOEd6VnBJam8tNi15YTdlWUc0TUdackF0cEFJX1kxV05RQzdFcWNtNVdyeHp4dXVYZkRReVc5RjZpcF9NN0o4UllaeUJmd2ZYZ9IBhAFBVV95cUxPRDBWSDlxdl9na0wtNExuYXRhcDg0UjZNM2kzYm05Y0dXYVNWc2F1SlVlMjVmV3o2TXJFRmRLVEtrd3c2YkRKY2M3LTRGNGtsQm1ob01QOWJIWnJ4M2NvLUlpdHZrT2gyYnhFQmg5bkZIVzNlZE1UNlU0NFFoNldwTjBGazg?oc=5",
-              "published_at": "Sat, 19 Jan 2019 08:00:00 GMT",
-              "publisher": "The Indian Express"
             }
           ]
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-26T20:40:17.058428+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T15:49:55.392210+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:19:27.621202+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -19670,18 +19671,18 @@
       }
     },
     "0674361b7d44c0862528": {
-      "attempted_at": "2026-12-31T15:50:20.937499+00:00",
+      "attempted_at": "2027-01-02T21:19:51.458219+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:50:01.651450+00:00",
+          "checked_at": "2027-01-02T21:19:33.866119+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-04T20:06:24.309554+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:50:14.937329+00:00",
+          "attempted_at": "2027-01-02T21:19:45.458098+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19691,11 +19692,11 @@
       }
     },
     "6ce770730c7dfda49983": {
-      "attempted_at": "2026-12-31T15:50:42.206431+00:00",
+      "attempted_at": "2027-01-02T21:20:10.433603+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:50:21.216387+00:00",
+          "checked_at": "2027-01-02T21:19:51.746594+00:00",
           "items": [
             {
               "title": "The men who vanished: 7 accused in 2006 Malegaon blasts case were never found - The Indian Express",
@@ -19746,23 +19747,25 @@
               "publisher": "Bhaskar English"
             },
             {
-              "title": "'Sadhvi Pragya conspired to strike terror in Malegaon' - Rediff.com",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmg0RGNWWkFHS1MtQW51MzVZQmRLUmJJMnBIUXZTanl3NTlDcWRwcUJGVHpmakNIZzMzVUFNQTZPYlRyc3JmaXZYTUdwLXo1VURjN25sbV9RNm5nSFNWVU1mLTdtY29hVE1PSlU5cHJldXVuSFZ1NGgwNndJYXdQU1R1Y0I1T194ZzBMaFZtSnRIYkk0a2h4YkpHdUM2M0drUi1MM1VSTVNsRktYN0RwdXZOWDdpal8x?oc=5",
-              "published_at": "Sat, 23 Sep 2017 22:58:00 GMT",
-              "publisher": "Rediff.com"
-            },
-            {
               "title": "Samjhauta on Hindu Nationalism? Deconstructing the legality of the NIA verdict - Centre for Strategic and Contemporary Research",
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeml5WlVnQWZkdDFKck5DTmhiNkNYMFNTZkg5TXItaDlNM2pRYmFYU0J4NDR4eXhkQmEwOV92WlNmX2JGZHBpY1FxWExyRjYwZ2RDallfZHl0NlpEb0dEUDdkZ2puejRBZEpOblJUYUJWekFGRlJoSVBDd3Z4NmxrSUxrMTNqQmlIUV94Z001bmlDWG5kalh3TVBMNjJHaHlSNW5RRDFBN3JFTW9RMFpoN2NucHhqaVVycGxOSFprOG40eDBLUWswVmlYZDJuZw?oc=5",
               "published_at": "Thu, 11 Apr 2019 07:00:00 GMT",
               "publisher": "Centre for Strategic and Contemporary Research"
+            },
+            {
+              "title": "'Sadhvi Pragya conspired to strike terror in Malegaon' - Rediff.com",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmg0RGNWWkFHS1MtQW51MzVZQmRLUmJJMnBIUXZTanl3NTlDcWRwcUJGVHpmakNIZzMzVUFNQTZPYlRyc3JmaXZYTUdwLXo1VURjN25sbV9RNm5nSFNWVU1mLTdtY29hVE1PSlU5cHJldXVuSFZ1NGgwNndJYXdQU1R1Y0I1T194ZzBMaFZtSnRIYkk0a2h4YkpHdUM2M0drUi1MM1VSTVNsRktYN0RwdXZOWDdpal8x?oc=5",
+              "published_at": "Sat, 23 Sep 2017 22:58:00 GMT",
+              "publisher": "Rediff.com"
             }
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:50:36.206281+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:20:04.433439+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -19771,11 +19774,11 @@
       }
     },
     "214a3e05f8a80fb72cad": {
-      "attempted_at": "2026-12-31T15:51:00.814247+00:00",
+      "attempted_at": "2027-01-02T21:20:30.920186+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:50:42.508794+00:00",
+          "checked_at": "2027-01-02T21:20:10.757923+00:00",
           "items": [
             {
               "title": "How NIA Nabbed Key Accused In Nagaland-Bihar Arms Smuggling - Rediff.com",
@@ -19796,16 +19799,16 @@
               "publisher": "Hub News"
             },
             {
-              "title": "NIA arrests absconding accused in Muzaffarpur AK-47 smuggling case - The Hans India",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjI3alBENVJUVzNtaWRldk9hMlNUeWNyUGRaNkQwRDc0aFI1ZXN6TTNwazl6SnRJUHFITG1iNEFCWWpnUTVZdnZNbm5meDJ0RnVKcEpoWDhlMTNEbUp4Ymo3cG9SYzRrZDVlbWhFX3hNanI1dVdjbEVTU2w1ODV0bDRaZnZYdlB5X2R5Y0RqNXdLdTBjOFZzeGlqYWhiRjhrRHM3OWpDRi1EaVEwRjJqQnMwTEg2LTJF?oc=5",
-              "published_at": "Fri, 30 Oct 2026 07:00:00 GMT",
-              "publisher": "The Hans India"
-            },
-            {
               "title": "NIA raids lawyer's home in Vaishali over AK-47 recovery case; seizes arms and cash - The Times of India",
               "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0ZUcmlXY1VCX1BrMFNzSk5QclFIMjZPQ0ptSG14aG5heHcwX3E0QkMyRlBJdmZMVlFuWE5fWTlBanNuNktPSzBKaUFiOHhRY2V4Y2pNMl9YWnMtOHhXdmRuenp0S29peTZTTExiTzlxMlUyQmZnMEJQM0RQRmVUaktxa0lnOTRXaHlTMkRjTFlsNFBZWmVIeWNORkFOT0VZSC04bVZjMmtEZG0ta2dqLTZqaWZZOWlLckE3Szcwb2djMjFQZXo0WTR0NWFqYTQ3WWF2NFRKUTJYN1phblhmS05DRWQ0d05F0gHuAUFVX3lxTE41Uml0Y2Y5enc2X01hWHlGLUNnQ2JkYlpPbGhMODdEbjVHdFN2NG00OGxTQ3Y3UFRqYTd3YmJCQWVxUDBzWVAyb3dvYXd4V0xLWWFxaWo4MGlZQ0h0dDAxeEJyMHRoV09VMDRiTDh1N29lQkcwWUhiY1l6b2RxZHJ3NDBYWFVRQ0lralR6T0ZxZVprcmM2SktEaXdTeHNKVG81S3JBWmNNaGMybmU5SldLOEl0RUlkRG4zd3loSUIxcEVJdHAwaDB5c3Y5LUYyQVNydVlUWFpxYTAzSzdfNEFXekFQQkNtNkQ4MXVCb0E?oc=5",
               "published_at": "Thu, 09 Oct 2025 07:00:00 GMT",
               "publisher": "The Times of India"
+            },
+            {
+              "title": "Arms smuggling case: NIA seizes cache of arms, ammunition during search in Bihar - The Statesman",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3NoRHpjRmdWOUZmSTdObk9nRmJ5aEdjYkZxeGY0cUVMaENwOUo0dEoxemdQeTZxSEdHb2NjVk9BcFF3YVlGNFVyblI3THRFY0I5OWpJWGVzMF9MOE50bUc1VmFQT0FIeDl1b1VnU0pPbFNuaGhXS0VpSWIwcXpXLUxUVElBYTUxbE1mckQ1MnBvdjZBb1BRNzlLUlQzNnBnUnppUlY5SDVwZGxiNDRFWU9GVW45TkkxM3JpQ2k4YXM2aGE3aDUxSdIBzgFBVV95cUxOUlNZUVR5alhUZlFSX0NXRHNVY0JNbWlsTkRqekt3Ynl2aHlUSnNwb2NkdkNnMWU1cU5GRXRJckNnWEt1eEN4N1Z1Mm8wejkxMVB6UExqdWhGMFp4RzU2NWppNjRLMEdpYk43VlBkTnJYcExlRC1JdTAzWEYtSkNPV2ZNUmp2TmYtNk9tQk9qWUZVdS02RXJuLUVwaUx3Mm5ZOGtacE5GM04wc2RTVzlROTB5Y1hjQmdULXZndTBYUkpuMnpNZjI3eWtna0VVUQ?oc=5",
+              "published_at": "Thu, 09 Oct 2025 07:00:00 GMT",
+              "publisher": "The Statesman"
             },
             {
               "title": "Looted Arms From Manipur Find Its Destination In Poll Bound Bihar - ETV Bharat",
@@ -19831,7 +19834,7 @@
           "state": "failed",
           "checked_at": "2026-12-24T23:25:04.808383+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:50:54.814124+00:00",
+          "attempted_at": "2027-01-02T21:20:24.920025+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19841,26 +19844,17 @@
       }
     },
     "ae01609d5cc7d64dd340": {
-      "attempted_at": "2026-12-31T15:51:20.293612+00:00",
+      "attempted_at": "2027-01-02T21:20:55.930751+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:51:01.107631+00:00",
-          "items": [
-            {
-              "title": "CA pulls LIC to court to get full assured amount - The Times of India",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWtWT0RkYmlqb2M3dWlnZkk2S1dubFg3clhfdk9ZX3dQMFJCU2wwVkpOZ0dMaTdocF9mbDhZRlJKWVozSHdNanpQVno4TEFkUXVrRl96VVByT2RkcWNpYjFtLUVvR3RNbXd6dVhMT2p3SFB3bTRIeTBWUXktS2Y4QV91VU83WU1FT2doZVNjdGJPMWM2RW1jZGVRSlFvUVAwb3gxMXFoSmx0eHVrNVBGTU1ZeXladGhtNTBpODVHYnXSAcYBQVVfeXFMT1dLWms3aElWUjlsdG16QUpILTQyTzhqVGdnMU95VmRrSHp5MTR5bEVPX3hybkVXdE1LV1RfMk13Qkl1eVRIajNkMXVFZHpfQnNwQUwtbWdCQ3ZhbXZlUXNxZTlnT016S3M1X1BBalMtVFg4dnpYQmZBa18tTGNoektqSGNkWnhzeGtaX2gweVR1ZUpBTWI5ZWowcUFkWkVZVEFWNmo5TTFUWDV3Y3VtM2JJSWh4bzZTbzdidXBHYkFma2tRNjRn?oc=5",
-              "published_at": "Wed, 04 May 2022 07:00:00 GMT",
-              "publisher": "The Times of India"
-            }
-          ]
+          "checked_at": "2027-01-02T21:20:31.169073+00:00",
+          "items": []
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-20T18:49:39.090533+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T15:51:14.293463+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:20:49.930603+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -19869,18 +19863,18 @@
       }
     },
     "bdd1eb04fa2a67ee0b6b": {
-      "attempted_at": "2026-12-31T15:51:38.196643+00:00",
+      "attempted_at": "2027-01-02T21:21:21.486461+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:51:20.547079+00:00",
+          "checked_at": "2027-01-02T21:20:56.172613+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-17T02:56:57.592102+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:51:32.196500+00:00",
+          "attempted_at": "2027-01-02T21:21:15.486329+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19890,11 +19884,11 @@
       }
     },
     "de106ace020639ed22ef": {
-      "attempted_at": "2026-12-31T15:51:57.337323+00:00",
+      "attempted_at": "2027-01-02T21:21:42.485829+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:51:38.501293+00:00",
+          "checked_at": "2027-01-02T21:21:21.834616+00:00",
           "items": [
             {
               "title": "Delhi HC to hear petition seeking NIA probe into CJP protest violence: ‘So-called student agitation…’ | India News - Hindustan Times",
@@ -19921,12 +19915,6 @@
               "publisher": "The Weekend Leader"
             },
             {
-              "title": "NIA Charge-sheets 16 Khalistanis in Referendum 2020 Case - Kashmir Observer",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0dPODh4QlhFa3ZLeHVrOXVJNkxPYWRMRTB3NUN3WVJ1VFRTV0V6NE1NZklWX1BYQ01pNHI5SG5GMHRaYjd3RnJVeHpPcnhGczJ0M01DUmVVRWhsSUVmVWw0dWNDdGZwbUdkazhyX1c4UktVZlZobnZuQmYxanIzeGQ3ajRGbHluMTkxdlRoUm9qTXI3Q3hMekktT2M?oc=5",
-              "published_at": "Wed, 09 Dec 2020 08:00:00 GMT",
-              "publisher": "Kashmir Observer"
-            },
-            {
               "title": "[Mundra Drug Seizure Case] NIA files chargesheet against nine drug traffickers in Gujarat - LawBeat",
               "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2pGSXlBR2QzNG14YnFTWG01N1lwOTM4WFcxcVZsRmpOWERqeEszeTVUNTV2MDNmeVFyLWFud0FEdU5sM01ldTVtY0VRVmcxUHp0MmVtQ0xWSFdZWENNbWZpdVFHbDJ1Y1BKMy05N01pelBCV0xweGtmMEFSRzVXb3QzbVpTMzNTRnJUSmZHX0tfQ244THBOalFCVG9zUlRsY2hfYWFQV0JTeXVzZWVjUUVOMEhxTEnSAbwBQVVfeXFMTllvWHowcV9RWEZ6YXhHXzBzVUhDSF9xMTRLZWpEcXFhWTJObWdhZTlrQ1dFekxjLU1DamFlTEdRakRXLUFFdDROYW5iUGtKeXlnUmpWOXhFeFZaMXAxN1pocHkwcHhLRHRFN3RISXpfdnNfTVdBTjNiYTdTV2NIUjduM21mZjdibEhiaEhMVG9VV0RvUlNUdXJSdWlwSjBYZjVqYWRkYXllMHNyX2pKSjRueVNfTVpsWDNnNmQ?oc=5",
               "published_at": "Tue, 30 Aug 2022 07:00:00 GMT",
@@ -19939,22 +19927,28 @@
               "publisher": "The Week"
             },
             {
-              "title": "NIA chargesheets 16 operatives of pro-Khalistan group: ‘Promoting secession in Kashmir’ - The Indian Express",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNNSGZWaldJZjNJbU1VaUpQR1hHQ1IyamM1SFFsYm9HZk54V0lPbF81SFhtVFhSSGlwT01mU3h3SmlWaFpod2VUclZmczRJVWc1cExUUGEzMzZDWWpqbVdiWm9Kejg4T2pYOGI2OW9QVU5TdFUzLWRlYm0ya2R0OFd3RE5yMHNpc3fSAZABQVVfeXFMTXNEck5hR2F2WHJRTlNDcmdzWklQWW14akhiQnZhdGRXR3N1WUxBZERiSzdmNFE3TC1nejJOMzZTT0F1X3lobzdxUHpqam1SM3dTeUtfNUFVUjBFazNsSmZvU290U25iOTBLN2UtcnFmbjRZOTU3ODJubmw5Y3hDWlU2WWhndVBBZTJQOHRZa0p2?oc=5",
-              "published_at": "Thu, 10 Dec 2020 08:00:00 GMT",
+              "title": "NIA charge-sheets 16 people based abroad under anti-terror law for pro-Khalistan activities - The Economic Times",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTFpyVTBSc0RWdTB1TV9FN3ZxejRNN2ZsclJPVFRQMmg3QU55VE5mOVM3YTVIRnFUdlJpMUVhUzN1M0hvSVlsb2doTHJWU0JhR05tWG9EdHZQVDdNbFlLdHQtdGZwLVBpRjR4ZS1MeWMtdmJpTm5lM2lUeEVfRHU0ekJyNDBZTkFyYnlGRzdReUZoNDMyMnkydnoxQjFkY3hjb01vaEhISnJST1prbHFaOG5IakNoejFubVJIUF9nRF9yY2pBQlIzdE93T00tY19xT2Nydi1qdWg2VGVWa3NDeFJacGNDRlpBRWNBNzdR0gHzAUFVX3lxTFBTVi1RUGJSU0ZVYzdPNG9KLVZmdWFWakFROUpXdHJBN1NQblp4aXl0QV9pdnlpYmNVdWFnbUNDUVFpLWlmSkFuZkJld1Zfb21LM3EwUDNyWW9EZ2RRMmJSS05LNVdSN3Z5MTl0bl9YQm1naTdrRDExd3lLbHExV01wX2V1dVBxWURQck9EM3JpcVRHWFk2N0tocDRvYVRyMHJ2NHN6WEZ4RlJBNmxqV1htSVdUQzlFTHlzYlY3NzZLWkVOdmx0N0JndEFtc3FMdElxbXJSY3NBSGl2TE5oYmxJTE1ha2NhNUhVaklvZHRSY2JGNA?oc=5",
+              "published_at": "Wed, 09 Dec 2020 08:00:00 GMT",
+              "publisher": "The Economic Times"
+            },
+            {
+              "title": "For UAPA accused Sarabjit nightmare is over, but ‘life has not been so kind all these years’ - The Indian Express",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWlDMGVFcU5WVi1QMzY4WEU2SEVlaW5PcVloVUdvSXEwcG5BM3cwM1dTTDgyVExmV3N3bXg2aEE0YWdkSU5QejJrNllvazc1NlJkOEt5U240ZENVNlFJMVJLVnNfNmVzc2hYTDNPSGhPNWJ5LW9Bd0xXOW5Ga1NDNmxYRXlPcnl3TUNkeFVQRE5SdlVkMjl3dUpfQXZabWtmUzZFWnUwUFM1dlVfVkdKeDRCckZ6ZWNNQVNWS256Q0F1YThJVDlaWkVSU2hBcXpPN3ctTllvMlAxSmRGbVHSAeQBQVVfeXFMUG9nZTRia3dyNWtRWFItTy10TFprcFY2TTBqX3JnS2YtS3diRmVlV2ZHUHEybEdpYlBYcWVhV0QzRnFvNnZnUVFQTlpVTjAzbURZMWZxbFVZWGt3R0FGd29tLTBkdjZfZUdlbC1XWnQ1RzRNR3JxMzNXNmdHTDkxTy10aVdmelZvZ2I4UXBjUFNfaW8xZkxEeEhCeXVZZmwwUEdCQUN3QzRrQ2lVd3J4TUdwTWhRVnktUlpRdXgtOHIwczhWVkx5bERGTGp3aTBEaV9wcGh6VnFOVVZZR0FCaXR6UFBv?oc=5",
+              "published_at": "Thu, 23 Jan 2025 08:00:00 GMT",
               "publisher": "The Indian Express"
+            },
+            {
+              "title": "NIA files charge sheet against 16 foreign-based ‘Khalistanis’ - The Hindu",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZG9nX1dnNUZVZWdFVHVJOEQxYjhSTDR2R0dET0RzamVUcWJQVTRYRmZYRHY0R29SbExGVXdSanRjbXBpUVlWU2Q4VUMxT3BLekc3RDk5allVV1h5bmhrVjVsQnRLeGJwaXRzNklYaXA1ZGI2WkR1WWJWaldLR0dWSHYwaTAzQXAtTk5HWFF2VnlfU2ZadFZPcXRGX2lyaGxCV2FZWE00Wnlwc1BKSmZuSmRYM1ZkNERr0gG_AUFVX3lxTFBkbGEtOFZOenFzQi05dUlMTlZETXVKV09udy1fYzZCOHNnX2F6Nm1XcWptWTM5UVY4SEJUN1g5YkNybU1wT0kzd0JvYWR1djBGekVlUXhvbnZwQ2VfSmlaMnRWQmFyaXdkOWtwZHFrNlVtZXNUTHMyZU81emlWQ2w0c2JYelgtNlBsR3ZrakFqSEZ3aVRXeVU5cWlTd0hQY0FOeWVFOFAxcVVlcXJ4SjBHdl9acFBmSlR3Z3VpbFow?oc=5",
+              "published_at": "Wed, 09 Dec 2020 08:00:00 GMT",
+              "publisher": "The Hindu"
             },
             {
               "title": "Khalistani terrorist among 8 men arrested in California in gang-related kidnapping and torture case - Firstpost",
               "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczJ3UWZXeGxOQ0dNMjdFUFh4WlNocTFmS0g3VW5qbmV6QnNHSFNLN1k5dmRMb2N2d0VyRl9jd3RmdWYxN3V1VEdHUVVDRlo1aUxHcFFHbzZwb1J1OFNfUlU3VWFKei1EWi1JSkt6eUR5SS1DMVlxMTBFVjZyc2RRX1hMbnQwSTAyWFRybW4zVEhEM3h3Y0ZxMzhCWFUxYWVBMG9hWEFpZkxvcC1OMXFQWnBWQnk4Y2VPZW1nTGIwYkdnUlNwdVEtNUZac09BbkZpMVNaMUFYODlTRER3dXB5WtIB5gFBVV95cUxQZmJIb1RJMnB1LV9rTTJyUFlsZG02eHRDazFjRUcwOXdFQkVPcTFicVpCYWhsQ3hmZC1mZzFQSHU1aG1iVG5qelkwTWlTaFpSOXkxanZWNnp5X3BCeEJqWkJITklTWnFhRllVMG5JdzBiWVZKTU9WbjVSNUFLczFmczZkVkhwSHEyaXcwMjRmYzZ2b1dsZDhaSFpzcmhsbmJ4c2ZlQWJaYnZjNUhISnVJc3N2b0JMRk9Md2pfd2tvN3NZT2d0OUdWV2NIVGJxZ2VOekRkNmNKdV9GNnpNRm5GVTd5UWZmUQ?oc=5",
               "published_at": "Sun, 13 Jul 2025 07:00:00 GMT",
               "publisher": "Firstpost"
-            },
-            {
-              "title": "India's \"Most Wanted\" Among 8 Khalistani Terrorists Arrested By FBI - NDTV",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEloOWhxR3NzUnk5Nzc0bEV6bFp1QWlUajlMSTBTMHlVc0NwdFVrZTNMYzlTY2FnbGFlRDhQN2k1Z2tSSWxNSXFPM1RxTEs2OUhXeGN5NlNFcEZ5QTV1S2UwdkVSY21uV3c2N0JEQWxkaUFDN3BzelZ6azFGQVp4OWVPbE5tQjJldVNjSndqaHZibWgwV0lVdHdmdHdkWTBoZWlLNm1HbEQ0Yk9tVGRR0gG3AUFVX3lxTE9oeUFmZjZQMF9vY2ItaDNuSV9fMnNXMVJNN09mZlhfT3Z6MEt2N2QwNW9sWkZzMTE1MGYtMFZxWkVGZmYxY2t3NlZCR1owQzh5TXEtcWpqZ25aMFhKalJobEhBTWphZHZhZTdBR2hYaEdXM25OVE1pVnMwYzBoTkxvYi1zU3BQS0JNZzJwZkR4cjFGWFpHbWhYOE1tTENDMGx0V2lqa09tdVFyMGlQdTl2U0FaRDRibw?oc=5",
-              "published_at": "Sun, 13 Jul 2025 07:00:00 GMT",
-              "publisher": "NDTV"
             }
           ]
         },
@@ -19962,7 +19956,7 @@
           "state": "failed",
           "checked_at": "2026-12-29T04:58:18.249935+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:51:51.337192+00:00",
+          "attempted_at": "2027-01-02T21:21:36.485665+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -19972,11 +19966,11 @@
       }
     },
     "a73a02e48c2ac8c78bff": {
-      "attempted_at": "2026-12-31T15:52:18.668304+00:00",
+      "attempted_at": "2027-01-02T21:21:59.698997+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:51:57.651685+00:00",
+          "checked_at": "2027-01-02T21:21:42.779606+00:00",
           "items": [
             {
               "title": "Sikh separatists gather in London to protest after activists’ deaths - The Guardian",
@@ -19987,9 +19981,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:52:12.668046+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:21:53.698855+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -19998,11 +19994,11 @@
       }
     },
     "01d80af4f2a2dbe4bca0": {
-      "attempted_at": "2026-12-31T15:52:38.677265+00:00",
+      "attempted_at": "2027-01-02T21:22:19.179038+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:52:18.944435+00:00",
+          "checked_at": "2027-01-02T21:22:00.025990+00:00",
           "items": [
             {
               "title": "Pune Crime Files: Where is Sarang Akolkar, Sanatan Santha member named in Goa blast, Dabholkar murder probe? - The Indian Express",
@@ -20035,10 +20031,10 @@
               "publisher": "Rediff.com"
             },
             {
-              "title": "‘You are Deserving of Death Penalty in the Hindu Rashtra & This Penalty will Be Executed Soon’: Extremist Outfit Threatens former Journo Ashish Khetan - SabrangIndia",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjVIYVJCUU9XZHdnZTBVbGZDVmdrLWhfQ0U0eFI1azMzSWNWQVR2eXlqVk5NM0E5eHFDX1UyUFF4NExaSFpfdDA2UjFzZjJUd1hCQmtNa1YzQ29LbGRJS0x3YmM1Ql8tS0o0bkU1QmxJaWozc2Q1NFVTaGwtZVdPZF9GM1dkd0dNQVJ0VTlmZnJNVWJyMXhZVU9yamNubEJBcnFmTDRTUEVITXpFZDZrMXY0S0tMeU1CblE?oc=5",
-              "published_at": "Sat, 13 May 2017 07:00:00 GMT",
-              "publisher": "SabrangIndia"
+              "title": "Goa blast: 11 Hindu right wing activists charged - The New Indian Express",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0MtTDg5YzV4UWtXbjlmaWVJVWVneXItck9Oanp4Z3pyYnE4cGNfUUtqcFp5T3VXYmJ6a05EMmp4TDY0OEd1MnFhTFZ3RG9pSDNBYUtSWGdidjFUcVZHaDJrNFBsRDFCUlVvVWJuOFo2eGZRTTN2emwxYV9LZkNVZ1BjQktiMjNMekFsU1JydUJNeVpjbGU4T0JMTml3MWFJQTRGYTY2RHI3YkU5TWhR0gG8AUFVX3lxTFA1aDFybkFPZ01ZMjZlVHpjWU5SMmk4cjlhZGRnMVV6VUxUNGJnN3NxYmVaMHN5YnMyRWxjVEh3Y2JCU1dZaUFlOXRfRnplZ3dnak9UbEE2a2xzVGRwR09MdThCc2ZwTnNRLTZYWEdhSF9rM1BvVzFXWWszbkNWcFdxOTdleTFOLWhiRXNXT3ozN3N3RlBpWkxCVmZSZDEwU3hhWllJV0lWZjlKeEVoS1hGb2Y0Z1pkQWhVc3BM?oc=5",
+              "published_at": "Wed, 16 May 2012 07:00:00 GMT",
+              "publisher": "The New Indian Express"
             },
             {
               "title": "Narendra Dabholkar murder: Virendra Tawade in net, CBI steps up hunt for Sanstha veteran Sarang Akolkar - The Indian Express",
@@ -20067,9 +20063,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:52:32.677102+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:22:13.178911+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -20078,11 +20076,11 @@
       }
     },
     "ed397a4c4a8ca73ecb19": {
-      "attempted_at": "2026-12-31T15:52:55.731364+00:00",
+      "attempted_at": "2027-01-02T21:22:36.708156+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:52:38.956186+00:00",
+          "checked_at": "2027-01-02T21:22:19.438660+00:00",
           "items": [
             {
               "title": "NIA searches 15 locations in Punjab, Haryana in Babbar Khalsa-linked grenade attack case - The Hindu",
@@ -20121,16 +20119,16 @@
               "publisher": "Babushahi.com"
             },
             {
+              "title": "Khalistani terror network probe: NIA raids 15 sites in Punjab, Haryana - Business Standard",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1hDSE1EVWNsV2JBMUhUb0Z1M0ZsWVFwemYtc0hUbHI2NHlueHRXbW1uRFdjci1tTl9mRFhaa3AzSm90UHFjdENxYzJ1TGpsRzhycnUzLXhrTmNYS0M5d1FKek1VNnZOaFdLdld4bkZIQ0xhcW13OHhjdkplSTV4RnA2UXZ0eG5OSG1DVXNOSUJseGwtbTV6UXNTN0w1eFhZTmpyQkJrS2JoTDNjVGo2eF9sdjE3OWREckZNa29KTHlCZDRiYWk2eTZsNWFJUdIB0wFBVV95cUxOdGx0QlZVYUN2V3pNWHo1aHNNVnpXZ3F4WXl5RnFsRzVTSGttZXp0SWU5QUtmaFhnWUlZMHdTZUVQbXJhMENNb09uQTZTRGlobjhBTlVRRlhDZTZFT1RFSlo1emlyRnhfU1lFQU5Bal9jMVM1WEpvaUtOSEh4YktiZTBkWDVBaG1rYTUwOUsyWURpZ2R1MDBRZFY3WWE2eHp0dVFxTmFEeXhtYld3eWFFaTJpRkFlOElfOVhyb0F0ZGxjY1hSX3VtZUtuZDNYVGR2MGdn?oc=5",
+              "published_at": "Thu, 12 Jun 2025 07:00:00 GMT",
+              "publisher": "Business Standard"
+            },
+            {
               "title": "Hizb narco terror case: NIA announces Rs 2 lakh reward for information on 2 accused - India Today",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1dNUUlmbEdJdjhobE9wNk1XUUxlZmpkRlREcVU1RW9ZWE1ndUhwNnNXTl9wMHVqWFFuZHEyRndlck1NZGxWVkRaaGNuOFhzNUtHOXE3d3V6cE1DNTZaNjEzUm1OZ1NzNDVmOUp1emhSekNWRG91WkpjcHpGSHBNellGREtqNkVUZGs5TmxITU5YMG5wNWY1UXQtTHlyNVR2b2V3ZVhCTzJMaC1LUnBBMk1RRVhvUdIBuwFBVV95cUxOTzh6cDlWdlpmN0lJLU5PQjAtaUhTUDdQdzNvWnpYekNnWTVjRHJBbGwzZDFZbjNORmVTVWVpc0JKQm50dG5QNXExdkN5d2hZczVFWDNsWTRkdHl3SXVjNzYxbGxtYXNZdG9hM0N0bWJRWnBrVUg5ZUV1bG9YVGl3akt1MHl1bmlXY0djdWMyTmJYR3RCS3hvSHQ2bVFJd3RhSkliQ3hjTGJRaC1EOTBOSFdGNGV3eXd2SnhV?oc=5",
               "published_at": "Fri, 22 Jan 2021 08:00:00 GMT",
               "publisher": "India Today"
-            },
-            {
-              "title": "NIA arrests narcotics trafficker in Hizb-ul-Mujahideen narco-terror case - ANI News",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTI4STRHbjFsbjM4bXJrVEFIQkRYRlltQkUzcVhzWFVlVDRLYTJIWnM0WkQwc3FEcDRDNWJhV2VRTjlhTHhReE9zLWQ5VkJFNW1hU0R3SzVKUThhUGI5Tmt5VDk2aWctZ1lqX25mVkhSTHFBdUVtU0NhZWJxSTRvemRTaHoyUEw3OXJfYTVQdlRwNzJycFVkZ0lUSXdzb2labzcwTi1nUkc3N1lpeUY0LU1JMUk3YTh3WjNuOU9UZlByUmNmcWpyNzhZYUJ2RGotUHJr?oc=5",
-              "published_at": "Tue, 06 Jul 2021 07:00:00 GMT",
-              "publisher": "ANI News"
             },
             {
               "title": "Punjab police, central agencies bust narco-organised crime nexus; three held - ANI News",
@@ -20144,7 +20142,7 @@
           "state": "failed",
           "checked_at": "2026-12-26T20:43:20.545138+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:52:49.731184+00:00",
+          "attempted_at": "2027-01-02T21:22:30.707961+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20154,18 +20152,12 @@
       }
     },
     "d1dee90c46fdc22ea276": {
-      "attempted_at": "2026-12-31T15:53:15.271048+00:00",
+      "attempted_at": "2027-01-02T21:23:10.687032+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:52:56.058701+00:00",
+          "checked_at": "2027-01-02T21:22:36.950160+00:00",
           "items": [
-            {
-              "title": "NIA arrests key aide of Khalistani terrorist Lakhbir Singh Sandhu alias Landa in terror network case involving supply of deadly weapons | Akashvani News - News On AIR",
-              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVklVbjRXVjg2WnRZRDQ0N01jeFB5THR3TFc5cVZKYURoRXgxVXdUUmg1VG5NU2M0c25Fa2lCVHNkMUwwcGpvVi1MekYzZ01lQlJYNGYxOW5GRy1RZG8xQ0ZrVlFmcm1NNzNZOE4wbzNrdHNuTWJjS3VXTnY1ZnBVeEJvSEhVaWo5YVJXajdmckw4WUV1Znh4Nm91OUZCbUJsZ1VKazN5LWdHZVFibzJ1ZGUtbTJxZnR2QlI2TlpGY1JnY2phb05ZdHVhZFlRMHc2TE8wdm9MakRNTTlRdXpIU2pySGZJWkQzTm9heTNrdG1haXV5NUNwVGd4NA?oc=5",
-              "published_at": "Tue, 26 May 2026 19:05:01 GMT",
-              "publisher": "News On AIR"
-            },
             {
               "title": "NIA arrests key aide of Khalistani terrorist Landa in major terror network case - DD News",
               "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjItVWNXRG1ENWNoUnB4WXJnWmgtUmVLUjdXMmVOcHZ5MTR5MksySUdjckZjQkZ0SEx4VG9aX0pMWE9OYWFURTkyOUpkUWF5bWtIYjhiZ3dub2VBYUVrWVBzbGc3M2tUdmt0U00wUnFETE83aU1rZnhPTWkzZG5DYWhtNlFwVERud01BdHJWSXBoY1ZWdmd4RUxiYkM1V3ZPVlhla1FWVHk?oc=5",
@@ -20177,6 +20169,12 @@
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQczJSR1BwLWdRX2RhT3FrMG10ZnZhaUpCXzMyQm1NTTJpOGwyT2lXSm9lZV8zdmRIWFZ3cWVjYnVWTjU3VUlzLWVKWlFDNjVvUnhRUk9hSENHeTl4d0RZTVdXWEVvVGZsMWdrTjluOEU4N18xN3pvVEw1cDlRZDQ4aGpCTjkzQmw0bF90WjlPd2haREdxazRHUzliRjUyUzl5TGNGSHp2ZUhrakVveDN2YTRBNmFGbmFJemNVZzNhQi1JQ03SAcoBQVVfeXFMTmcyV1BPZmxsdjdzYjY3Y1F6TmxxYkJ2V2JwR08wbFo3RWdhZ2E0OFFsbU1JbmpFQWMtZVNIWHlfbkl6Z1NZdHdGUWpnWkEtbE1WZkk2VmZCWUltVUo0VHFJdks1THNING1PRnREQ1lJSWJLTUEyNW5DOUtOazlvcmtuSUNsMXNpVDYzUzNKTHlSWDViV2c3LV9IQ2J1a2JwUDlkS0lpZ0xoaDRhYUJsd0R2VUp1R2JaN0xOQmdCbG9kR01KOXNaU1ZzQQ?oc=5",
               "published_at": "Fri, 19 Jul 2024 07:00:00 GMT",
               "publisher": "The Hindu"
+            },
+            {
+              "title": "NIA arrests key aide of Khalistani terrorist Lakhbir Singh Sandhu alias Landa in terror network case involving supply of deadly weapons | Akashvani News - News On AIR",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVklVbjRXVjg2WnRZRDQ0N01jeFB5THR3TFc5cVZKYURoRXgxVXdUUmg1VG5NU2M0c25Fa2lCVHNkMUwwcGpvVi1MekYzZ01lQlJYNGYxOW5GRy1RZG8xQ0ZrVlFmcm1NNzNZOE4wbzNrdHNuTWJjS3VXTnY1ZnBVeEJvSEhVaWo5YVJXajdmckw4WUV1Znh4Nm91OUZCbUJsZ1VKazN5LWdHZVFibzJ1ZGUtbTJxZnR2QlI2TlpGY1JnY2phb05ZdHVhZFlRMHc2TE8wdm9MakRNTTlRdXpIU2pySGZJWkQzTm9heTNrdG1haXV5NUNwVGd4NA?oc=5",
+              "published_at": "Tue, 26 May 2026 19:05:01 GMT",
+              "publisher": "News On AIR"
             },
             {
               "title": "NIA tracks down 3 Khalistani terrorists in Greece and Philippines, issues alert to RAW and Indian Mission - ETV Bharat",
@@ -20206,7 +20204,7 @@
         },
         "gdelt": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:53:09.270911+00:00",
+          "checked_at": "2027-01-02T21:23:04.686913+00:00",
           "items": []
         },
         "x": {
@@ -20216,11 +20214,11 @@
       }
     },
     "0640b60c21652e10f83f": {
-      "attempted_at": "2026-12-31T15:53:34.604160+00:00",
+      "attempted_at": "2027-01-02T21:23:31.203979+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:53:15.563557+00:00",
+          "checked_at": "2027-01-02T21:23:10.965832+00:00",
           "items": [
             {
               "title": "NIA puts ₹10 lakh rewards each on arrest of Goldy Brar, other gang members. Here's how to inform the agency - Livemint",
@@ -20247,16 +20245,16 @@
               "publisher": "The Indian Express"
             },
             {
-              "title": "NIA charge sheet against gangster Goldy Brar, 11 others in Karni Sena chief murder case - Deccan Herald",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWZlMWZpQlRhZVpWT0o4dXEwQzJ2bTdBSHhXOFgxN25MYmdIVS1GV2ZJeDA3bkVXZjZqXzRhdV8tTnBBQ1FhUVNNMVZPb3JxV3N1T29VQ3NWaTJ1cFBXdWFoLXRlYlpCR3BFNFUwNnZnRnVPTHJVUF9iM2lZZjNwNWIybWkzWC14Zm9aS2hLU2lieHJhV1hzaDZBb3ZZSE40RlBwTlZCWWoxd2FmbzNlZ1JYUmxFVmh5aDRraEplZTRvc3FjN0FkbQ?oc=5",
-              "published_at": "Wed, 05 Jun 2024 07:00:00 GMT",
-              "publisher": "Deccan Herald"
-            },
-            {
               "title": "NIA announces cash reward of Rs 10L for Moosewala killing mastermind Brar - The Siasat Daily",
               "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWRlRHdvc0hiV1hvTWNvcEhEaG5lTUxzczJRa3FFY3dBbEFaR3hyek9BOE45NjF5OFQwZVlwSHN1dW1vRzJVMXFXd0JGZ0dXNFhtdmpCMFgyOTBoS1dHcjBpVVBFa2Z2c3N0Rjl1V2tRc1BEYnIwaV95UXJURTJuQm5fZWFvdmtRWmxzSFpSaS1MODd6UUJTNlBpRWozTlNvMVBHc1ZNeW7SAa4BQVVfeXFMTkJzTVhyME03dk1HVzZyU3g3RGZCUEJKUWUzSlJMakxRQkNmNVpFc0t5Rm5aS2RPWjJxQ3hVNm5mbGJWZWVITGdtaHB6cXRyUVJGOC1SaVg1ZEFVdnFHTk5QZEtrcXpGdWpKVno3eTBRYWotYXNwdVJZVnd2YnFLSjFZV3RPY3BuNjhoR0ktS0dqRVctR1YtRXNGVllUUGN1YmltSVEtTWZDZXVib3dR?oc=5",
               "published_at": "Wed, 26 Jun 2024 07:00:00 GMT",
               "publisher": "The Siasat Daily"
+            },
+            {
+              "title": "NIA charge sheet against gangster Goldy Brar, 11 others in Karni Sena chief murder case - Deccan Herald",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWZlMWZpQlRhZVpWT0o4dXEwQzJ2bTdBSHhXOFgxN25MYmdIVS1GV2ZJeDA3bkVXZjZqXzRhdV8tTnBBQ1FhUVNNMVZPb3JxV3N1T29VQ3NWaTJ1cFBXdWFoLXRlYlpCR3BFNFUwNnZnRnVPTHJVUF9iM2lZZjNwNWIybWkzWC14Zm9aS2hLU2lieHJhV1hzaDZBb3ZZSE40RlBwTlZCWWoxd2FmbzNlZ1JYUmxFVmh5aDRraEplZTRvc3FjN0FkbQ?oc=5",
+              "published_at": "Wed, 05 Jun 2024 07:00:00 GMT",
+              "publisher": "Deccan Herald"
             },
             {
               "title": "NIA arrests key associate of gangster Lawrence Bishnoi - The Hindu",
@@ -20285,9 +20283,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:53:28.603992+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:23:25.203839+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -20296,11 +20296,11 @@
       }
     },
     "6ff8ed37bef7bb3ece36": {
-      "attempted_at": "2026-12-31T15:53:52.583461+00:00",
+      "attempted_at": "2027-01-02T21:23:49.026684+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:53:34.859513+00:00",
+          "checked_at": "2027-01-02T21:23:31.472643+00:00",
           "items": [
             {
               "title": "Neemrana hotel firing case: NIA charges main shooters in Khalistani-terrorist linked attack - The Hindu",
@@ -20321,6 +20321,12 @@
               "publisher": "Telegraph India"
             },
             {
+              "title": "NIA files chargesheet against two of Khalistani terrorist Arsh Dalla in Neemrana hotel firing case - BW Police World",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOE5tQkRIOEp3S0JfRHN2M1NFVWw5SWpseGl3dzhtc3FOSWtCN2pZbU4xWGxuZ1RNczBZc0w3elJxT0k1SzZkc2R4Qk9jRGw2WnpEbHFGb0V5c3BFUTVOeU1oQm5NcDRtUWdMNFpIblJheURZLW5QQ0N3ZndhNURqbkhlUzhsY2dxbURsSXNHQ3FfdVpCUmE1ejR6Nmxqc3BYR2JMeFlmWGowMWZQSDEyMkVzWVlpTHIzTDBSQWU1dVBLUFNfWFdnUVhZRmFVc1NERDluek54RE92OVE?oc=5",
+              "published_at": "Tue, 06 Jan 2026 05:58:13 GMT",
+              "publisher": "BW Police World"
+            },
+            {
               "title": "4 arrested for killing BJP member in Delhi - The Times of India",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMldEVEp2bFB0MzBiMFVLWHIyd0h1Umo0N3pFMktadm9OUm1CZ3FCTG5Edzh6R09sdmFMYTFUQjhMcG4yY2RvWUpiVVlTQVBrc1Q4SmdjMU5NYWlxY3lxYmNzQ3FPRXd4cDM3MkJLZ2EtazdVN29qTXNoZ2MxVzcxTzY5T2tpVms4eXZZYU1ibndzaHpOS2tXbmhfU0E3SkFnZXdwWEFWWUhRdjZud0Y4b1FVWHTSAboBQVVfeXFMTWZkYU5BdUt6LUVwR3lkT29FbW0wSFhlZ2RKMEM4ZDJTZl9uQ2VrdnpSQTNSUlBITW5aU1o0YmtEd0ZUMDZNYU9TRkdVWTZSdkZ4Sk5ObUJGcXh5N3k2UURhNHNQek5rOWhMWkowRHBmS25Fc1Q1TExNSExsMGY4b0ZadThzYlFQUEdNZEJEU3hSWFdfZ1NqcmNfSGtyWlFIaDk2NWFpTk9ZUG9aeDFyczRSTEdUczFETUh3?oc=5",
               "published_at": "Sat, 23 Apr 2022 07:00:00 GMT",
@@ -20338,7 +20344,7 @@
           "state": "failed",
           "checked_at": "2026-12-22T22:34:31.041673+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:53:46.583325+00:00",
+          "attempted_at": "2027-01-02T21:23:43.026560+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20348,11 +20354,11 @@
       }
     },
     "047c3715907f430a1b5a": {
-      "attempted_at": "2026-12-31T15:54:11.362685+00:00",
+      "attempted_at": "2027-01-02T21:24:08.081927+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:53:52.882366+00:00",
+          "checked_at": "2027-01-02T21:23:49.305778+00:00",
           "items": [
             {
               "title": "Karnataka: Shafi Armar joins global hall of infamy - Deccan Chronicle",
@@ -20385,10 +20391,10 @@
               "publisher": "NDTV"
             },
             {
-              "title": "India's chief Islamic State recruiter Shafi Armar still alive - Deccan Chronicle",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMV9vcUEyTFRNS09NbHBxMXktWVNuRzFzNWNJNTFFR28tWU9hQVZtMlljRnRlZndfSDgwOER5ejhmR1ppYU81RTNvRS13dGJlMnpoVFpVWWZmX2pVQm9qNGx4SHJUMDc1UjVxZGNUTkYzSzJYUlJDUW80MGYtbWtZaFBab3FPOW1EVXhJSWxTLUtKdDQwV2tQWFljS2lLTjM2eWtWVENBZW5CdUtXS3VabGczOFZGcUtTQlJNbHZjZ244QXBsVUR3LUgzQ3F2ZUpFNGotSdIB2gFBVV95cUxORmw2UVAzcUowamJNUXUzUXNVWTJkdFUxczB5WGI1ZnktT2xCenAyOFR6MDZVbWl6VjRHSk1Ralh3LUtmblUtRHBuM2psbkpiV3lMbjgyU2FPRE43V2VVQzFlSXVsMEJMOTRwRzRjS0VpSzNDVHQycGRIYzJreFhGTmZiREZrTnRzWmJ4NjNtM2lUNTFJVktUbFNsWjd6bVBTdWg3OXNtQnZ1Skwxc1c2SU5tQk85MjB3VndHMVlaLVlnRUpEQzJIOXE1dDRVYkYyVGd6MHpoOWV4Zw?oc=5",
-              "published_at": "Mon, 16 May 2016 07:00:00 GMT",
-              "publisher": "Deccan Chronicle"
+              "title": "Yusuf al-Hindi: The mysterious Islamic State recruiter in India who's got intel agencies worried - Firstpost",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcDZxSzFqVFVFWENPUGljQUNCOFV0OGNsbDA4bUlmR0JJckVlZ255ZGZWaUUwTGNRWnZscWxrRVRWQWZfWEYwNkkxS3JpelN5S0pLZXhqQ3RxTXFBU1hGQ3dYQTBEdVlPYTdGX29ta2tSSFk3WUlIX2FESkE4M0JaelI2X2ZjZ3NwX2dLV0ZRZnRmc0toTmdVaEtIOFVFNnVWMzBWRG1HVGlaTS1LTzYzbllYVGtpX0JnYnZjdTRIS3dWdGJsMS1pNlV2c09mMTkx?oc=5",
+              "published_at": "Tue, 19 Jul 2016 07:00:00 GMT",
+              "publisher": "Firstpost"
             },
             {
               "title": "Confessions of ISIS' Indian lone wolf Mohammad Masiuddin - India Today",
@@ -20414,7 +20420,7 @@
           "state": "failed",
           "checked_at": "2026-12-26T20:44:28.385750+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:54:05.362561+00:00",
+          "attempted_at": "2027-01-02T21:24:02.081749+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20424,11 +20430,11 @@
       }
     },
     "925a7805af281cc86cf1": {
-      "attempted_at": "2026-12-31T15:54:29.368010+00:00",
+      "attempted_at": "2027-01-02T21:24:28.435951+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:54:11.671622+00:00",
+          "checked_at": "2027-01-02T21:24:08.363030+00:00",
           "items": [
             {
               "title": "Pathankot attack mastermind Shahid Latif killed in Pakistan mosque - The Hindu",
@@ -20441,6 +20447,12 @@
               "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEUzSUdNTC1Xc1JTMDdybVBUN2E3dW51XzYtUFVMdXhFYkNtMUxqSF9mb0xRYjMzUHJDUjRUN2JXTXFnY21PNzlfZUxuMUNZcm56VUxaTjMtbVdteW1QWTJpdjdjVnZiTFFzNzhiazhSZWxQT25lWHZ6WmVic0p0SEhyZ3o2ZWJNN29LVXJOdXh6TUN1b1VVb1gtNXY0RDFpMXY4M2RrZUpoWXNZRGV2bEE4NUI4U2s0aWRTYWpxaE3SAcYBQVVfeXFMUEs1SGNUTThtbTM4TFFCc0tybmZCenJqanY3SGtkQzlaU3hVeDB5RlZRMVRJNTd1NnM0aTJ2S2Y4RExnRGpuOUVsUGlvVU9pRDNGb2Z4Rm5UeTRnQmFoV3Y0dHRsS1lBMkRDX0Ita2xaZGdBcGVjdHdRT3Y0alZ2dTdoZGtfYTNjTzVTZC1hODNDcEthVjdDLUlnQlJzT3BXR1RxQW5MRFVYYV9fY1pNU0lqUkF6LURfNW81VWdvWXFPR3FkZjNB?oc=5",
               "published_at": "Wed, 11 Oct 2023 07:00:00 GMT",
               "publisher": "ThePrint"
+            },
+            {
+              "title": "Pathankot attack mastermind Shahid Latif shot dead by unidentified gunmen - Business Standard",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdGY5WWE2dWpHQkRDYWNrWm5ETFBJeWVHLU5fNXVOSm82Ulh0RGcyVEV0R1J1dVBILVNpLW5ieVpoNk5ZWmVjWTRqdmxMT1hFQWpJYzF5UGhCNFNqbVJOTVE3WmoyNDN6UTV0SC1Wal85cFBiRnhqRmM2SXVKeTR6ZTZFTWc4ZFV4dzNqdjdINjljM3Zvam5iUXZGSUhpeFF1ejVSVTBoaWVSb0pMUkhjbmpucVFLQzVqUnZpMVlnMGw5VzJvTlJnZDFRQXFoYV9aSFRTZNIB2gFBVV95cUxQb1JjMDdWbl9ESEFjUEZKYXdDU0MzamN1dWtvSjEyR1J0Um5tY1dlYkhTOVBHazNjT3hzSnB1bl92anlhTGgtNlp4MWUtRXo1UVp1eUJJclNLUEJDRXUxcWdkZ1hNMEIzLThYM2lCR2dNWHFGWi1yRnFRcVRwd2lBZ0gzMG1rSFZld25hTUYzb29jT19UVmNPcEppWTY3NnllbWtvY2VyQndrTWJydTRQeHo3blZDQTI1YW5EWDg3ZlJsaHVmd3lkaEFJdUFsRkN2alhRZDJfbzVOUQ?oc=5",
+              "published_at": "Wed, 11 Oct 2023 07:00:00 GMT",
+              "publisher": "Business Standard"
             },
             {
               "title": "[Sunjwan Terrorist Attack Case] NIA files charge sheet against 12 accused men in Jammu - LawBeat",
@@ -20479,19 +20491,17 @@
               "publisher": "News9live"
             },
             {
-              "title": "Pathankot attack mastermind Shahid Latif killed in Pakistan - India Today NE",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1Z5MG1Rc0ZCTExheDFxZy1ET1BxWTZFRFJsOXFBaFZnUDFWUlRQc0djTlc2SkczcVYwa3NSSHRLN0tDV2o1Yk5ZNy1CWmdjVUxRM1EyOVRocWJKY0hZeE5nVjJqMkJYaVVOVHd1bXNlMmQ3VkVmbklCMC1jUndQTGpFNzlXdlhqVVc2YWlEUEVkSEluLWhqb1gtZHpYbXJyX1ZnanVuV3Q2OWJ6TnEtdDlnTVBaam9iaHVURtIBwgFBVV95cUxQNVZOeVhLNU96T2VVWlVYak4xeExXYjNnSGJMekhxbzhoZ1lLaWFDYnJLQXFoYzZ5UjVCeGNWTkpuRU5vNzdacEpBd0daa2JOd2Y1eFQ2RjdvTFJWeVFnSkNnYlBwbFdHWHdQQXhrUDdheDM5eU0zQm5vOWp0aGI4NUxaM0tuLWFWclFMNXhlQW1vVXNzbWRuYWl0UVg1dVZ6em9vUWdnTU9tbHNzTEQteGh5T3dQRTZXMlRXMkdRWG1aZw?oc=5",
-              "published_at": "Wed, 11 Oct 2023 07:00:00 GMT",
-              "publisher": "India Today NE"
+              "title": "Pathankot attack: Congress expresses shock over NIA clean chit to Pak - ABP Live English",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTm9lcENVYXFHeVpUdm1WNHkxQmFwazd3UEtkYi1WNGFRY0hIUUxLN2Z5SUlKV1JPSUV4aGU1N1hXYWRlQXJRSDRZLXN5ZG9PWUZlUVZlV05tUW9zUHQ5cU1xcE92aTZBNElFdjRGN0dGQ2Y0QnlGMUQwY1dUcXNudkh3VkZVb21JTE5ZYlJ2dzlwSzZUS1B0Q3diZWVQZUJDSmFPTV8tZmxkM19zbVc0V9IBtgFBVV95cUxOdTM4OURXcnVpMWhBaUFFRmk2dEM0ZndOQmNBakxycGh4eHFIa2lzeTRRUjFKNnpaUlJaYzRxTHRYWjY1djJxZGdwM21NREp4Q0pfVVZZSjBSRi1rcnktOVd3WmhZRkhtZHlSR1FxSEVXclhNakNMVmI3TjVpT0sxOEZsTnNjVEE4QXhTT2RTWXlwRkJPdnh3TkRWY3NuWmc1TF9LWWhjUVN5VWdnVjNtcUpKQU9PQQ?oc=5",
+              "published_at": "Fri, 03 Jun 2016 07:00:00 GMT",
+              "publisher": "ABP Live English"
             }
           ]
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-11-29T21:03:56.060967+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T15:54:23.367889+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:24:22.435777+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -20500,11 +20510,11 @@
       }
     },
     "6cc0e8c07255ce5ae670": {
-      "attempted_at": "2026-12-31T15:54:47.684332+00:00",
+      "attempted_at": "2027-01-02T21:24:45.741234+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:54:29.682032+00:00",
+          "checked_at": "2027-01-02T21:24:28.695933+00:00",
           "items": [
             {
               "title": "Interview: Kerala is safer for journalists, but police filing FIRs against scribes on flimsy grounds worrying, says CPJ award winner Shahina - The South First",
@@ -20527,9 +20537,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:54:41.684182+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:24:39.741076+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -20538,18 +20550,18 @@
       }
     },
     "b47b66414e9b83676c06": {
-      "attempted_at": "2026-12-31T15:55:06.085147+00:00",
+      "attempted_at": "2027-01-02T21:25:04.606595+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:54:47.933606+00:00",
+          "checked_at": "2027-01-02T21:24:45.996721+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-29T05:02:16.400288+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:55:00.085010+00:00",
+          "attempted_at": "2027-01-02T21:24:58.606442+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20559,18 +20571,18 @@
       }
     },
     "ace0183f57469866a670": {
-      "attempted_at": "2026-12-31T15:55:25.647095+00:00",
+      "attempted_at": "2027-01-02T21:25:25.571957+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:55:06.363326+00:00",
+          "checked_at": "2027-01-02T21:25:04.906502+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-24T23:28:54.172922+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:55:19.646959+00:00",
+          "attempted_at": "2027-01-02T21:25:19.571800+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20580,18 +20592,12 @@
       }
     },
     "a2fed65e9319249e92e5": {
-      "attempted_at": "2026-12-31T15:55:44.319288+00:00",
+      "attempted_at": "2027-01-02T21:25:47.606578+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:55:25.921474+00:00",
+          "checked_at": "2027-01-02T21:25:25.837230+00:00",
           "items": [
-            {
-              "title": "Kanakamala IS Module: 6 sentenced for planning terror attacks in Kerala and TN - The News Minute",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXdNM29FTjZlaU1BV3dIblR5OVV6N0prZGMtalM2OGNPQWE0QlliZnljVHI0dEdLQ3k2UjJvSUhGOFFfQkpsSzhiR2doV1oxZGpzU2VIalBqZERYMHFrR3lUVml4VGhmN000MVJMS09uYmN3dHBqamlxUXFOTGt0ZE0zWlE5M1dlM3p3LXpOSEY2Z094RkVkaXZ6LTNNYTZ2OWNKQUxkaVN6OU5NTkNOSw?oc=5",
-              "published_at": "Wed, 27 Nov 2019 08:00:00 GMT",
-              "publisher": "The News Minute"
-            },
             {
               "title": "NIA files chargesheet in Kanakamala IS case - Deccan Chronicle",
               "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmdER3hLbWZEcHk4MFVOU0REdmx3Q2lmZGJLR3NNZHBuWXRMTm1DTU5id0NXWFFwMU1LVW5pMFYwazJzcW12ZlN0bzRlSHBKb1kzdXlISjExeGZmUzJjTkpZVVFqT1JKUzRIX3NYQzhDbjE0bU1SakpKeU9na0ctY0NVWHduQzR6cnltZlZkSjd4WU9qTjhRTVFnWTJKMnVNMUHSAacBQVVfeXFMUFJaWUtjUnBJZmpJejNNcDF6WEY3RGkxaUcwNlRyNnRGTExzM3pPOXZ6Uk1pY0pkTTludG0tMjNQRGYzSXBfNXhCdloxVzQwMHU2bU85ek12SEdkTUV4LTF6NlFEV3JBN2JnSWhSOURHVGp4U0k4VVNBYXVWclVNeVg5QzE2MmZ4THp1M0JhUG9NeGtNVzlRcEp1LVhqRGVvTlB5bXpzUjg?oc=5",
@@ -20605,16 +20611,28 @@
               "publisher": "The Times of India"
             },
             {
-              "title": "Two charge sheets filed in IS module secret meeting case - The Hindu",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUl6SDI2eVVlbThnVUZPNkJEQ3p3ZUw3LVhOYUdjSFJ1aUdKRTQ4N01CckMzdkZWSWE5NFpuZ3RpeFYxaWFfQ0MtM2NSZGFhbXJvc2ZXQ2NLdnl5TVpHUEFJWEN0TFBaS2NveDNWRVpRa0JqRG5wX1RFMHo2YTJkZk9GU0FCTkN5UXd1M19UYjFGUHV0YUZYSDVub0Vzamx3RmpXdGFwX0VGMElQa0tBZzU4NDI4Z9IBvAFBVV95cUxOV2Q0eXRXSGd3eHhxbzAyMXZnQXlKX1EzX241VmU1SDNCYUZpdUhnUUlmUHVKSEpjWVZlX3QwcjlvaGttQ0dBUy1GeERLRGpMMHFnZVZmSUZUdnlab280eVB4T3hodE9VSC1LZG5vSS05RlBrRDVXUUtLSU1Pc2RsdjlfR3VLZ0ZCOGJPXzdLNzZFRXhPMDcyTGhSUl9YV3VYRGYtWDBlN25fUGhEMXdtZ3Q2SDZmYW84Rl93TA?oc=5",
-              "published_at": "Thu, 30 Mar 2017 07:00:00 GMT",
+              "title": "NIA files chargesheet in Kanakamala secret meeting case - The Hindu",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejFoSkw4QkxwdHRwMV91Q05zcmZsTU5Pb0tZMlhzTXU2YnFyWlVhV3lmUmdVc3VOc2ZzN3RFUkg5U0NYU1V2TnlMSzZPclByV2dJWFFsSFhYMUp3VDJvMmVkdnVEMHZRYk9Db0xIa1JlYUFITUZYV1Zwdk00MnBTNHhybjUyV2hrWmx5SDN4cWZMdGRKZEc5TmhRUk0yNWdFUW9ubmpuMmlmR1A1cU9ReHRUb1U3NTd5dUM4am1n0gHEAUFVX3lxTE9VTDZ5T0VOQTc5V2F3MnROVF93dzJGZXNBbmxLV2xZWndsajZXX0szRkN5VXh2TnFjR0JCbWdzN1FnMzgyTzFrQlByanliUmRGV3NOOFU0RklDbWFoeVI0OGpTTUZRXzBqRnlpWjF3RHJmNzYzVWtvVjlkbFZIWjdXUGFqekdmTXh1UGtNUi1VaWFJQVRwdUFTR0dmMGF0d3FMdHNFQ0tHN0dHV2UyWGFWaHdjaTZhRi1rRWZpNEJYRm5zWFQ?oc=5",
+              "published_at": "Wed, 29 Mar 2017 07:00:00 GMT",
               "publisher": "The Hindu"
+            },
+            {
+              "title": "Kanakamala IS Module: 6 sentenced for planning terror attacks in Kerala and TN - The News Minute",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXdNM29FTjZlaU1BV3dIblR5OVV6N0prZGMtalM2OGNPQWE0QlliZnljVHI0dEdLQ3k2UjJvSUhGOFFfQkpsSzhiR2doV1oxZGpzU2VIalBqZERYMHFrR3lUVml4VGhmN000MVJMS09uYmN3dHBqamlxUXFOTGt0ZE0zWlE5M1dlM3p3LXpOSEY2Z094RkVkaXZ6LTNNYTZ2OWNKQUxkaVN6OU5NTkNOSw?oc=5",
+              "published_at": "Wed, 27 Nov 2019 08:00:00 GMT",
+              "publisher": "The News Minute"
             },
             {
               "title": "MT Ramesh was a prime target of IS module - The New Indian Express",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFNEcUJPdXB5RG53U0swOFRzU2ppSTBnUUJ5YTlyZmZ1RjNyNE52M09xRGtHT0VyMG9fZGV3clpTMjBkd1Z1WFRkRkdkZTcwdk9aVDdETTZFaVdsdHBnQXNvZkViQndsTlVRNkpsYThZV0xaOEZqc3p5OUpTRXBmSWZud2VRQ194UVNkYlJSdVZfUzZTbTZ5ZW1sN2ZrLVY1X2h6M253aDQyY01iZkNrM0otMXDSAcIBQVVfeXFMTTVSQWxKQkltNGFlejNiQ3dLRkhIUHlWM3RhUDAxMk1ES1VxcTBCeUN5QnNCSjlQZHNqMHdPUWtvWnlTbEFCVEowM3lkbFVRN3F5SGdlSjk4Zk9VV0ZRTVpCaGpuVmhld2lPR01DQUdub1NEWlhDZkpxZl9yemV2WDBfdVNHN2ZOSko2T2lFMER2SU9uRUhXMlVyU1pQTzUtcFppUWduSlpTYTM5Qll2N2FybUJQTVVSZ1NKZlJVZnRJN1E?oc=5",
               "published_at": "Wed, 22 May 2019 07:00:00 GMT",
               "publisher": "The New Indian Express"
+            },
+            {
+              "title": "Two charge sheets filed in IS module secret meeting case - The Hindu",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUl6SDI2eVVlbThnVUZPNkJEQ3p3ZUw3LVhOYUdjSFJ1aUdKRTQ4N01CckMzdkZWSWE5NFpuZ3RpeFYxaWFfQ0MtM2NSZGFhbXJvc2ZXQ2NLdnl5TVpHUEFJWEN0TFBaS2NveDNWRVpRa0JqRG5wX1RFMHo2YTJkZk9GU0FCTkN5UXd1M19UYjFGUHV0YUZYSDVub0Vzamx3RmpXdGFwX0VGMElQa0tBZzU4NDI4Z9IBvAFBVV95cUxOV2Q0eXRXSGd3eHhxbzAyMXZnQXlKX1EzX241VmU1SDNCYUZpdUhnUUlmUHVKSEpjWVZlX3QwcjlvaGttQ0dBUy1GeERLRGpMMHFnZVZmSUZUdnlab280eVB4T3hodE9VSC1LZG5vSS05RlBrRDVXUUtLSU1Pc2RsdjlfR3VLZ0ZCOGJPXzdLNzZFRXhPMDcyTGhSUl9YV3VYRGYtWDBlN25fUGhEMXdtZ3Q2SDZmYW84Rl93TA?oc=5",
+              "published_at": "Thu, 30 Mar 2017 07:00:00 GMT",
+              "publisher": "The Hindu"
             },
             {
               "title": "Kanakamala IS module case: Six accused found guilty of terrorism by Kerala court - The News Minute",
@@ -20629,6 +20647,12 @@
               "publisher": "The Times of India"
             },
             {
+              "title": "Kerala: National Investigation Agency quizzes three for links with Islamic State - Deccan Chronicle",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdDl1MU1sRkE5U0tzbHJOYUVuVHFVckJWaDgwd0RPT1dkS1VFdzdiUXZJbHVTbncxSERKWVQ2eFBSMC02Q1hUWE51Wmg3bmNQdnRDa1BiWllfQ3BpM2YxN0VKb3c2YnRiLWVvOXg4TVpiSWd4X09OVmJJSGt6LXNGQnVmdW5SaU5FbTYwWXphSE81RU5wSDVfRUdkRExWQWlFbEFuYzFaaFRqVU9LVWljYVNCU3VvNEVCcDRQNFZEMmdmN3luVmI2WEZuMkhaLURYRjFmVWJ6X3VxS3Uz0gHiAUFVX3lxTE1qZ2FyRzZGSEdKeVpYaXdCaVA3emtLakZSWm1KaTJ0UzhjZjRVWEY0R1F5ams1VVNMdURGeUhERHR6SGF6TnZhaXNXWEVocVk5aVN3d05UNjAtQlBrUU5WRy1OdXZvV1hSbVFxdGVSUjhONzNvbUY4dXFBNTY1V3BaTFFLLWRFZ1dTSFFCTV9XY29QandRTU5lU1VwVU1ITDA3c0lCUlBLVUZ1NlRDWlpyWWpsWTg0ZEFjYjg2bHMyZVZxbzhjS01kU2k1ZzhFSnNRd21YV3daMHpPM2RkWFdJYWc?oc=5",
+              "published_at": "Sat, 05 Aug 2017 07:00:00 GMT",
+              "publisher": "Deccan Chronicle"
+            },
+            {
               "title": "Omar Al-Hindi ISIS Module case: NIA conducts searches in Kerala, TN - ABP Live English",
               "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTFnXzUzYnlxZUdaQjRiOFJVaHBFb2I1dXZyd2kyOW1PazdTbWlyUXh5TVM2S3VjZkhTeEFLT2RVcmJqQU1kcmlqWFFJdmVVT1NwRDdldGpqb2RzNG9JUkt6UXVtWE4zRWo4ZmNfYy1LYWlZcmFkdkkwZ2RpdFI3QllqT19OQTZJSXFjbExXWkdHdUlMVWM5dEVZX09oTkZnRTh0UHV4UDE3RnVu0gGyAUFVX3lxTFBLeUJOZW00SzI2cU05dFhMWnJoNHU0UnVvbVhKWDFSYlh4SS11VkxpYmQyU2luNDF4TkFGaTh5dXVhYkx4d2QtRFFyaU9Nckg5QmxmbG1Ja3NyZFEtTDd1VWZNb2dUM3JlOVpLVWlabmJSWHk5Q1o4Wl9BLUh3N2U4RUphWGJLRUpnN1JadXlFaEdKTkpMOHJHeFJ1U0xkdFRoWEFjbTlYMEsydUFWODFTb3c?oc=5",
               "published_at": "Fri, 04 Aug 2017 07:00:00 GMT",
@@ -20637,11 +20661,9 @@
           ]
         },
         "gdelt": {
-          "state": "failed",
-          "checked_at": "2026-12-20T18:53:49.871539+00:00",
-          "items": [],
-          "attempted_at": "2026-12-31T15:55:38.319156+00:00",
-          "error": "HTTPError HTTP 429"
+          "state": "ok",
+          "checked_at": "2027-01-02T21:25:41.606457+00:00",
+          "items": []
         },
         "x": {
           "state": "not_configured",
@@ -20650,11 +20672,11 @@
       }
     },
     "42fc5e0eb50db7c6d70a": {
-      "attempted_at": "2026-12-31T15:56:01.662123+00:00",
+      "attempted_at": "2027-01-02T21:26:06.890779+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:55:44.603262+00:00",
+          "checked_at": "2027-01-02T21:25:47.878300+00:00",
           "items": [
             {
               "title": "Dawood aide Salim Fruit charged in NIA terror funding case | Mumbai news - Hindustan Times",
@@ -20668,7 +20690,7 @@
           "state": "failed",
           "checked_at": "2026-12-27T00:02:20.823572+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:55:55.661991+00:00",
+          "attempted_at": "2027-01-02T21:26:00.890599+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20678,18 +20700,18 @@
       }
     },
     "7895aa3de989fdd02f79": {
-      "attempted_at": "2026-12-31T15:56:20.620807+00:00",
+      "attempted_at": "2027-01-02T21:26:27.225082+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:56:01.911682+00:00",
+          "checked_at": "2027-01-02T21:26:07.146807+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-12-04T20:12:37.259219+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:56:14.620632+00:00",
+          "attempted_at": "2027-01-02T21:26:21.224905+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20699,11 +20721,11 @@
       }
     },
     "c4b7415bbcc65654498f": {
-      "attempted_at": "2026-12-31T15:56:38.427757+00:00",
+      "attempted_at": "2027-01-02T21:26:43.712386+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:56:20.899024+00:00",
+          "checked_at": "2027-01-02T21:26:27.499327+00:00",
           "items": [
             {
               "title": "Param Bir Singh seized Kasab’s phone but didn’t present it during trial: Ex-Mumbai Police ACP - ThePrint",
@@ -20730,10 +20752,10 @@
               "publisher": "The Hindu"
             },
             {
-              "title": "Param Bir Singh misused his power and authority in Kesab's inquiry and destroyed his phone: Shocking claims of former ACP - Satyaagrah",
-              "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR1BpcDFERXNaVkxLazZzUjc3bTFTMHVPZXBXdUk0ZTNVaENwaUZELWxzREpLc2NTMmRmeTlISWVTclNhRmttTF9naWVtTlBkdTF0Q25jb2pQVzN3bXJIVkRxT1dfS3IzTVVCQ1pLZlItYXpSVGlfM3ZxQ0toYVdMQ2hkOC1jWl9RemQ2T0JTUXNlS2R6MVZ5NU1DNWN0ckxucTZ6NG51OHUwTXVtRWYyUmFyckpOaW9zLVN5azlBOG1aTHJpSEdXc1gwWnJhMnkwM093OXAyQ1BQb0Z0bnpmdm9xLW5WZThpVWZLbVYtNHYxUFg2RmtBMFlySzY?oc=5",
-              "published_at": "Fri, 26 Nov 2021 08:00:00 GMT",
-              "publisher": "Satyaagrah"
+              "title": "Islamic Rule In India By 2047: NIA Files Chargesheet Against 3 In PFI Conspiracy Case - ABP Live English",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3RGVDIza2phY3V1U0tZcmY1c0h5ZHNYZXJ4S1BqZGllSXJqcXBtY1YzNTdyZGFlVTVxNm1hcTF4OHZESjRDbHk0aURqaUdYN1lGOVNEZkNhR0tjcmdQeXZieU8zeEdGQ0xNYk14bGEtZE8tMjA1NlNoMWM1N1dWbm9PVDkzdWxIQTA5VTBrWHdidUhKYlYxbWlUVWVhRF9aTjFoMV9Zb0VlVlhPaE1NQzBUUFJLclRocG0yWmlmcWxWZ9IBxwFBVV95cUxQRTBqYTQ4Rk85cWdSS1lUbHlYVHRzdU1MdFBHSmRXMDZfTHNpNUZpcFhYQ25jY2k3Mmp1SkJWVF9ueTJuVHpFZkU0YmhiaGF0eW93WDlYV0hZQWhPV2IwS18tR25kNEJvTGlxVFdFVkdESHNYMkRkYWRLMlBHRUVmWF9pcW5VU1hkaGJLaHh6RWpDc3ZianMtcEM0dWMtUVZRTVpZNkpxWG9zb1Y3WnlQVmNWcTFJYlI4SGhqZXZjenlLOE1QaFow?oc=5",
+              "published_at": "Tue, 30 Jan 2024 08:00:00 GMT",
+              "publisher": "ABP Live English"
             }
           ]
         },
@@ -20741,7 +20763,7 @@
           "state": "failed",
           "checked_at": "2026-12-22T22:37:20.606501+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:56:32.427633+00:00",
+          "attempted_at": "2027-01-02T21:26:37.712246+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20751,11 +20773,11 @@
       }
     },
     "2412134ce4b0fcc28d29": {
-      "attempted_at": "2026-12-31T15:57:03.382232+00:00",
+      "attempted_at": "2027-01-02T21:27:00.151548+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:56:38.846696+00:00",
+          "checked_at": "2027-01-02T21:26:44.104689+00:00",
           "items": [
             {
               "title": "NIA starts proclamation proceedings against Happy Passia & eight others | India News - Hindustan Times",
@@ -20820,9 +20842,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:56:57.382081+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:26:54.151418+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
@@ -20831,11 +20855,11 @@
       }
     },
     "0a38e0852fe5378c2ad4": {
-      "attempted_at": "2026-12-31T15:57:21.321570+00:00",
+      "attempted_at": "2027-01-02T21:27:19.242339+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:57:03.649309+00:00",
+          "checked_at": "2027-01-02T21:27:00.418614+00:00",
           "items": [
             {
               "title": "NIA seeks Interpol red corner notice against 19 ISIS suspects - The New Indian Express",
@@ -20855,7 +20879,7 @@
           "state": "failed",
           "checked_at": "2026-12-27T00:03:45.911336+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:57:15.321402+00:00",
+          "attempted_at": "2027-01-02T21:27:13.242127+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20865,18 +20889,18 @@
       }
     },
     "3f74d98a6096089e34ca": {
-      "attempted_at": "2026-12-31T15:57:38.592273+00:00",
+      "attempted_at": "2027-01-02T21:27:37.219477+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:57:21.600869+00:00",
+          "checked_at": "2027-01-02T21:27:19.481442+00:00",
           "items": []
         },
         "gdelt": {
           "state": "failed",
           "checked_at": "2026-11-24T05:02:55.898763+00:00",
           "items": [],
-          "attempted_at": "2026-12-31T15:57:32.592131+00:00",
+          "attempted_at": "2027-01-02T21:27:31.219324+00:00",
           "error": "HTTPError HTTP 429"
         },
         "x": {
@@ -20886,17 +20910,23 @@
       }
     },
     "9ddd2db8e71b696afc9e": {
-      "attempted_at": "2026-12-31T15:57:58.302052+00:00",
+      "attempted_at": "2027-01-02T21:27:54.821403+00:00",
       "sources": {
         "news": {
           "state": "ok",
-          "checked_at": "2026-12-31T15:57:38.864082+00:00",
+          "checked_at": "2027-01-02T21:27:37.479219+00:00",
           "items": [
             {
               "title": "Nine, including eight Bangladeshis, sentenced to life in human trafficking case - The New Indian Express",
               "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ3VMLWlwdzFIWkl2UVJneThRQ3c4cHN2ZUs2dW9TZHdlTk5nUkRjRnFCY2hIV1RQNXRmbjFhSE8xZlhybV9la3VxWWk0RUg5cUhlNjRLVnl4Sy1jbVdKUTgxYnNoc0E1dUlTbUxhaVBLMFVPaEMxRXJDYW5FUzVNUW40MkpzNmxFSjhpbjNBcXhRRXlDTWxHVnhDNTZWWS1RV3VUOXR5enR3Y09UeHBSbEhNRTBoX3VYbFNaVzlwQTAyRlB0SUFSNXNmdy14RXN0a3gzTVVn0gHjAUFVX3lxTE82aEgxWlNPc2ZFWHdoZi1YSEt2RldSSUlQMk5FQTc2VXJlM2NvUXZkUVdRSE1xb0FBUmw0Nm9aMno2UlZxUFJnNHhtZGExeTVYS3h3MFlsNW9RUVNISEVGWF9YZ2RYS3hxV20yTWc2YTZvc1g4MW1TV0RUalBuR1YtZGtLUHhrODhpbWM3RDlwekNpQ3hHcGVhb2FGWkRDQnRQd01jZF91eXdTdXJKaU1OaFQxbzR3TGs2amF3YTU5NmFtZC1BQ3IzWTJoVWxtclFudjhuTnFNcWlzUmZ0RjIwemU0?oc=5",
               "published_at": "Sat, 19 Sep 2026 07:00:00 GMT",
               "publisher": "The New Indian Express"
+            },
+            {
+              "title": "NIA files charge sheet against 12 including 9 Bangladeshis in international human trafficking case - The Hindu",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeUxTN1MwUWpESjFqYUV0NzQxOU90MUFpTm9NTU9IVlNNQmI5c0pZblNqaWtoejRQVmJNUUl5Y2NmaGkzYnpZUTd2Y0J1MGFIMlR3a1BtUEp6SDQzdmlZZEhFc1ZSTmdmSjhyNzMwZC1UVUtCZjNVMmo2RUFTNEk2R2JRSFMwcTdwNlR6WFozWHJ6TEZieExDb1pZU2lKS0RRT211Q18zRzMxOUtOUFl3dWw5b1RLaG84STlZVmNOc09WWE1NYTA3NUdVb0FnampvaVM2QmZSSTZtcGJFNFVhamRCNGNUbDI4YVp2R3Nn0gH0AUFVX3lxTE04SzRtczJxaFRiUVdJZG1Kc001U1ZnQV9LdldocVNJQzlWZlZhem5VMWgwd3hwdktDaGktOVZ0Z1k0cDQ4MmdEUmw4U1lOYmdvZGRoWDFEYTRQNk91MTBuVDgtOHpiRVE0Y0VpY2Jyb01rMlhSdXZCSHRKS3MzY0szdks5c1p1ZzlBS0ZvbWVTTUw1Z3U4dFZNX1pLLTdYTl9RMXZPWGpRVzJ2Y05VdFk3LUUwWGFSc2hpRU5uZ0tycEs5ODdOQUpCa2NfS2lfejFSR09YOWM2SE04VjhHOVVnMkNsbktUMC15bW5zTGRJZjI1WGo?oc=5",
+              "published_at": "Sun, 18 Oct 2020 07:00:00 GMT",
+              "publisher": "The Hindu"
             },
             {
               "title": "Hyderabad: NIA chargesheets 12 in international trafficking case - The Hans India",
@@ -20907,9 +20937,11 @@
           ]
         },
         "gdelt": {
-          "state": "ok",
+          "state": "failed",
           "checked_at": "2026-12-31T15:57:52.301894+00:00",
-          "items": []
+          "items": [],
+          "attempted_at": "2027-01-02T21:27:48.821226+00:00",
+          "error": "HTTPError HTTP 429"
         },
         "x": {
           "state": "not_configured",
